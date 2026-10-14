@@ -68,9 +68,11 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [linear](brands/linear) | software | Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weig… | `dark` `inter` `lavender` `product-ui` `hairline` |
 | [ramp](brands/ramp) | fintech | Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when yo… | `light` `lime` `lausanne` `single-weight` `fintech` |
 
-### Fonts (0)
+### Fonts (1)
 
-_Nothing yet — see [_templates](_templates/)._
+| Name | Category | What it's for | Tags |
+|---|---|---|---|
+| [itsy-bitsy](fonts/display/itsy-bitsy) | display | Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos tha… | `handwritten` `quirky` `playful` `display` `bubbly` |
 
 ### Libraries (10)
 
@@ -87,7 +89,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (27)
+### Resources (31)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -95,12 +97,16 @@ _Nothing yet — see [_templates](_templates/)._
 | [rondesignlab](resources/creators/rondesignlab.md) | creators | Ron Design Lab (@rondesignlab, ~100k followers, 1,900+ posts): a UI/UX and branding studio posting polished app and dashboard concepts al… | `creator` `studio` `ui-design` `app-concepts` `dashboards` `instagram` |
 | [ya-demidov](resources/creators/ya-demidov.md) | creators | Yarik Demidov (@ya_demidov): a designer with 13 years' experience who posts interactive creative-coding pieces. Recurring themes are 1-bi… | `creator` `creative-coding` `dithering` `1-bit` `interactive` `poster` `3d` |
 | [claudeers](resources/directories/claudeers.md) | directories | Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands.… | `directory` `skills` `claude` `discovery` |
+| [design-everywhere](resources/galleries/design-everywhere.md) | galleries | Design Everywhere (designeverywhere.co): an ever-growing, numbered library of curated work from creative studios worldwide (packaging, id… | `gallery` `branding` `packaging` `studios` `identity` |
 | [design-spells](resources/galleries/design-spells.md) | galleries | Design Spells: 340+ design details that feel like magic, covering micro-interactions, easter eggs, skeuomorphic touches, confetti, 404s a… | `gallery` `micro-interaction` `easter-egg` `delight` `motion` `details` |
+| [its-nice-that](resources/galleries/its-nice-that.md) | galleries | It's Nice That: a long-running creative magazine covering graphic design, illustration, art, animation, digital, film, fashion and archit… | `magazine` `inspiration` `illustration` `graphic-design` `new-talent` `jobs` |
 | [land-book](resources/galleries/land-book.md) | galleries | Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), ty… | `gallery` `websites` `landing-pages` `portfolio` `inspiration` |
 | [mobbin](resources/galleries/mobbin.md) | galleries | Mobbin: a searchable library of 600k+ real mobile and web app screenshots and full user flows (onboarding, paywalls, settings, empty stat… | `gallery` `ui-patterns` `flows` `mobile` `web` `screenshots` |
 | [recent-design](resources/galleries/recent-design.md) | galleries | Recent (recent.design): a curated feed of current design work, filterable by Web, Interface, Branding, Motion, Illustration, Posters and… | `gallery` `inspiration` `web` `branding` `motion` `launch-videos` |
 | [refero](resources/galleries/refero.md) | galleries | Refero: a large searchable library of real web and iOS product screens, flows and patterns (dashboards, paywalls, onboarding, data tables… | `gallery` `ui-patterns` `flows` `web` `ios` `mcp` `research` |
 | [spotted-in-prod](resources/galleries/spotted-in-prod.md) | galleries | Spotted in Prod: a curated collection of standout iOS apps and interactions as video clips, tagged by style (minimal, skeuomorphic, liqui… | `gallery` `ios` `mobile` `interaction` `motion` `gestures` |
+| [the-brand-identity](resources/galleries/the-brand-identity.md) | galleries | The Brand Identity: a large curated platform for brand and graphic design (about 20M views a month) with in-depth case studies, studio in… | `gallery` `branding` `identity` `case-studies` `interviews` `jobs` |
+| [visual-journal](resources/galleries/visual-journal.md) | galleries | Visual Journal (visualjournal.it): an Italian-run curated blog of the best branding, editorial and graphic design projects. Use when rese… | `gallery` `branding` `editorial` `graphic-design` `print` |
 | [akshat-garden-product](resources/inspiration/akshat-garden-product.md) | inspiration | A garden-themed product with a simple idea, lovely interaction and tiny details that make software feel alive (shared by Nina Skrbic). Us… | `instagram` `product-design` `micro-interaction` `delight` `garden` |
 | [avia-restaurant-reel](resources/inspiration/avia-restaurant-reel.md) | inspiration | Restaurant brand reel ('Meet you at Avia.'): moody close-up food and cocktail cinematography cut to music. Commenters call it a trend mad… | `instagram` `video` `brand` `hospitality` `social` `editing` |
 | [ben-helbach-light-architecture](resources/inspiration/ben-helbach-light-architecture.md) | inspiration | Beat-matched light and architecture video ('This good?', #dopamine #architecture #beatmatching). Lighting effects sync to music over real… | `instagram` `video` `motion` `light` `architecture` `beat-sync` |

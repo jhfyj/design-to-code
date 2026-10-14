@@ -25,3 +25,7 @@ Full-page website screenshots, curated daily.
 | [Spotted in Prod](spotted-in-prod.md) | iOS interactions and motion as video |
 | [Refero](refero.md) | Web and iOS screens and flows, with an MCP server agents can query |
 | [Design Spells](design-spells.md) | Delightful micro-details and easter eggs |
+| [The Brand Identity](the-brand-identity.md) | Brand identity case studies and interviews |
+| [Visual Journal](visual-journal.md) | Branding, editorial and print |
+| [Design Everywhere](design-everywhere.md) | Studio packaging and identity work, credited to the studio |
+| [It's Nice That](its-nice-that.md) | Cross-discipline magazine, new talent |

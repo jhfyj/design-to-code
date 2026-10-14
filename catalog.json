@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 49,
+  "count": 54,
   "entries": [
     {
       "name": "animos-showreel",
@@ -202,6 +202,23 @@
       "path": "brands/ramp",
       "entry": "brands/ramp/README.md",
       "source": "https://ramp.com"
+    },
+    {
+      "name": "itsy-bitsy",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "handwritten",
+        "quirky",
+        "playful",
+        "display",
+        "bubbly"
+      ],
+      "description": "Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos that should feel hand-made and fun. Not for body text.",
+      "path": "fonts/display/itsy-bitsy",
+      "entry": "fonts/display/itsy-bitsy/README.md",
+      "source": "https://www.fontspace.com/itsy-bitsy-font-f162973",
+      "license": "personal-use"
     },
     {
       "name": "awesome-design-md",
@@ -451,6 +468,22 @@
       "source": "https://claudeers.com/category/skills"
     },
     {
+      "name": "design-everywhere",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "branding",
+        "packaging",
+        "studios",
+        "identity"
+      ],
+      "description": "Design Everywhere (designeverywhere.co): an ever-growing, numbered library of curated work from creative studios worldwide (packaging, identity, festival branding, e.g. Workbyworks, BonTemps, Rabbithole, Aino), browsable by index and category. Use when you want studio-quality branding and packaging references with credits to the studio.",
+      "path": "resources/galleries/design-everywhere.md",
+      "entry": "resources/galleries/design-everywhere.md",
+      "source": "https://designeverywhere.co/"
+    },
+    {
       "name": "design-spells",
       "type": "resource",
       "category": "galleries",
@@ -467,6 +500,23 @@
       "entry": "resources/galleries/design-spells.md",
       "source": "https://designspells.com/",
       "status": "favorite"
+    },
+    {
+      "name": "its-nice-that",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "magazine",
+        "inspiration",
+        "illustration",
+        "graphic-design",
+        "new-talent",
+        "jobs"
+      ],
+      "description": "It's Nice That: a long-running creative magazine covering graphic design, illustration, art, animation, digital, film, fashion and architecture, with new-talent showcases, the Visual Research Department, events and a creative jobs board. Use for broad cross-discipline inspiration, discovering emerging designers and illustrators, and staying current on the creative industry.",
+      "path": "resources/galleries/its-nice-that.md",
+      "entry": "resources/galleries/its-nice-that.md",
+      "source": "https://www.itsnicethat.com/"
     },
     {
       "name": "land-book",
@@ -555,6 +605,40 @@
       "entry": "resources/galleries/spotted-in-prod.md",
       "source": "https://www.spottedinprod.com/",
       "status": "favorite"
+    },
+    {
+      "name": "the-brand-identity",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "branding",
+        "identity",
+        "case-studies",
+        "interviews",
+        "jobs"
+      ],
+      "description": "The Brand Identity: a large curated platform for brand and graphic design (about 20M views a month) with in-depth case studies, studio interviews, a store of design assets and a jobs board. Use when studying how a full brand identity is built (logo, type, color, applications), or for brand or graphic design jobs.",
+      "path": "resources/galleries/the-brand-identity.md",
+      "entry": "resources/galleries/the-brand-identity.md",
+      "source": "https://the-brandidentity.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "visual-journal",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "branding",
+        "editorial",
+        "graphic-design",
+        "print"
+      ],
+      "description": "Visual Journal (visualjournal.it): an Italian-run curated blog of the best branding, editorial and graphic design projects. Use when researching identity systems, editorial layouts and print or graphic work for a brand or publication.",
+      "path": "resources/galleries/visual-journal.md",
+      "entry": "resources/galleries/visual-journal.md",
+      "source": "https://visualjournal.it/"
     },
     {
       "name": "akshat-garden-product",
