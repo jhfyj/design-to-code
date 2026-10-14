@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 54,
+  "count": 55,
   "entries": [
     {
       "name": "animos-showreel",
@@ -219,6 +219,26 @@
       "entry": "fonts/display/itsy-bitsy/README.md",
       "source": "https://www.fontspace.com/itsy-bitsy-font-f162973",
       "license": "personal-use"
+    },
+    {
+      "name": "typetype",
+      "type": "font",
+      "category": "foundry",
+      "tags": [
+        "foundry",
+        "commercial",
+        "sans",
+        "serif",
+        "display",
+        "cyrillic",
+        "variable",
+        "trial"
+      ],
+      "description": "TypeType (TT Fonts): a type foundry with a large professional catalog (TT Norms Pro, TT Commons Pro, TT Hoves Pro, TT Neoris, TT Livret, TT Chocolates…) with extended Latin + Cyrillic, variable versions and rich OpenType features, plus free trial fonts. Use when a brand or product needs a polished commercial sans or serif with many weights and languages, and you want one foundry and one licensing system across the project.",
+      "path": "fonts/foundries/typetype",
+      "entry": "fonts/foundries/typetype/README.md",
+      "source": "https://typetype.org/fonts/",
+      "license": "commercial"
     },
     {
       "name": "awesome-design-md",

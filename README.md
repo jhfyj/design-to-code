@@ -68,11 +68,12 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [linear](brands/linear) | software | Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weig… | `dark` `inter` `lavender` `product-ui` `hairline` |
 | [ramp](brands/ramp) | fintech | Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when yo… | `light` `lime` `lausanne` `single-weight` `fintech` |
 
-### Fonts (1)
+### Fonts (2)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [itsy-bitsy](fonts/display/itsy-bitsy) | display | Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos tha… | `handwritten` `quirky` `playful` `display` `bubbly` |
+| [typetype](fonts/foundries/typetype) | foundry | TypeType (TT Fonts): a type foundry with a large professional catalog (TT Norms Pro, TT Commons Pro, TT Hoves Pro, TT Neoris, TT Livret,… | `foundry` `commercial` `sans` `serif` `display` `cyrillic` `variable` `trial` |
 
 ### Libraries (10)
 
