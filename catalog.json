@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 44,
+  "count": 45,
   "entries": [
     {
       "name": "animos-showreel",
@@ -733,6 +733,25 @@
       "path": "resources/portfolios/the-kumquatery.md",
       "entry": "resources/portfolios/the-kumquatery.md",
       "source": "https://www.thekumquatery.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "cari-institute",
+      "type": "resource",
+      "category": "references",
+      "tags": [
+        "reference",
+        "design-history",
+        "aesthetics",
+        "nostalgia",
+        "y2k",
+        "archive",
+        "vocabulary"
+      ],
+      "description": "CARI (Consumer Aesthetics Research Institute): a community archive and visual lexicon of consumer design aesthetics from the 1970s to now. You can search and filter aesthetics by earliest example, end of popularity and decade, and it has a glossary and articles. Use when naming, researching or art-directing a nostalgic or era-specific look (e.g. Y2K, Frutiger Aero) and you need real period references and the right vocabulary.",
+      "path": "resources/references/cari-institute.md",
+      "entry": "resources/references/cari-institute.md",
+      "source": "https://cari.institute/",
       "status": "favorite"
     },
     {
