@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 96,
+  "count": 97,
   "entries": [
     {
       "name": "animos-showreel",
@@ -822,6 +822,25 @@
       "path": "resources/directories/claudeers.md",
       "entry": "resources/directories/claudeers.md",
       "source": "https://claudeers.com/category/skills"
+    },
+    {
+      "name": "designeer",
+      "type": "resource",
+      "category": "directories",
+      "tags": [
+        "directory",
+        "design-engineering",
+        "galleries",
+        "components",
+        "tools",
+        "inspiration",
+        "people"
+      ],
+      "description": "Designeer (designeer.xyz): a big curated directory for design engineers, with about 550 links across Inspiration (122), Components (120), Build (64), Visuals (55), Utilities (61) and Design Engineers to follow (132), plus sections for Design Galleries (78), Interface Design and Reading. Search with Ctrl+K. Use as the first stop when looking for a gallery, component library or tool this repo doesn't have yet, and as a source of new entries to add.",
+      "path": "resources/directories/designeer.md",
+      "entry": "resources/directories/designeer.md",
+      "source": "https://www.designeer.xyz/",
+      "status": "favorite"
     },
     {
       "name": "aiux-playground",
