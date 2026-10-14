@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 66,
+  "count": 68,
   "entries": [
     {
       "name": "animos-showreel",
@@ -105,6 +105,27 @@
       "license": "MIT"
     },
     {
+      "name": "libraries-dev",
+      "type": "skill",
+      "category": "ai-ui",
+      "tags": [
+        "ai-ui",
+        "react",
+        "effects",
+        "loading",
+        "voice",
+        "avatars",
+        "external",
+        "skill"
+      ],
+      "description": "Libraries.dev (Jakub Antalik): seven open-source React effects for AI interfaces (border beam, thinking orbs, gooey, voice visualizer, bot avatars, liquid metal, image-generation loader) plus an agent skill that scans a project for where each fits and installs it. Use when building AI chat, agent or voice UIs and you want crafted waiting states, input glows, mic visualizers or bot faces instead of generic spinners.",
+      "path": "skills/libraries-dev",
+      "entry": "skills/libraries-dev/README.md",
+      "source": "https://libraries.dev/",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
       "name": "taste-skill",
       "type": "skill",
       "category": "design-taste",
@@ -119,6 +140,26 @@
       "entry": "skills/taste-skill/README.md",
       "source": "https://github.com/Leonxlnx/taste-skill",
       "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "transitions-dev",
+      "type": "skill",
+      "category": "motion",
+      "tags": [
+        "motion",
+        "transitions",
+        "animation",
+        "audit",
+        "react",
+        "css",
+        "external",
+        "skill"
+      ],
+      "description": "Transitions.dev (Jakub Antalik): a library of 43+ production-ready UI transitions (modal open/close, menu dropdown, card resize, number pop-in, panel reveal, notification badge, text swap…), an agent skill that teaches Claude the transitions and a motion token scale, a Polish skill, a component Builder, and 'npx transitions-agent', which scores a codebase's motion 0–100 and maps each problem to a fix. Use when adding or fixing UI motion in a web app, or auditing janky transitions.",
+      "path": "skills/transitions-dev",
+      "entry": "skills/transitions-dev/README.md",
+      "source": "https://transitions.dev/",
       "status": "favorite"
     },
     {

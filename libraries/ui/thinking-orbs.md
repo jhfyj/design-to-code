@@ -46,4 +46,5 @@ import { ThinkingOrb } from "thinking-orbs";
 - Strictly monochrome. `theme="auto"` reads an ancestor `data-theme` or `.dark`/`.light` class (Tailwind/shadcn convention), then `prefers-color-scheme`. You can't recolor the dots, by design.
 - `prefers-reduced-motion` shows a static frame. Orbs pause when offscreen or when the tab is hidden, and all instances share one clock.
 - Plain canvas arcs (no WebGL or filters), so the pixels match across browsers and it's cheap on low-end devices.
+- Part of [Libraries.dev](../../skills/libraries-dev/README.md) (same author, 6 sibling effects).
 - Pairs with the ElevenLabs orb picker on [Design Spells](../../resources/galleries/design-spells.md), and with `animation-vocabulary` in the [Emil Kowalski pack](../../skills/emil-kowalski/README.md).
