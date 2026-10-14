@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 35,
+  "count": 37,
   "entries": [
     {
       "name": "animos-showreel",
@@ -82,6 +82,24 @@
       "entry": "skills/emil-kowalski/README.md",
       "source": "https://github.com/emilkowalski/skills",
       "status": "favorite"
+    },
+    {
+      "name": "hairline-create",
+      "type": "skill",
+      "category": "illustration",
+      "tags": [
+        "illustration",
+        "svg",
+        "isometric",
+        "interactive",
+        "empty-state",
+        "external"
+      ],
+      "description": "External skill from Hairline that draws a new pointer-reactive isometric line figure from an idea (e.g. 'a sales funnel', 'git branches', or an empty state built from a company's mark). It follows Hairline's ten rules and outputs one dependency-free HTML file. Use when you need a custom interactive illustration in the Hairline style that the 33 stock figures don't cover.",
+      "path": "skills/hairline-create",
+      "entry": "skills/hairline-create/README.md",
+      "source": "https://hairline.lucasmarkes.com/skill",
+      "license": "MIT"
     },
     {
       "name": "taste-skill",
@@ -264,6 +282,25 @@
       "path": "libraries/color/spectral-js.md",
       "entry": "libraries/color/spectral-js.md",
       "source": "https://github.com/rvanwijnen/spectral.js",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "hairline",
+      "type": "library",
+      "category": "illustration",
+      "tags": [
+        "illustration",
+        "svg",
+        "isometric",
+        "interactive",
+        "empty-state",
+        "react"
+      ],
+      "description": "Hairline: 33 isometric line-drawing figures (terrain, vault, padlock, router, sieve, laptop…) in SVG that react to the pointer. No dependencies, works in React or plain DOM, with light/dark themes. Use for empty states, hero illustrations and feature sections that need a quiet, technical, interactive illustration instead of stock art.",
+      "path": "libraries/illustration/hairline.md",
+      "entry": "libraries/illustration/hairline.md",
+      "source": "https://hairline.lucasmarkes.com/",
       "license": "MIT",
       "status": "favorite"
     },
