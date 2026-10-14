@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 55,
+  "count": 57,
   "entries": [
     {
       "name": "animos-showreel",
@@ -400,6 +400,26 @@
       "license": "MIT"
     },
     {
+      "name": "drawably",
+      "type": "library",
+      "category": "ui",
+      "tags": [
+        "ui",
+        "hand-drawn",
+        "sketch",
+        "playful",
+        "react",
+        "zero-deps",
+        "annotation"
+      ],
+      "description": "drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underlines, highlights, circles…) where each mount draws a fresh seeded pen sketch and the strokes 'boil' like an animated doodle. Real HTML inputs underneath, zero dependencies, about 4 KB JS + one stylesheet, React or vanilla. Use for playful, sketchy, hand-made interfaces, prototypes that should look unfinished, or annotating a page with drawn arrows and circles.",
+      "path": "libraries/ui/drawably.md",
+      "entry": "libraries/ui/drawably.md",
+      "source": "https://www.drawably.dev/",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
       "name": "thinking-orbs",
       "type": "library",
       "category": "ui",
@@ -709,6 +729,25 @@
       "path": "resources/inspiration/ben-helbach-light-architecture.md",
       "entry": "resources/inspiration/ben-helbach-light-architecture.md",
       "source": "https://www.instagram.com/p/Dd8pA0Rom1y/"
+    },
+    {
+      "name": "chedil-marak-art-portal",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "animation",
+        "2d-animation",
+        "procreate",
+        "painterly",
+        "illustration",
+        "color"
+      ],
+      "description": "'The art portal' by Chedil K Marak (@chedilkm): a whimsical hand-painted 2D Procreate animation, seen first-person, where reaching hands are pulled into a streaming sunset-orange sky of painterly brush strokes, with a figure floating ahead and drawing cables trailing. Use as reference for painterly 2D animation, first-person 'falling into the art' transitions, and warm, saturated color scripts.",
+      "path": "resources/inspiration/chedil-marak-art-portal.md",
+      "entry": "resources/inspiration/chedil-marak-art-portal.md",
+      "source": "https://www.instagram.com/p/DdRY9ucTES_/",
+      "status": "favorite"
     },
     {
       "name": "chia-amisola-no-gardens",

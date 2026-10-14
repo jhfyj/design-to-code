@@ -75,7 +75,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [itsy-bitsy](fonts/display/itsy-bitsy) | display | Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos tha… | `handwritten` `quirky` `playful` `display` `bubbly` |
 | [typetype](fonts/foundries/typetype) | foundry | TypeType (TT Fonts): a type foundry with a large professional catalog (TT Norms Pro, TT Commons Pro, TT Hoves Pro, TT Neoris, TT Livret,… | `foundry` `commercial` `sans` `serif` `display` `cyrillic` `variable` `trial` |
 
-### Libraries (10)
+### Libraries (11)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -88,9 +88,10 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [lenia](libraries/generative/lenia.md) | generative | Lenia (Bert Chan): a continuous cellular automaton, like Game of Life but with smooth space, time and states, that produces lifelike, org… | `generative` `cellular-automata` `artificial-life` `simulation` `organic` `creative-coding` |
 | [hairline](libraries/illustration/hairline.md) | illustration | Hairline: 33 isometric line-drawing figures (terrain, vault, padlock, router, sieve, laptop…) in SVG that react to the pointer. No depend… | `illustration` `svg` `isometric` `interactive` `empty-state` `react` |
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
+| [drawably](libraries/ui/drawably.md) | ui | drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underline… | `ui` `hand-drawn` `sketch` `playful` `react` `zero-deps` `annotation` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (31)
+### Resources (32)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -111,6 +112,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [akshat-garden-product](resources/inspiration/akshat-garden-product.md) | inspiration | A garden-themed product with a simple idea, lovely interaction and tiny details that make software feel alive (shared by Nina Skrbic). Us… | `instagram` `product-design` `micro-interaction` `delight` `garden` |
 | [avia-restaurant-reel](resources/inspiration/avia-restaurant-reel.md) | inspiration | Restaurant brand reel ('Meet you at Avia.'): moody close-up food and cocktail cinematography cut to music. Commenters call it a trend mad… | `instagram` `video` `brand` `hospitality` `social` `editing` |
 | [ben-helbach-light-architecture](resources/inspiration/ben-helbach-light-architecture.md) | inspiration | Beat-matched light and architecture video ('This good?', #dopamine #architecture #beatmatching). Lighting effects sync to music over real… | `instagram` `video` `motion` `light` `architecture` `beat-sync` |
+| [chedil-marak-art-portal](resources/inspiration/chedil-marak-art-portal.md) | inspiration | 'The art portal' by Chedil K Marak (@chedilkm): a whimsical hand-painted 2D Procreate animation, seen first-person, where reaching hands… | `instagram` `animation` `2d-animation` `procreate` `painterly` `illustration` `color` |
 | [chia-amisola-no-gardens](resources/inspiration/chia-amisola-no-gardens.md) | inspiration | Chia Amisola's 'There Are No Gardens on the Internet' (2026 Hyundai Artlab Digital Commission): a hypertext garden where you click everyt… | `instagram` `web-art` `hypertext` `digital-garden` `interaction` `narrative` |
 | [coding-effects-conic-gradient-poster](resources/inspiration/coding-effects-conic-gradient-poster.md) | inspiration | @coding.effects 'Function Poster' for Canvas createConicGradient(): an animated, interactive explainer laid out like a technical drawing… | `instagram` `creative-coding` `canvas` `explainer` `technical-drawing` `interactive-docs` `gradient` |
 | [field-io-ibm-quantum-compass](resources/inspiration/field-io-ibm-quantum-compass.md) | inspiration | FIELD.IO's visual language for IBM Quantum Compass: forms radiate, converge and align based on quantum states, linking the science to way… | `instagram` `generative` `motion-identity` `ibm` `data-driven` `wayfinding` |
