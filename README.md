@@ -87,11 +87,12 @@ _Nothing yet — see [_templates](_templates/)._
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (25)
+### Resources (26)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [mint-complete-shelf](resources/3d/mint-complete-shelf.md) | 3d | Open-source Three.js experience: a warm editorial 3D bookshelf with 19 procedural hardcovers you can pull out, orbit and inspect. Built w… | `threejs` `3d` `interactive` `bookshelf` `mint` |
+| [rondesignlab](resources/creators/rondesignlab.md) | creators | Ron Design Lab (@rondesignlab, ~100k followers, 1,900+ posts): a UI/UX and branding studio posting polished app and dashboard concepts al… | `creator` `studio` `ui-design` `app-concepts` `dashboards` `instagram` |
 | [ya-demidov](resources/creators/ya-demidov.md) | creators | Yarik Demidov (@ya_demidov): a designer with 13 years' experience who posts interactive creative-coding pieces. Recurring themes are 1-bi… | `creator` `creative-coding` `dithering` `1-bit` `interactive` `poster` `3d` |
 | [claudeers](resources/directories/claudeers.md) | directories | Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands.… | `directory` `skills` `claude` `discovery` |
 | [design-spells](resources/galleries/design-spells.md) | galleries | Design Spells: 340+ design details that feel like magic, covering micro-interactions, easter eggs, skeuomorphic touches, confetti, 404s a… | `gallery` `micro-interaction` `easter-egg` `delight` `motion` `details` |

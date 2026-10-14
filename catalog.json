@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 47,
+  "count": 48,
   "entries": [
     {
       "name": "animos-showreel",
@@ -398,6 +398,23 @@
       "entry": "resources/3d/mint-complete-shelf.md",
       "source": "https://github.com/mintdotgg/mint-playground/blob/main/experiences/complete-shelf/README.md",
       "license": "MIT"
+    },
+    {
+      "name": "rondesignlab",
+      "type": "resource",
+      "category": "creators",
+      "tags": [
+        "creator",
+        "studio",
+        "ui-design",
+        "app-concepts",
+        "dashboards",
+        "instagram"
+      ],
+      "description": "Ron Design Lab (@rondesignlab, ~100k followers, 1,900+ posts): a UI/UX and branding studio posting polished app and dashboard concepts almost daily, for example a phone/thermostat/timer smart-device UI. Use as a high-volume feed of contemporary app UI, dashboard and product-concept visuals when you need many layout and component references quickly.",
+      "path": "resources/creators/rondesignlab.md",
+      "entry": "resources/creators/rondesignlab.md",
+      "source": "https://www.instagram.com/rondesignlab/"
     },
     {
       "name": "ya-demidov",
