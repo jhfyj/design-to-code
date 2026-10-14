@@ -81,7 +81,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [screenshot-to-code](libraries/agent-tools/screenshot-to-code.md) | agent-tools | Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup or Figma frame into clean HTML/Tailwind, React or Vue code using vision… | `screenshot` `image-to-code` `tailwind` `react` `vision` |
 | [spectral-js](libraries/color/spectral-js.md) | color | Spectral.js: a paint-like color mixing library that uses Kubelka-Munk pigment theory, so blue + yellow makes green instead of gray. Inclu… | `color` `mixing` `pigment` `gradients` `generative` `glsl` |
 
-### Resources (17)
+### Resources (18)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -102,6 +102,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [pepepepebrick-av-for-dogs](resources/inspiration/pepepepebrick-av-for-dogs.md) | inspiration | 'What if Audio-Visuals Were Made for Dogs?' (TTXC × MUTEK): an AV performance designed for dogs and humans, using a blue/yellow palette d… | `instagram` `audiovisual` `concept` `accessibility` `color-theory` `performance` |
 | [ya-demidov-1bit-express](resources/inspiration/ya-demidov-1bit-express.md) | inspiration | '1-bit express': interactive 1-bit dithered pixel-art animation (#creativecoding #dithering). Use as reference for dither shaders, 1-bit… | `instagram` `dithering` `1-bit` `creative-coding` `pixel-art` `interactive` |
 | [elaine-yu](resources/portfolios/elaine-yu.md) | portfolios | Elaine Yu's portfolio: playful, transit-ticket themed (FROM home TO play, stops, boarding pass with a live clock) on a saturated cobalt (… | `portfolio` `playful` `metaphor` `blue` `illustration` |
+| [freemockup-video](resources/tools/freemockup-video.md) | tools | freemockup.video: a free browser tool that turns screenshots or screen recordings into polished 3D device mockup videos (phone, laptop an… | `mockup` `video` `device` `portfolio` `launch` `free` |
 
 ### Snippets (0)
 

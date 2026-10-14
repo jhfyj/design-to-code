@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 33,
+  "count": 34,
   "entries": [
     {
       "name": "animos-showreel",
@@ -554,6 +554,24 @@
       "path": "resources/portfolios/elaine-yu.md",
       "entry": "resources/portfolios/elaine-yu.md",
       "source": "https://www.elaineyu.design/",
+      "status": "favorite"
+    },
+    {
+      "name": "freemockup-video",
+      "type": "resource",
+      "category": "tools",
+      "tags": [
+        "mockup",
+        "video",
+        "device",
+        "portfolio",
+        "launch",
+        "free"
+      ],
+      "description": "freemockup.video: a free browser tool that turns screenshots or screen recordings into polished 3D device mockup videos (phone, laptop and other scenes). No login, no watermark, free 4K export. Use when making case-study hero videos, portfolio reels, launch clips or social posts that show an app or website in a device.",
+      "path": "resources/tools/freemockup-video.md",
+      "entry": "resources/tools/freemockup-video.md",
+      "source": "https://www.freemockup.video/",
       "status": "favorite"
     }
   ]
