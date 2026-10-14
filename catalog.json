@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 42,
+  "count": 44,
   "entries": [
     {
       "name": "animos-showreel",
@@ -377,6 +377,25 @@
       "license": "MIT"
     },
     {
+      "name": "ya-demidov",
+      "type": "resource",
+      "category": "creators",
+      "tags": [
+        "creator",
+        "creative-coding",
+        "dithering",
+        "1-bit",
+        "interactive",
+        "poster",
+        "3d"
+      ],
+      "description": "Yarik Demidov (@ya_demidov): a designer with 13 years' experience who posts interactive creative-coding pieces. Recurring themes are 1-bit and dithered visuals, posters that come alive, 3D, and riffs on old art (e.g. Yoshitoshi woodblock prints). Use as an ongoing source of interactive-poster and dithering inspiration; follow for new work.",
+      "path": "resources/creators/ya-demidov.md",
+      "entry": "resources/creators/ya-demidov.md",
+      "source": "https://www.instagram.com/ya_demidov/",
+      "status": "favorite"
+    },
+    {
       "name": "claudeers",
       "type": "resource",
       "category": "directories",
@@ -596,6 +615,24 @@
       "path": "resources/inspiration/filatov-experimental-graphics.md",
       "entry": "resources/inspiration/filatov-experimental-graphics.md",
       "source": "https://www.instagram.com/p/Dd9NKvQDe5B/"
+    },
+    {
+      "name": "oliver-hamrin-poster-drafts",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "poster",
+        "typography",
+        "film-poster",
+        "collage",
+        "type-specimen"
+      ],
+      "description": "Oliver Hamrin's 'recent throwaways/drafts': nine posters mixing film key art (True Detective, The Place Beyond the Pines, American Psycho) with hand-scrawled titles, kinetic and displaced type specimens (Paper Mono), wireframe-sphere grids on orange, pixel-block mountains and torn satellite-photo collage. Use as reference for expressive poster typography, film-poster redesigns and type-over-image treatments.",
+      "path": "resources/inspiration/oliver-hamrin-poster-drafts.md",
+      "entry": "resources/inspiration/oliver-hamrin-poster-drafts.md",
+      "source": "https://www.instagram.com/p/Dd1_E7xiIjj/",
+      "status": "favorite"
     },
     {
       "name": "pepepepebrick-av-for-dogs",
