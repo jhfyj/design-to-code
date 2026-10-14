@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 68,
+  "count": 71,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1138,6 +1138,25 @@
       "status": "favorite"
     },
     {
+      "name": "letterform-archive",
+      "type": "resource",
+      "category": "references",
+      "tags": [
+        "reference",
+        "typography",
+        "lettering",
+        "design-history",
+        "archive",
+        "museum",
+        "education"
+      ],
+      "description": "Letterform Archive (San Francisco): a nonprofit museum and archive of lettering, typography, calligraphy and graphic design, with a free Online Archive of digitized collection items, exhibitions, tours, research visits, education programs and published books. Use for deep type and graphic-design history, primary-source references for lettering and type projects, and learning.",
+      "path": "resources/references/letterform-archive.md",
+      "entry": "resources/references/letterform-archive.md",
+      "source": "https://letterformarchive.org/",
+      "status": "favorite"
+    },
+    {
       "name": "effect-app",
       "type": "resource",
       "category": "tools",
@@ -1196,6 +1215,41 @@
       "path": "resources/tools/glyph-immersive.md",
       "entry": "resources/tools/glyph-immersive.md",
       "source": "https://glyph.kateander.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "same-energy",
+      "type": "resource",
+      "category": "tools",
+      "tags": [
+        "tool",
+        "visual-search",
+        "moodboard",
+        "inspiration",
+        "art-direction"
+      ],
+      "description": "Same Energy: a visual search engine (beta) that finds images with the same mood, style or aesthetic as one you click or upload, not the same keywords. Has collections and themed feeds. Use for building moodboards, finding references in a specific style, and widening an art direction from one strong image.",
+      "path": "resources/tools/same-energy.md",
+      "entry": "resources/tools/same-energy.md",
+      "source": "https://same.energy/",
+      "status": "favorite"
+    },
+    {
+      "name": "soot-spiral",
+      "type": "resource",
+      "category": "tools",
+      "tags": [
+        "tool",
+        "visual-search",
+        "moodboard",
+        "infinite-canvas",
+        "spatial-ui",
+        "inspiration"
+      ],
+      "description": "SOOT Spiral: an infinite, zoomable visual-search canvas where images are scattered along meandering dotted paths. Click anywhere to explore by similarity or search. 'Map your World' syncs Instagram, TikTok, Pinterest, X, YouTube, Are.na, Dropbox, Figma and Google Drive into one connected, searchable map. Use for visual research and moodboarding by vibe, and as a reference for spatial, map-like ways to browse a large collection.",
+      "path": "resources/tools/soot-spiral.md",
+      "entry": "resources/tools/soot-spiral.md",
+      "source": "https://spiral.soot.com/",
       "status": "favorite"
     }
   ]
