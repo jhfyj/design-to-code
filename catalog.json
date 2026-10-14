@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 39,
+  "count": 40,
   "entries": [
     {
       "name": "animos-showreel",
@@ -576,6 +576,25 @@
       "path": "resources/inspiration/pepepepebrick-av-for-dogs.md",
       "entry": "resources/inspiration/pepepepebrick-av-for-dogs.md",
       "source": "https://www.instagram.com/p/DeZgV_rGm5b/"
+    },
+    {
+      "name": "tee-ken-ng-shadow-game",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "installation",
+        "projection",
+        "touchdesigner",
+        "godot",
+        "tangible",
+        "game"
+      ],
+      "description": "Tee Ken Ng's 'Plato's game': a projected platformer where real objects' shadows become the level. A webcam reads the shadows, TouchDesigner turns them into a collision map, and Godot uses it as live physics. Use as reference for physical-digital installations, projection mapping, camera-as-input interactions and playful tangible interfaces.",
+      "path": "resources/inspiration/tee-ken-ng-shadow-game.md",
+      "entry": "resources/inspiration/tee-ken-ng-shadow-game.md",
+      "source": "https://www.instagram.com/p/DeB5R7DhJjC/",
+      "status": "favorite"
     },
     {
       "name": "ya-demidov-1bit-express",
