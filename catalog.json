@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 40,
+  "count": 41,
   "entries": [
     {
       "name": "animos-showreel",
@@ -282,6 +282,25 @@
       "path": "libraries/color/spectral-js.md",
       "entry": "libraries/color/spectral-js.md",
       "source": "https://github.com/rvanwijnen/spectral.js",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "fishdraw",
+      "type": "library",
+      "category": "generative",
+      "tags": [
+        "generative",
+        "procedural",
+        "svg",
+        "plotter",
+        "illustration",
+        "creative-coding"
+      ],
+      "description": "fishdraw (Lingdong Huang): procedurally generates detailed, engraving-style drawings of imaginary fish with pseudo-Latin names. It's a single dependency-free JS file that outputs polylines as SVG, animated SVG (SMIL), JSON or CSV, built for pen plotters. Use for generative illustration, seeded unique artwork (one fish per user or ID), plotter art, or as a study of procedural drawing techniques.",
+      "path": "libraries/generative/fishdraw.md",
+      "entry": "libraries/generative/fishdraw.md",
+      "source": "https://github.com/LingDong-/fishdraw/tree/a514372de1d05b4aa32a9e35aadec9a5299689a2",
       "license": "MIT",
       "status": "favorite"
     },
