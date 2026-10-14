@@ -71,7 +71,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 
 _Nothing yet — see [_templates](_templates/)._
 
-### Libraries (5)
+### Libraries (6)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -80,6 +80,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [rivet-design](libraries/agent-tools/rivet-design.md) | agent-tools | Rivet: a local visual editor for web apps. Click elements in your running app, tweak them visually, and AI writes the code changes; it ca… | `visual-editor` `ai` `local` `cli` |
 | [screenshot-to-code](libraries/agent-tools/screenshot-to-code.md) | agent-tools | Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup or Figma frame into clean HTML/Tailwind, React or Vue code using vision… | `screenshot` `image-to-code` `tailwind` `react` `vision` |
 | [spectral-js](libraries/color/spectral-js.md) | color | Spectral.js: a paint-like color mixing library that uses Kubelka-Munk pigment theory, so blue + yellow makes green instead of gray. Inclu… | `color` `mixing` `pigment` `gradients` `generative` `glsl` |
+| [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 
 ### Resources (18)
 
