@@ -75,12 +75,15 @@
         "animation",
         "ui",
         "taste",
+        "polish",
+        "review",
         "external"
       ],
-      "description": "External skill pack by Emil Kowalski for UI and animation taste (easing, motion review, picking UI libraries, Apple-style design). Use when building or reviewing interface animations and polish.",
+      "description": "External skill pack by Emil Kowalski (ex-Vercel/Linear, MIT, ~46k★) for UI and animation craft. 15 skills covering building and reviewing animations, animation performance, motion vocabulary, Apple-style fluid design, stress-testing UI with bad data, picking UI libraries, making web apps feel native on mobile, prototyping variants, Sonner toasts, Expo/React Native motion and Swift. Use when building, polishing or reviewing interface motion and UI details.",
       "path": "skills/emil-kowalski",
       "entry": "skills/emil-kowalski/README.md",
       "source": "https://github.com/emilkowalski/skills",
+      "license": "MIT",
       "status": "favorite"
     },
     {
