@@ -29,3 +29,8 @@ Full-page website screenshots, curated daily.
 | [Visual Journal](visual-journal.md) | Branding, editorial and print |
 | [Design Everywhere](design-everywhere.md) | Studio packaging and identity work, credited to the studio |
 | [It's Nice That](its-nice-that.md) | Cross-discipline magazine, new talent |
+| [Minimal Gallery](minimal-gallery.md) | Quiet, minimal sites, filterable by about 40 site types |
+| [Dark Design](dark-design.md) | Dark-themed websites only |
+| [on.design](on-design.md) | Invite-only community of independent designers and studios |
+| [AI UX Playground](aiux-playground.md) | Live, forkable AI UI demos, shaders and patterns |
+| [Refero Styles](../../libraries/agent-tools/refero-styles.md) | 2,000+ sites as DESIGN.md files for agents |

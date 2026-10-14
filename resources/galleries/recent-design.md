@@ -16,3 +16,7 @@ The tagline is "The best design inspiration on the Internet."
 - **OG Images** and **App Icons**: small formats that are easy to get wrong.
 - **Skills** and **Tools** tabs: worth checking for new agent skills to add here.
 - **Jobs**: design and design-engineering roles.
+
+## Godly
+
+**godly.website now redirects here** (`recent.design/?ref=godly`). Godly ("astronomically good web design inspiration") appears to have merged into Recent, so old Godly bookmarks land on this site.
