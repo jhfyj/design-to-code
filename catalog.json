@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 57,
+  "count": 58,
   "entries": [
     {
       "name": "animos-showreel",
@@ -992,6 +992,27 @@
       "path": "resources/tools/freemockup-video.md",
       "entry": "resources/tools/freemockup-video.md",
       "source": "https://www.freemockup.video/",
+      "status": "favorite"
+    },
+    {
+      "name": "glyph-immersive",
+      "type": "resource",
+      "category": "tools",
+      "tags": [
+        "tool",
+        "glyphs",
+        "grid",
+        "pixel",
+        "modular",
+        "icons",
+        "svg",
+        "type-design",
+        "open-source"
+      ],
+      "description": "GLYPH Immersive (Kate Ander): a free, open-source browser tool for drawing modular glyphs, symbols and patterns on a constrained dot or pixel grid. Set width, height, spacing, corner, shape and edge style, wander or zoom, insert a reference image, and download SVG. It comes with an essay and reading list on grid history (Andean textiles, kolam, Hangul, Bauhaus, Wim Crouwel, Gego, Lance Wyman's Mexico 68). Use for designing custom pixel or modular icons, logomarks, letterforms and patterns, or for learning about grid systems.",
+      "path": "resources/tools/glyph-immersive.md",
+      "entry": "resources/tools/glyph-immersive.md",
+      "source": "https://glyph.kateander.com/",
       "status": "favorite"
     }
   ]
