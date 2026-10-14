@@ -84,7 +84,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [hairline](libraries/illustration/hairline.md) | illustration | Hairline: 33 isometric line-drawing figures (terrain, vault, padlock, router, sieve, laptop…) in SVG that react to the pointer. No depend… | `illustration` `svg` `isometric` `interactive` `empty-state` `react` |
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 
-### Resources (18)
+### Resources (20)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -105,6 +105,8 @@ _Nothing yet — see [_templates](_templates/)._
 | [pepepepebrick-av-for-dogs](resources/inspiration/pepepepebrick-av-for-dogs.md) | inspiration | 'What if Audio-Visuals Were Made for Dogs?' (TTXC × MUTEK): an AV performance designed for dogs and humans, using a blue/yellow palette d… | `instagram` `audiovisual` `concept` `accessibility` `color-theory` `performance` |
 | [ya-demidov-1bit-express](resources/inspiration/ya-demidov-1bit-express.md) | inspiration | '1-bit express': interactive 1-bit dithered pixel-art animation (#creativecoding #dithering). Use as reference for dither shaders, 1-bit… | `instagram` `dithering` `1-bit` `creative-coding` `pixel-art` `interactive` |
 | [elaine-yu](resources/portfolios/elaine-yu.md) | portfolios | Elaine Yu's portfolio: playful, transit-ticket themed (FROM home TO play, stops, boarding pass with a live clock) on a saturated cobalt (… | `portfolio` `playful` `metaphor` `blue` `illustration` |
+| [royden](resources/portfolios/royden.md) | portfolios | Royden's portfolio (royden.so), saved as a favorite portfolio reference. Not reviewed yet, so fill in what makes it good and when to use it. | `portfolio` |
+| [the-kumquatery](resources/portfolios/the-kumquatery.md) | portfolios | The Kumquatery (Aileen's design studio): a juicy, whimsical studio portfolio on full-bleed kumquat orange (#FF4E20) with white type, an E… | `portfolio` `studio` `playful` `orange` `serif-sans` `figma-motif` |
 | [freemockup-video](resources/tools/freemockup-video.md) | tools | freemockup.video: a free browser tool that turns screenshots or screen recordings into polished 3D device mockup videos (phone, laptop an… | `mockup` `video` `device` `portfolio` `launch` `free` |
 
 ### Snippets (0)

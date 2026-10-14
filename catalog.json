@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 37,
+  "count": 39,
   "entries": [
     {
       "name": "animos-showreel",
@@ -609,6 +609,37 @@
       "path": "resources/portfolios/elaine-yu.md",
       "entry": "resources/portfolios/elaine-yu.md",
       "source": "https://www.elaineyu.design/",
+      "status": "favorite"
+    },
+    {
+      "name": "royden",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio"
+      ],
+      "description": "Royden's portfolio (royden.so), saved as a favorite portfolio reference. Not reviewed yet, so fill in what makes it good and when to use it.",
+      "path": "resources/portfolios/royden.md",
+      "entry": "resources/portfolios/royden.md",
+      "source": "https://royden.so/",
+      "status": "inbox"
+    },
+    {
+      "name": "the-kumquatery",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "studio",
+        "playful",
+        "orange",
+        "serif-sans",
+        "figma-motif"
+      ],
+      "description": "The Kumquatery (Aileen's design studio): a juicy, whimsical studio portfolio on full-bleed kumquat orange (#FF4E20) with white type, an Editorial New serif mixed with Hanken Grotesk, and Figma-UI easter eggs (dimension labels, keyboard-shortcut chips) scattered through it. Use as inspiration for a playful, personality-first studio or freelance portfolio that still reads as senior.",
+      "path": "resources/portfolios/the-kumquatery.md",
+      "entry": "resources/portfolios/the-kumquatery.md",
+      "source": "https://www.thekumquatery.com/",
       "status": "favorite"
     },
     {
