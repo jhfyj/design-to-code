@@ -19,6 +19,7 @@ This repo is a **library to pull from**, not a project to build. When a user say
 
 | Type | Do this |
 |---|---|
+| `brand` | Copy its `DESIGN.md` into the project root and follow it for tokens, type and components. Read the brand's `README.md` for live-check corrections and font substitutes. Never ship the brand's logo or paid fonts in the user's work. |
 | `skill` | Copy the whole folder to the project's `.claude/skills/<name>/`. Keep `references/` and `scripts/` with it. If the entry has a `source` URL instead of files (an external skill pack), install from that source as its README says. |
 | `font` | Copy the font files to the project's font folder (e.g. `public/fonts/`) and use the `@font-face` block in the font's README. Check `license` — some are personal-use only; warn the user if the project is commercial. |
 | `library` | Install with the command in the entry (`npm i …` or the CDN `<script>`). Follow the "Notes / gotchas" section. |
@@ -47,7 +48,11 @@ When the user asks you to add something here:
 | `tags` | no | `[motion, scroll, webgl]` |
 | `source` | no | upstream URL |
 | `license` | fonts: yes | e.g. `OFL`, `MIT`, `personal-use` |
-| `status` | no | `favorite`, `trying`, `archived` |
+| `status` | no | `favorite`, `trying`, `archived`, `inbox` (saved by the extension, not triaged yet) |
+
+### Inbox triage
+
+The browser extension saves entries with `status: inbox` and a quick description. When the user asks to "triage the inbox": find those entries in `catalog.json`, visit each source, rewrite `description` as "… Use when …", fix the tags and category (move the file if needed), then set `status` to `trying` or `favorite`, or delete the entry if they say so.
 
 Skills follow the Claude `SKILL.md` format, so extra fields go under `metadata:` (the index reads both):
 

@@ -10,7 +10,8 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 
 | Folder | What goes here | One entry is… |
 |---|---|---|
-| [`skills/`](skills/) | Agent skills (Claude `SKILL.md` format) | a folder with `SKILL.md` + optional `references/`, `scripts/` |
+| [`skills/`](skills/) | Agent skills (Claude `SKILL.md` format), or pointers to external skill packs | a folder with `SKILL.md` (mine) or `README.md` (external) |
+| [`brands/`](brands/) | Brand kits of sites I admire | a folder with `README.md` + `DESIGN.md` (+ `logo.svg`) |
 | [`fonts/`](fonts/) | Niche and favorite typefaces | a folder with `README.md` + font files + license |
 | [`libraries/`](libraries/) | Code libraries and packages I like | one `.md` file, grouped in category subfolders |
 | [`resources/`](resources/) | Articles, tools, inspiration, references | one `.md` file, grouped in category subfolders |
@@ -27,6 +28,8 @@ Every entry starts with a small frontmatter block (`name`, `description`, `categ
 4. Commit.
 
 Or just tell Claude: *"Add this to my design-to-code repo"* and hand it the file or link.
+
+**Fastest:** the [browser extension](extension/) saves the current page in one click (Alt+Shift+S), with a screenshot. A GitHub Action rebuilds the catalog after every save.
 
 ## Using it in a new project
 
@@ -67,13 +70,14 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 
 _Nothing yet — see [_templates](_templates/)._
 
-### Libraries (3)
+### Libraries (4)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [awesome-design-md](libraries/agent-tools/awesome-design-md.md) | agent-tools | VoltAgent's collection of DESIGN.md files (about 80 brands: Linear, Stripe, Vercel, Notion, Apple, Figma, ElevenLabs…) that describe each… | `design-md` `brand` `tokens` `agents` |
 | [rivet-design](libraries/agent-tools/rivet-design.md) | agent-tools | Rivet: a local visual editor for web apps. Click elements in your running app, tweak them visually, and AI writes the code changes; it ca… | `visual-editor` `ai` `local` `cli` |
 | [screenshot-to-code](libraries/agent-tools/screenshot-to-code.md) | agent-tools | Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup or Figma frame into clean HTML/Tailwind, React or Vue code using vision… | `screenshot` `image-to-code` `tailwind` `react` `vision` |
+| [spectral-js](libraries/color/spectral-js.md) | color | Spectral.js: a paint-like color mixing library that uses Kubelka-Munk pigment theory, so blue + yellow makes green instead of gray. Inclu… | `color` `mixing` `pigment` `gradients` `generative` `glsl` |
 
 ### Resources (11)
 

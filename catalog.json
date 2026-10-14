@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 24,
+  "count": 25,
   "entries": [
     {
       "name": "animos-showreel",
@@ -167,7 +167,7 @@
     },
     {
       "name": "awesome-design-md",
-      "type": "librarie",
+      "type": "library",
       "category": "agent-tools",
       "tags": [
         "design-md",
@@ -184,7 +184,7 @@
     },
     {
       "name": "rivet-design",
-      "type": "librarie",
+      "type": "library",
       "category": "agent-tools",
       "tags": [
         "visual-editor",
@@ -200,7 +200,7 @@
     },
     {
       "name": "screenshot-to-code",
-      "type": "librarie",
+      "type": "library",
       "category": "agent-tools",
       "tags": [
         "screenshot",
@@ -214,6 +214,25 @@
       "entry": "libraries/agent-tools/screenshot-to-code.md",
       "source": "https://github.com/abi/screenshot-to-code",
       "license": "MIT"
+    },
+    {
+      "name": "spectral-js",
+      "type": "library",
+      "category": "color",
+      "tags": [
+        "color",
+        "mixing",
+        "pigment",
+        "gradients",
+        "generative",
+        "glsl"
+      ],
+      "description": "Spectral.js: a paint-like color mixing library that uses Kubelka-Munk pigment theory, so blue + yellow makes green instead of gray. Includes a GLSL version for shaders. Use for gradients, generative art, painting or blending UIs, and color pickers where mixes should feel physical rather than RGB-muddy.",
+      "path": "libraries/color/spectral-js.md",
+      "entry": "libraries/color/spectral-js.md",
+      "source": "https://github.com/rvanwijnen/spectral.js",
+      "license": "MIT",
+      "status": "favorite"
     },
     {
       "name": "mint-complete-shelf",

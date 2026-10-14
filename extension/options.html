@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>design-to-code settings</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="options">
+  <main>
+    <h1>Save to design-to-code</h1>
+    <p class="muted">Saves go straight into your GitHub repo as markdown entries. The repo is the database.</p>
+
+    <form id="form">
+      <div class="row">
+        <label class="grow">Owner <input id="owner" required /></label>
+        <label class="grow">Repo <input id="repo" required /></label>
+        <label>Branch <input id="branch" required /></label>
+      </div>
+      <label>GitHub token
+        <input id="token" type="password" autocomplete="off" placeholder="github_pat_…" />
+      </label>
+      <p class="muted small">
+        Create a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>
+        → Repository access: <em>only</em> this repo → Permissions: <strong>Contents: Read and write</strong>.
+        It's stored only in this browser profile (<code>chrome.storage.local</code>).
+      </p>
+      <div class="row">
+        <button type="submit">Save settings</button>
+        <button type="button" id="test" class="secondary">Test connection</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

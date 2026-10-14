@@ -1,0 +1,32 @@
+name: Rebuild catalog
+
+# Every save from the browser extension (or a manual commit) lands here.
+# This regenerates catalog.json + the README tables so they never drift.
+on:
+  push:
+    branches: [main]
+    paths-ignore: [catalog.json, README.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build-index.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json README.md
+          git diff --cached --quiet || git commit -m "Rebuild catalog" && git pull --rebase && git push

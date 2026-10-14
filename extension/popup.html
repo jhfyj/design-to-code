@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <header>
+      <strong>design-to-code</strong>
+      <a href="#" id="openRepo" class="muted">open repo ↗</a>
+    </header>
+
+    <div id="setup" class="notice" hidden>
+      Add your GitHub token first. <a href="#" id="openOptions">Open settings</a>
+    </div>
+
+    <form id="form">
+      <div id="preview" class="preview" hidden><img id="previewImg" alt="" /></div>
+
+      <label>Type
+        <select id="type"></select>
+      </label>
+
+      <div class="row">
+        <label class="grow">Name (slug)
+          <input id="slug" required pattern="[a-z0-9-]+" />
+        </label>
+        <label id="categoryWrap">Category
+          <input id="category" list="categories" />
+          <datalist id="categories"></datalist>
+        </label>
+      </div>
+
+      <label>Title
+        <input id="title" />
+      </label>
+
+      <label>Use when… <span class="muted">(what agents match on)</span>
+        <textarea id="description" rows="3" required></textarea>
+      </label>
+
+      <label>Tags <span class="muted">(comma separated)</span>
+        <input id="tags" placeholder="motion, webgl, editorial" />
+      </label>
+
+      <label>Notes
+        <textarea id="notes" rows="2" placeholder="Why I saved it, what to steal"></textarea>
+      </label>
+
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="shot" checked /> Screenshot</label>
+        <label class="check"><input type="checkbox" id="favorite" /> Favorite</label>
+      </div>
+
+      <button id="save" type="submit">Save</button>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

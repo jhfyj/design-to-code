@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SECTIONS = ["skills", "brands", "fonts", "libraries", "resources", "snippets"];
+const TYPE_OF = { skills: "skill", brands: "brand", fonts: "font", libraries: "library", resources: "resource", snippets: "snippet" };
 // Which file in a folder is the entry. A folder with none of these is just a grouping folder.
 const ENTRY_FILES = ["SKILL.md", "README.md"];
 
@@ -39,7 +40,10 @@ function parseValue(v) {
     return v.slice(1, -1).split(",").map((s) => unquote(s.trim())).filter(Boolean);
   return unquote(v);
 }
-const unquote = (s) => s.replace(/^["'](.*)["']$/, "$1");
+const unquote = (s) => {
+  if (/^".*"$/.test(s)) try { return JSON.parse(s); } catch {}
+  return s.replace(/^["'](.*)["']$/, "$1");
+};
 
 function walk(dir, section, entries) {
   for (const name of readdirSync(dir).sort()) {
@@ -64,7 +68,7 @@ function addEntry(file, path, section, entries) {
   const parts = rel(path).split("/");
   entries.push({
     name: meta.name || basename(path, ".md"),
-    type: section.replace(/s$/, ""),
+    type: TYPE_OF[section],
     category: meta.category || (parts.length > 2 ? parts[1] : "general"),
     tags: meta.tags || [],
     description: meta.description || "",
@@ -89,7 +93,7 @@ const esc = (s) => String(s).replaceAll("|", "\\|").replace(/\s+/g, " ");
 const short = (s) => (s.length > 140 ? s.slice(0, 137).trimEnd() + "…" : s);
 let md = "";
 for (const s of SECTIONS) {
-  const list = entries.filter((e) => e.type === s.replace(/s$/, ""));
+  const list = entries.filter((e) => e.type === TYPE_OF[s]);
   md += `\n### ${s[0].toUpperCase() + s.slice(1)} (${list.length})\n\n`;
   if (!list.length) { md += `_Nothing yet — see [_templates](_templates/)._\n`; continue; }
   md += "| Name | Category | What it's for | Tags |\n|---|---|---|---|\n";
