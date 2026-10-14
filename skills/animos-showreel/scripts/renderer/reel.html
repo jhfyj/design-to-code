@@ -1,0 +1,372 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #111; overflow: hidden; }
+  #stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #111;
+           font-family: "Segoe UI", Arial, sans-serif; }
+  .card { position: absolute; left: 0; top: 0; border-radius: 18px; overflow: hidden;
+          box-shadow: 0 28px 60px rgba(0,0,0,.5), 0 6px 16px rgba(0,0,0,.35);
+          transform-origin: 50% 50%; will-change: transform; backface-visibility: hidden; }
+  .card > canvas, .card > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .p3d { position: absolute; inset: 0; transform-style: preserve-3d; }
+</style></head>
+<body><div id="stage"></div>
+<script>
+const MEDIA = new URLSearchParams(location.search).get('media');
+const stage = document.getElementById('stage');
+
+// ---------- helpers ----------
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = k => 1 - Math.pow(1 - k, 3);
+const eIn = k => k * k * k;
+const eInOut = k => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const eBack = k => { const c = 1.70158, c3 = c + 1; return 1 + c3 * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
+const snappy = k => k < .5 ? 16 * Math.pow(k, 5) : 1 - Math.pow(-2 * k + 2, 5) / 2;
+
+function el(tag, cls, parent = stage) { const e = document.createElement(tag); if (cls) e.className = cls; parent.appendChild(e); return e; }
+
+const videos = {};
+function loadVideo(name) {
+  return new Promise((res, rej) => {
+    const v = document.createElement('video');
+    v.muted = true; v.preload = 'auto'; v.src = `${MEDIA}/${name}`;
+    v.onloadeddata = () => { videos[name] = v; res(v); };
+    v.onerror = () => rej(new Error('video ' + name));
+  });
+}
+function loadImg(name) {
+  return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('img ' + name)); i.src = `${MEDIA}/${name}`; });
+}
+function seek(v, t) {
+  const d = v.duration - 0.04;
+  t = ((t % d) + d) % d;
+  if (Math.abs(v.currentTime - t) < 0.001) return Promise.resolve();
+  return new Promise(r => { v.addEventListener('seeked', r, { once: true }); v.currentTime = t; });
+}
+// Video card: a canvas inside a rounded card div.
+function videoCard(w, h, parent = stage) {
+  const c = el('div', 'card', parent); c.style.width = w + 'px'; c.style.height = h + 'px';
+  const cv = el('canvas', '', c); cv.width = w; cv.height = h;
+  return { div: c, cv, ctx: cv.getContext('2d'), w, h };
+}
+function drawCover(ctx, src, w, h) {
+  const sw = src.videoWidth || src.naturalWidth || src.width, sh = src.videoHeight || src.naturalHeight || src.height;
+  const s = Math.max(w / sw, h / sh), dw = sw * s, dh = sh * s;
+  ctx.drawImage(src, (w - dw) / 2, (h - dh) / 2, dw, dh);
+}
+// Draw jobs: [{video, time, targets:[{ctx,w,h}]}]; seeks each video once per distinct time.
+async function drawJobs(jobs) {
+  for (const j of jobs) { await seek(j.video, j.time); for (const tg of j.targets) drawCover(tg.ctx, j.video, tg.w, tg.h); }
+}
+const T = (x, y, extra = '') => `translate(${x}px, ${y}px) ${extra}`;
+
+// ---------- scenes ----------
+const SCENES = {};
+
+// 1. Center Stage — Playground. Cards travel through centre with a ghost trail.
+SCENES.center = {
+  dur: 4.0,
+  async setup() {
+    await loadVideo('pg_title.mp4'); await loadVideo('pg_burst.mp4');
+    const W = 1240, H = Math.round(W * 868 / 1296);
+    this.W = W; this.H = H;
+    this.cards = ['pg_title.mp4', 'pg_burst.mp4'].map(src => {
+      const ghosts = [0.26, 0.14, 0.06].map(op => ({ ...videoCard(W, H), op }));
+      ghosts.forEach(g => { g.div.style.boxShadow = 'none'; });
+      return { src, ghosts, main: videoCard(W, H) };
+    });
+  },
+  pos(i, t) {
+    // returns {x, s, vis}; x is centre offset in px
+    const enter = i === 0 ? [0, 0.5] : [1.75, 2.25], exit = i === 0 ? [1.75, 2.25] : [99, 100];
+    if (t < enter[0] || t > exit[1]) return { vis: false };
+    let x, s;
+    if (t < enter[1]) { const k = snappy(seg(t, ...enter)); x = lerp(1500, 0, k); s = lerp(.86, 1, k); }
+    else if (t < exit[0]) { x = 0; s = 1; }
+    else { const k = snappy(seg(t, ...exit)); x = lerp(0, -1500, k); s = lerp(1, .86, k); }
+    return { vis: true, x, s };
+  },
+  async frame(t) {
+    const jobs = [];
+    this.cards.forEach((c, i) => {
+      const local = i === 0 ? 2.0 + t : 5.0 + (t - 1.75);
+      const place = (card, tt, op) => {
+        const p = this.pos(i, tt);
+        card.div.style.display = p.vis ? 'block' : 'none';
+        if (!p.vis) return false;
+        card.div.style.opacity = op;
+        card.div.style.transform = T(960 - this.W / 2 + p.x, 540 - this.H / 2, `scale(${p.s})`);
+        return true;
+      };
+      const targets = [];
+      if (place(c.main, t, 1)) targets.push(c.main);
+      c.ghosts.forEach((g, k) => { if (place(g, t - 0.045 * (k + 1), g.op)) targets.push(g); });
+      if (targets.length) jobs.push({ video: videos[c.src], time: Math.max(0, local), targets });
+    });
+    // ghosts must sit behind their card
+    this.cards.forEach(c => { c.ghosts.forEach(g => g.div.style.zIndex = 1); c.main.div.style.zIndex = 2; });
+    await drawJobs(jobs);
+  }
+};
+
+// 2. Totem Wall — World Clock. Concave wall of city tiles scrolling up; opens zoomed into Madrid.
+SCENES.totem = {
+  dur: 5.0,
+  async setup() {
+    for (let i = 1; i <= 8; i++) await loadVideo(`city${i}.mp4`);
+    this.cw = 360; this.ch = 450; this.gap = 22; this.R = 1500;
+    this.persp = el('div', 'p3d'); this.persp.style.perspective = '1200px';
+    this.zoom = el('div', 'p3d', this.persp);
+    this.wall = el('div', 'p3d', this.zoom);
+    this.cols = []; this.pool = [];
+    for (let k = 0; k < 9 * 6; k++) this.pool.push(videoCard(this.cw, this.ch, this.wall));
+  },
+  async frame(t) {
+    const { cw, ch, gap, R } = this;
+    const zk = eInOut(seg(t, 0, 1.7));
+    const scale = lerp(2.0, 1.0, zk);
+    this.zoom.style.transform = `scale(${scale})`;
+    const pitch = ch + gap, scroll = 150 * t;              // px the wall has moved up
+    const step = (cw + gap) / R;                            // radians per column
+    const groups = {};
+    let n = 0;
+    for (let c = -4; c <= 4; c++) {
+      const th = c * step;
+      const r0 = Math.floor((scroll - 700) / pitch), r1 = Math.ceil((scroll + 700) / pitch);
+      for (let r = r0; r <= r1; r++) {
+        const card = this.pool[n++]; if (!card) break;
+        const y = r * pitch - scroll;
+        const idx = (((c * 3 + r * 5) % 8) + 8) % 8;
+        card.div.style.display = 'block';
+        card.div.style.transform =
+          `translate3d(${960 - cw / 2}px, ${540 - ch / 2 + y}px, ${R}px) rotateY(${-th}rad) translateZ(${-R}px)`;
+        card.div.style.opacity = clamp(1.15 - Math.abs(c) * 0.12) * clamp(1.6 - Math.abs(y) / 900);
+        (groups[idx] ||= []).push(card);
+      }
+    }
+    for (; n < this.pool.length; n++) this.pool[n].div.style.display = 'none';
+    const jobs = Object.entries(groups).map(([idx, targets]) => ({ video: videos[`city${+idx + 1}.mp4`], time: t, targets }));
+    await drawJobs(jobs);
+  }
+};
+
+// 3. Focus Shift — Club Fest. Main view + rail; focus steps through the poster states.
+SCENES.focus = {
+  dur: 4.5,
+  async setup() {
+    await loadVideo('club_process.mp4');
+    this.imgs = [null, ...(await Promise.all(['club_dark.jpg', 'club_light.jpg', 'club_final.jpg'].map(loadImg)))];
+    const MW = 1380, MH = Math.round(MW * 993 / 1920);
+    const RW = 300, RH = Math.round(RW * 993 / 1920), gapR = 22;
+    this.MW = MW; this.MH = MH; this.RW = RW; this.RH = RH;
+    const left = 96, top = 540 - MH / 2;
+    this.mainPos = [left, top];
+    this.main = [0, 1].map(() => videoCard(MW, MH));
+    const railH = 4 * RH + 3 * gapR, rx = left + MW + 48, ry = 540 - railH / 2;
+    this.rail = [0, 1, 2, 3].map(i => { const c = videoCard(RW, RH); c.x = rx; c.y = ry + i * (RH + gapR); c.div.style.borderRadius = '10px'; return c; });
+    this.switches = [2.2, 2.95, 3.7];
+  },
+  active(t) { return this.switches.filter(s => t >= s).length; },
+  async frame(t) {
+    const a = this.active(t);
+    const lastSwitch = a ? this.switches[a - 1] : -9;
+    const k = eOut(seg(t, lastSwitch, lastSwitch + 0.4));
+    const [mx, my] = this.mainPos;
+    // incoming (top) and outgoing (under) main cards
+    const [top, under] = this.main;
+    top.div.style.zIndex = 3; under.div.style.zIndex = 2;
+    top.div.style.transform = T(mx + lerp(80, 0, a ? k : 1), my, `scale(${lerp(.97, 1, a ? k : 1)})`);
+    top.div.style.opacity = a ? k : 1;
+    under.div.style.display = a ? 'block' : 'none';
+    under.div.style.transform = T(mx, my, `scale(${lerp(1, .97, k)})`);
+    const entrance = i => eOut(seg(t, 0.05 * i, 0.05 * i + 0.45));
+    this.rail.forEach((c, i) => {
+      const e = entrance(i);
+      c.div.style.transform = T(c.x + lerp(60, 0, e), c.y);
+      c.div.style.opacity = (i === a ? 1 : 0.42) * e;
+      c.div.style.outline = i === a ? '3px solid rgba(255,255,255,.9)' : 'none';
+      c.div.style.outlineOffset = '3px';
+    });
+    const procT = 7.0 + t * 0.9;
+    const paint = (card, i) => { if (i === 0) return null; drawCover(card.ctx, this.imgs[i], card.w, card.h); return true; };
+    const jobs = [];
+    const procTargets = [this.rail[0]];
+    if (!paint(top, a)) procTargets.push(top);
+    if (a && !paint(under, a - 1)) procTargets.push(under);
+    for (let i = 1; i < 4; i++) paint(this.rail[i], i);
+    jobs.push({ video: videos['club_process.mp4'], time: procT, targets: procTargets });
+    await drawJobs(jobs);
+  }
+};
+
+// 4. Zoom Parallax — Phone app. Slow Ken Burns card over its own blurred backdrop.
+SCENES.parallax = {
+  dur: 4.0,
+  async setup() {
+    await loadVideo('phone.mp4');
+    this.bg = videoCard(1920, 1080); this.bg.div.style.borderRadius = '0'; this.bg.div.style.boxShadow = 'none';
+    this.bg.cv.style.filter = 'blur(38px) brightness(.45) saturate(1.2)'; this.bg.div.style.transform = 'scale(1.15)';
+    this.card = videoCard(880, 880);
+  },
+  async frame(t) {
+    const k = t / this.dur;
+    this.card.div.style.transform = T(960 - 440, 540 - 440, `scale(${lerp(.97, 1.03, eInOut(k))})`);
+    this.card.cv.style.transform = `scale(${lerp(1.0, 1.12, k)}) translateX(${lerp(-14, 14, k)}px)`;
+    this.bg.cv.style.transform = `scale(${lerp(1.1, 1.0, k)})`;
+    await drawJobs([{ video: videos['phone.mp4'], time: 0.4 + t, targets: [this.bg, this.card] }]);
+  }
+};
+
+// 5. Fan Shuffle — Playing cards. Deck pops in, fans, shuffles, then flies out into a tilted wall.
+SCENES.fan = {
+  dur: 5.5,
+  async setup() {
+    this.cw = 220; this.ch = 300;
+    this.persp = el('div', 'p3d'); this.persp.style.perspective = '1600px';
+    this.plane = el('div', 'p3d', this.persp);
+    this.cards = [];
+    for (let i = 1; i <= 18; i++) {
+      const d = el('div', 'card', this.plane); d.style.width = this.cw + 'px'; d.style.height = this.ch + 'px'; d.style.borderRadius = '12px';
+      const img = el('img', '', d); img.src = `${MEDIA}/card_${String(i).padStart(2, '0')}.png`;
+      await img.decode();
+      this.cards.push(d);
+    }
+    // fan: 9 cards, alternating light/dark (even indices are light, odd dark)
+    this.fanIdx = [0, 3, 4, 7, 8, 11, 12, 15, 16];
+    this.perm = [5, 2, 7, 0, 8, 1, 6, 3, 4]; // shuffled slot for each fan card
+    const rnd = s => { const x = Math.sin(s * 999) * 10000; return x - Math.floor(x); };
+    this.jit = this.cards.map((_, i) => (rnd(i + 1) - .5) * 6);
+  },
+  fanSlot(s) { const a = lerp(-38, 38, s / 8) * Math.PI / 180, R = 760; return { x: R * Math.sin(a), y: 260 - R * Math.cos(a) + 120, r: a * 180 / Math.PI }; },
+  wallSlot(i) { const col = i % 6, row = Math.floor(i / 6); return { x: (col - 2.5) * (this.cw + 34), y: (row - 1) * (this.ch + 34), r: 0, row }; },
+  async frame(t) {
+    const pop = eBack(seg(t, 0, 0.5));
+    const fanK = eBack(seg(t, 0.55, 1.35));
+    const wallTilt = eInOut(seg(t, 2.35, 3.8));
+    const pull = eInOut(seg(t, 3.6, 5.5));
+    this.plane.style.transform =
+      `translate3d(0,0,0) rotateX(${18 * wallTilt}deg) rotateZ(${-9 * wallTilt}deg) scale(${lerp(1, .9, pull) * (t < .5 ? lerp(.6, 1, pop) : 1)})`;
+    this.cards.forEach((d, i) => {
+      const fi = this.fanIdx.indexOf(i);
+      // stage 1: stacked deck
+      let p = { x: 0, y: -i * 1.2, r: this.jit[i] };
+      // stage 2/3: fan + shuffle
+      if (fi >= 0) {
+        const a = this.fanSlot(fi), b = this.fanSlot(this.perm[fi]);
+        const sk = eInOut(seg(t, 1.45 + fi * 0.035, 2.25 + fi * 0.035));
+        const lift = Math.sin(Math.PI * sk) * 90;
+        const ar = (lerp(a.r, b.r, sk)) * Math.PI / 180;
+        const f = { x: lerp(a.x, b.x, sk) + lift * Math.sin(ar), y: lerp(a.y, b.y, sk) - lift * Math.cos(ar), r: lerp(a.r, b.r, sk) };
+        p = { x: lerp(p.x, f.x, fanK), y: lerp(p.y, f.y, fanK), r: lerp(p.r, f.r, fanK) };
+      }
+      // stage 4: fly to wall (staggered)
+      const wk = eInOut(seg(t, 2.35 + i * 0.03, 3.45 + i * 0.03));
+      const w = this.wallSlot(i);
+      const drift = (w.row % 2 ? -1 : 1) * 70 * pull;
+      p = { x: lerp(p.x, w.x + drift, wk), y: lerp(p.y, w.y, wk), r: lerp(p.r, 0, wk) };
+      const z = fi >= 0 && wk < .5 ? 40 + fi : i;
+      d.style.zIndex = Math.round(z);
+      d.style.transform = T(960 - this.cw / 2 + p.x, 540 - this.ch / 2 + p.y, `rotate(${p.r}deg)`);
+    });
+  }
+};
+
+// 6. Deck Peel — Event ticket. Stack of clips; the top card peels away to reveal the next.
+SCENES.peel = {
+  dur: 5.0,
+  async setup() {
+    for (let i = 1; i <= 4; i++) await loadVideo(`ticket${i}.mp4`);
+    this.W = 1100; this.H = Math.round(1100 * 664 / 1280);
+    this.persp = el('div', 'p3d'); this.persp.style.perspective = '1800px';
+    this.cards = [1, 2, 3, 4].map(() => videoCard(this.W, this.H, this.persp));
+    this.peels = [1.05, 2.15, 3.25];
+    this.sig = el('div'); Object.assign(this.sig.style, { position: 'absolute', left: 0, right: 0, top: '930px', textAlign: 'center',
+      color: '#e8e8e8', fontSize: '30px', letterSpacing: '.32em', fontWeight: 300 });
+    this.sig.textContent = 'HFYJ-ART.COM';
+  },
+  async frame(t) {
+    const jobs = [];
+    this.cards.forEach((c, i) => {
+      // depth = how many cards are still above this one (fractional while peeling)
+      let depth = i;
+      this.peels.forEach((p, k) => { if (k < i) depth -= eOut(seg(t, p + 0.15, p + 0.6)); });
+      const peelT = i < 3 ? seg(t, this.peels[i], this.peels[i] + 0.6) : 0;
+      const pk = eIn(peelT);
+      const gone = i < 3 && t > this.peels[i] + 0.6;
+      c.div.style.display = gone ? 'none' : 'block';
+      c.div.style.zIndex = 10 - i;
+      const dx = depth * 34, dy = -depth * 30, s = 1 - depth * 0.05;
+      c.div.style.transform =
+        T(960 - this.W / 2 + dx + lerp(0, -1700, pk), 520 - this.H / 2 + dy + lerp(0, -160, pk),
+          `rotateZ(${lerp(0, -16, pk)}deg) rotateY(${lerp(0, 28, pk)}deg) scale(${s})`);
+      c.div.style.opacity = clamp(1 - Math.max(0, depth - 0) * 0.18);
+      if (!gone) {
+        const start = i === 0 ? -0.3 : this.peels[i - 1];
+        jobs.push({ video: videos[`ticket${i + 1}.mp4`], time: Math.max(0, t - start), targets: [c] });
+      }
+    });
+    this.sig.style.opacity = eOut(seg(t, 3.9, 4.4));
+    this.sig.style.transform = `translateY(${lerp(16, 0, eOut(seg(t, 3.9, 4.4)))}px)`;
+    await drawJobs(jobs);
+  }
+};
+
+// Totem Wall with whole videos: concave wall, columns of uniform width, each card keeps its video's aspect.
+SCENES.totemfull = {
+  dur: 30,
+  async setup() {
+    // Videos and images interleaved so the two card images never sit next to each other.
+    const names = ['full1.mp4', 'img_496.png', 'full2.mp4', 'full6.mp4', 'full3.mp4', 'img_497.png', 'full4.mp4', 'full5.mp4'];
+    this.srcs = [];
+    for (const n of names) this.srcs.push(n.endsWith('.mp4') ? await loadVideo(n) : await loadImg(n));
+    this.cw = 760; this.gap = 30; this.R = 1700;
+    // column orders/offsets from spread.py: no source visible twice at once
+    this.layout = {"orders": [[4, 3, 0, 2, 7, 1, 5, 6], [2, 5, 3, 4, 7, 0, 1, 6], [1, 3, 6, 2, 7, 5, 4, 0], [6, 7, 2, 0, 3, 1, 4, 5], [1, 5, 2, 4, 0, 7, 6, 3]], "offsets": [5322, 5005, 3592, 2276, 3133]};
+    this.persp = el('div', 'p3d'); this.persp.style.perspective = '1300px';
+    this.wall = el('div', 'p3d', this.persp);
+    this.heights = this.srcs.map(v => Math.round(this.cw * (v.videoHeight || v.naturalHeight) / (v.videoWidth || v.naturalWidth)));
+    this.pool = this.srcs.map(() => []);           // reusable cards per source
+    this.period = this.heights.reduce((a, h) => a + h + this.gap, 0);
+  },
+  card(src, k) {
+    const list = this.pool[src];
+    if (!list[k]) {
+      list[k] = videoCard(this.cw, this.heights[src], this.wall);
+      if (!this.srcs[src].videoWidth) drawCover(list[k].ctx, this.srcs[src], list[k].w, list[k].h);
+    }
+    return list[k];
+  },
+  async frame(t) {
+    const { cw, gap, R } = this;
+    const step = (cw + gap) / R, used = this.srcs.map(() => 0);
+    for (let c = -2; c <= 2; c++) {
+      const th = c * step;
+      const order = this.layout.orders[c + 2];
+      const scroll = 45 * t + this.layout.offsets[c + 2];
+      let y = -(scroll % this.period) - 2 * this.period;
+      while (y < 1400) {
+        for (const s of order) {
+          const h = this.heights[s], cy = y + h / 2;
+          if (cy > -540 - h && cy < 540 + h) {
+            const card = this.card(s, used[s]++);
+            card.div.style.display = 'block';
+            card.div.style.transform =
+              `translate3d(${960 - cw / 2}px, ${540 - h / 2 + cy}px, ${R}px) rotateY(${-th}rad) translateZ(${-R}px)`;
+            card.div.style.opacity = clamp(1.2 - Math.abs(c) * 0.13);
+          }
+          y += h + gap;
+        }
+      }
+    }
+    this.pool.forEach((list, s) => list.forEach((c, k) => { if (k >= used[s]) c.div.style.display = 'none'; }));
+    this.wall.style.transform = 'scale(0.9)';
+    await drawJobs(this.srcs.map((v, s) => ({ video: v, time: t + 1, targets: this.pool[s].slice(0, used[s]) }))
+      .filter(j => j.video.videoWidth));
+  }
+};
+
+window.initScene =async name => { window.scene = SCENES[name]; await scene.setup(); return scene.dur; };
+window.renderAt = async t => { await scene.frame(t); };
+</script></body></html>

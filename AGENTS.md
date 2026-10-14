@@ -1,0 +1,62 @@
+# Agent guide
+
+This repo is a **library to pull from**, not a project to build. When a user says "reference my design-to-code repo and pull the right skills", follow this.
+
+## Where it lives
+
+- GitHub: `https://github.com/jhfyj/design-to-code`
+- Local clone (Windows): `C:\dev\design-to-code` — prefer this if it exists; `git pull` first.
+- Otherwise: `gh repo clone jhfyj/design-to-code` into a temp folder, or read single files with `gh api repos/jhfyj/design-to-code/contents/<path>`.
+
+## How to find things
+
+1. **Read `catalog.json` first.** It lists every entry with `name`, `type`, `category`, `tags`, `description` and `path`. Don't crawl the folders.
+2. Match entries to the task by `description` (written as "use when…") and `tags`.
+3. Open only the entry files you picked (`entry` field) for the details.
+4. Tell the user what you picked and why, in a short list, before copying anything large.
+
+## How to pull each type into a project
+
+| Type | Do this |
+|---|---|
+| `skill` | Copy the whole folder to the project's `.claude/skills/<name>/`. Keep `references/` and `scripts/` with it. If the entry has a `source` URL instead of files (an external skill pack), install from that source as its README says. |
+| `font` | Copy the font files to the project's font folder (e.g. `public/fonts/`) and use the `@font-face` block in the font's README. Check `license` — some are personal-use only; warn the user if the project is commercial. |
+| `library` | Install with the command in the entry (`npm i …` or the CDN `<script>`). Follow the "Notes / gotchas" section. |
+| `resource` | Read it for guidance. Don't copy it into the project. |
+| `snippet` | Copy the code files, adapt names and tokens to the project. Keep the attribution comment. |
+
+Pull only what the task needs. Never copy the whole repo into a project.
+
+## Adding to this repo
+
+When the user asks you to add something here:
+
+1. Use the template in `_templates/` for that type. Every entry needs frontmatter.
+2. Put it in the right section and category subfolder (create the subfolder if it's a new category; use lowercase-kebab-case).
+3. Write `description` as **when to use it** — that's what future agents match on.
+4. Run `node scripts/build-index.mjs` and commit both the entry and the regenerated `catalog.json` / `README.md`.
+5. Don't add commercial font files or paid assets unless the user confirms the repo is private.
+
+### Frontmatter fields
+
+| Field | Required | Notes |
+|---|---|---|
+| `name` | yes | kebab-case, unique |
+| `description` | yes | one sentence, starts with what it is, then "Use when…" |
+| `category` | no | defaults to the subfolder name (`libraries/animation/gsap.md` → `animation`) |
+| `tags` | no | `[motion, scroll, webgl]` |
+| `source` | no | upstream URL |
+| `license` | fonts: yes | e.g. `OFL`, `MIT`, `personal-use` |
+| `status` | no | `favorite`, `trying`, `archived` |
+
+Skills follow the Claude `SKILL.md` format, so extra fields go under `metadata:` (the index reads both):
+
+```yaml
+---
+name: my-skill
+description: … Use when …
+metadata:
+  category: motion
+  tags: [video, ffmpeg]
+---
+```

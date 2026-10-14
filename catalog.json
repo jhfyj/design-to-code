@@ -1,0 +1,37 @@
+{
+  "generated": "run `node scripts/build-index.mjs` to refresh",
+  "count": 2,
+  "entries": [
+    {
+      "name": "animos-showreel",
+      "type": "skill",
+      "category": "motion",
+      "tags": [
+        "video",
+        "showreel",
+        "animos",
+        "ffmpeg",
+        "portfolio"
+      ],
+      "description": "Plan and cut a showreel from Animos (animos.app) motion-template exports. Use when the user hands over Animos videos or asks to make a reel, showreel, portfolio reel or sizzle from Animos clips, asks which Animos template to use for a piece of work, or wants a shot list or export plan for Animos. Includes a catalog of all 66 Animos templates (motion, defaults, controls, energy, reel role), reel-structure rules, and ffmpeg scripts that inspect the clips and assemble the reel.",
+      "path": "skills/animos-showreel",
+      "entry": "skills/animos-showreel/SKILL.md"
+    },
+    {
+      "name": "emil-kowalski-skills",
+      "type": "skill",
+      "category": "motion",
+      "tags": [
+        "animation",
+        "ui",
+        "taste",
+        "external"
+      ],
+      "description": "External skill pack by Emil Kowalski for UI and animation taste (easing, motion review, picking UI libraries, Apple-style design). Use when building or reviewing interface animations and polish.",
+      "path": "skills/emil-kowalski",
+      "entry": "skills/emil-kowalski/README.md",
+      "source": "https://github.com/emilkowalski/skills",
+      "status": "favorite"
+    }
+  ]
+}
