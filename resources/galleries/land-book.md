@@ -23,3 +23,5 @@ Full-page website screenshots, curated daily.
 | [Recent](recent-design.md) | Fresh cross-discipline work (branding, motion, posters, launch videos) |
 | [Mobbin](mobbin.md) | Product UI screens and flows from shipped apps |
 | [Spotted in Prod](spotted-in-prod.md) | iOS interactions and motion as video |
+| [Refero](refero.md) | Web and iOS screens and flows, with an MCP server agents can query |
+| [Design Spells](design-spells.md) | Delightful micro-details and easter eggs |

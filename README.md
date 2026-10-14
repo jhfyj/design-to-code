@@ -81,15 +81,17 @@ _Nothing yet — see [_templates](_templates/)._
 | [screenshot-to-code](libraries/agent-tools/screenshot-to-code.md) | agent-tools | Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup or Figma frame into clean HTML/Tailwind, React or Vue code using vision… | `screenshot` `image-to-code` `tailwind` `react` `vision` |
 | [spectral-js](libraries/color/spectral-js.md) | color | Spectral.js: a paint-like color mixing library that uses Kubelka-Munk pigment theory, so blue + yellow makes green instead of gray. Inclu… | `color` `mixing` `pigment` `gradients` `generative` `glsl` |
 
-### Resources (15)
+### Resources (17)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [mint-complete-shelf](resources/3d/mint-complete-shelf.md) | 3d | Open-source Three.js experience: a warm editorial 3D bookshelf with 19 procedural hardcovers you can pull out, orbit and inspect. Built w… | `threejs` `3d` `interactive` `bookshelf` `mint` |
 | [claudeers](resources/directories/claudeers.md) | directories | Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands.… | `directory` `skills` `claude` `discovery` |
+| [design-spells](resources/galleries/design-spells.md) | galleries | Design Spells: 340+ design details that feel like magic, covering micro-interactions, easter eggs, skeuomorphic touches, confetti, 404s a… | `gallery` `micro-interaction` `easter-egg` `delight` `motion` `details` |
 | [land-book](resources/galleries/land-book.md) | galleries | Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), ty… | `gallery` `websites` `landing-pages` `portfolio` `inspiration` |
 | [mobbin](resources/galleries/mobbin.md) | galleries | Mobbin: a searchable library of 600k+ real mobile and web app screenshots and full user flows (onboarding, paywalls, settings, empty stat… | `gallery` `ui-patterns` `flows` `mobile` `web` `screenshots` |
 | [recent-design](resources/galleries/recent-design.md) | galleries | Recent (recent.design): a curated feed of current design work, filterable by Web, Interface, Branding, Motion, Illustration, Posters and… | `gallery` `inspiration` `web` `branding` `motion` `launch-videos` |
+| [refero](resources/galleries/refero.md) | galleries | Refero: a large searchable library of real web and iOS product screens, flows and patterns (dashboards, paywalls, onboarding, data tables… | `gallery` `ui-patterns` `flows` `web` `ios` `mcp` `research` |
 | [spotted-in-prod](resources/galleries/spotted-in-prod.md) | galleries | Spotted in Prod: a curated collection of standout iOS apps and interactions as video clips, tagged by style (minimal, skeuomorphic, liqui… | `gallery` `ios` `mobile` `interaction` `motion` `gestures` |
 | [akshat-garden-product](resources/inspiration/akshat-garden-product.md) | inspiration | A garden-themed product with a simple idea, lovely interaction and tiny details that make software feel alive (shared by Nina Skrbic). Us… | `instagram` `product-design` `micro-interaction` `delight` `garden` |
 | [avia-restaurant-reel](resources/inspiration/avia-restaurant-reel.md) | inspiration | Restaurant brand reel ('Meet you at Avia.'): moody close-up food and cocktail cinematography cut to music. Commenters call it a trend mad… | `instagram` `video` `brand` `hospitality` `social` `editing` |

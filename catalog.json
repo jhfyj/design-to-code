@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 31,
+  "count": 33,
   "entries": [
     {
       "name": "animos-showreel",
@@ -300,6 +300,24 @@
       "source": "https://claudeers.com/category/skills"
     },
     {
+      "name": "design-spells",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "micro-interaction",
+        "easter-egg",
+        "delight",
+        "motion",
+        "details"
+      ],
+      "description": "Design Spells: 340+ design details that feel like magic, covering micro-interactions, easter eggs, skeuomorphic touches, confetti, 404s and transitions from real products (Spotify, ElevenLabs, ChatGPT, Apple…), tagged by platform and type. Use when a screen works but feels flat and you want one delightful detail that gives it personality.",
+      "path": "resources/galleries/design-spells.md",
+      "entry": "resources/galleries/design-spells.md",
+      "source": "https://designspells.com/",
+      "status": "favorite"
+    },
+    {
       "name": "land-book",
       "type": "resource",
       "category": "galleries",
@@ -348,6 +366,25 @@
       "path": "resources/galleries/recent-design.md",
       "entry": "resources/galleries/recent-design.md",
       "source": "https://recent.design/",
+      "status": "favorite"
+    },
+    {
+      "name": "refero",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "ui-patterns",
+        "flows",
+        "web",
+        "ios",
+        "mcp",
+        "research"
+      ],
+      "description": "Refero: a large searchable library of real web and iOS product screens, flows and patterns (dashboards, paywalls, onboarding, data tables…), with a research mode that returns analysis and references for a described task, plus an MCP server so agents can pull references directly. Use when an agent or designer needs real-world UI references for a specific screen type.",
+      "path": "resources/galleries/refero.md",
+      "entry": "resources/galleries/refero.md",
+      "source": "https://refero.design/",
       "status": "favorite"
     },
     {
