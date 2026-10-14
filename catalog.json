@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 58,
+  "count": 59,
   "entries": [
     {
       "name": "animos-showreel",
@@ -974,6 +974,28 @@
       "path": "resources/references/cari-institute.md",
       "entry": "resources/references/cari-institute.md",
       "source": "https://cari.institute/",
+      "status": "favorite"
+    },
+    {
+      "name": "effect-app",
+      "type": "resource",
+      "category": "tools",
+      "tags": [
+        "tool",
+        "effects",
+        "image",
+        "video",
+        "film",
+        "glitch",
+        "retro",
+        "figma-plugin",
+        "mcp",
+        "batch"
+      ],
+      "description": "Effect.app: a browser and desktop tool with 40+ real-time image and video effects (VHS, CRT, motion blur, duotone, threshold, film and instant film, thermal, JPEG glitch, Apple II, grid split…), presets, keyframe animation, batch export and 4K video export. Runs locally (NDA-safe). Also available as a Figma plugin, After Effects plugin (beta), browser extension, iOS app, and an MCP server so Claude can apply looks by prompt. Use for art-directing photos, video and AI renders: film grain, retro or glitch looks, consistent grading across a batch.",
+      "path": "resources/tools/effect-app.md",
+      "entry": "resources/tools/effect-app.md",
+      "source": "https://effect.app/",
       "status": "favorite"
     },
     {

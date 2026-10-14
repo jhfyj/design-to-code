@@ -91,7 +91,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [drawably](libraries/ui/drawably.md) | ui | drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underline… | `ui` `hand-drawn` `sketch` `playful` `react` `zero-deps` `annotation` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (33)
+### Resources (34)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -126,6 +126,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [royden](resources/portfolios/royden.md) | portfolios | Royden's portfolio (royden.so), saved as a favorite portfolio reference. Not reviewed yet, so fill in what makes it good and when to use it. | `portfolio` |
 | [the-kumquatery](resources/portfolios/the-kumquatery.md) | portfolios | The Kumquatery (Aileen's design studio): a juicy, whimsical studio portfolio on full-bleed kumquat orange (#FF4E20) with white type, an E… | `portfolio` `studio` `playful` `orange` `serif-sans` `figma-motif` |
 | [cari-institute](resources/references/cari-institute.md) | references | CARI (Consumer Aesthetics Research Institute): a community archive and visual lexicon of consumer design aesthetics from the 1970s to now… | `reference` `design-history` `aesthetics` `nostalgia` `y2k` `archive` `vocabulary` |
+| [effect-app](resources/tools/effect-app.md) | tools | Effect.app: a browser and desktop tool with 40+ real-time image and video effects (VHS, CRT, motion blur, duotone, threshold, film and in… | `tool` `effects` `image` `video` `film` `glitch` `retro` `figma-plugin` `mcp` `batch` |
 | [freemockup-video](resources/tools/freemockup-video.md) | tools | freemockup.video: a free browser tool that turns screenshots or screen recordings into polished 3D device mockup videos (phone, laptop an… | `mockup` `video` `device` `portfolio` `launch` `free` |
 | [glyph-immersive](resources/tools/glyph-immersive.md) | tools | GLYPH Immersive (Kate Ander): a free, open-source browser tool for drawing modular glyphs, symbols and patterns on a constrained dot or p… | `tool` `glyphs` `grid` `pixel` `modular` `icons` `svg` `type-design` `open-source` |
 
