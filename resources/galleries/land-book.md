@@ -1,0 +1,25 @@
+---
+name: land-book
+description: "Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), typography, color and platform (Framer, Webflow…). Use when designing a marketing site, landing page or portfolio and you want full-page references in a specific style or industry."
+tags: [gallery, websites, landing-pages, portfolio, inspiration]
+source: https://land-book.com/
+---
+
+# Land-book
+
+Full-page website screenshots, curated daily.
+
+## Best for
+
+- **Landing pages and portfolios:** filter by *Type* → Portfolio when working on my own site.
+- **Typography and Color filters:** find sites that use a specific typeface or palette, which helps when choosing fonts for `fonts/`.
+- **Platform filter:** see what's possible on Framer or Webflow before choosing a stack.
+
+## Compared with the other galleries
+
+| Gallery | Strength |
+|---|---|
+| Land-book | Whole marketing sites, filterable by type and style |
+| [Recent](recent-design.md) | Fresh cross-discipline work (branding, motion, posters, launch videos) |
+| [Mobbin](mobbin.md) | Product UI screens and flows from shipped apps |
+| [Spotted in Prod](spotted-in-prod.md) | iOS interactions and motion as video |

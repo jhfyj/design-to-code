@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 30,
+  "count": 31,
   "entries": [
     {
       "name": "animos-showreel",
@@ -298,6 +298,22 @@
       "path": "resources/directories/claudeers.md",
       "entry": "resources/directories/claudeers.md",
       "source": "https://claudeers.com/category/skills"
+    },
+    {
+      "name": "land-book",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "websites",
+        "landing-pages",
+        "portfolio",
+        "inspiration"
+      ],
+      "description": "Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), typography, color and platform (Framer, Webflow…). Use when designing a marketing site, landing page or portfolio and you want full-page references in a specific style or industry.",
+      "path": "resources/galleries/land-book.md",
+      "entry": "resources/galleries/land-book.md",
+      "source": "https://land-book.com/"
     },
     {
       "name": "mobbin",
