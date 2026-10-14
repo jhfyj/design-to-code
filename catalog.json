@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 46,
+  "count": 47,
   "entries": [
     {
       "name": "animos-showreel",
@@ -361,6 +361,26 @@
       "entry": "libraries/research/archies-appstore-lookup.md",
       "source": "https://github.com/soloiaros/archies-appstore-lookup",
       "license": "MIT"
+    },
+    {
+      "name": "thinking-orbs",
+      "type": "library",
+      "category": "ui",
+      "tags": [
+        "loading",
+        "ai-ui",
+        "agent-ui",
+        "animation",
+        "react",
+        "canvas",
+        "status"
+      ],
+      "description": "thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 states named after what an agent is doing (working, searching, solving, listening, connecting, weaving, composing, breathing, shaping), two tuned sizes (64px avatar, 20px inline), automatic monochrome dark/light theming, and plain 2D canvas. Use for AI chat, agent status and 'thinking…' states instead of a generic spinner.",
+      "path": "libraries/ui/thinking-orbs.md",
+      "entry": "libraries/ui/thinking-orbs.md",
+      "source": "https://github.com/Jakubantalik/thinking-orbs",
+      "license": "MIT",
+      "status": "favorite"
     },
     {
       "name": "mint-complete-shelf",

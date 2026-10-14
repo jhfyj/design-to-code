@@ -72,7 +72,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 
 _Nothing yet — see [_templates](_templates/)._
 
-### Libraries (9)
+### Libraries (10)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -85,6 +85,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [lenia](libraries/generative/lenia.md) | generative | Lenia (Bert Chan): a continuous cellular automaton, like Game of Life but with smooth space, time and states, that produces lifelike, org… | `generative` `cellular-automata` `artificial-life` `simulation` `organic` `creative-coding` |
 | [hairline](libraries/illustration/hairline.md) | illustration | Hairline: 33 isometric line-drawing figures (terrain, vault, padlock, router, sieve, laptop…) in SVG that react to the pointer. No depend… | `illustration` `svg` `isometric` `interactive` `empty-state` `react` |
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
+| [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
 ### Resources (25)
 
