@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 41,
+  "count": 42,
   "entries": [
     {
       "name": "animos-showreel",
@@ -303,6 +303,24 @@
       "source": "https://github.com/LingDong-/fishdraw/tree/a514372de1d05b4aa32a9e35aadec9a5299689a2",
       "license": "MIT",
       "status": "favorite"
+    },
+    {
+      "name": "lenia",
+      "type": "library",
+      "category": "generative",
+      "tags": [
+        "generative",
+        "cellular-automata",
+        "artificial-life",
+        "simulation",
+        "organic",
+        "creative-coding"
+      ],
+      "description": "Lenia (Bert Chan): a continuous cellular automaton, like Game of Life but with smooth space, time and states, that produces lifelike, organic, self-moving creatures. It has interactive versions in the browser (JS), Python (GPU, multi-channel) and Matlab, plus published papers. Use for organic generative backgrounds, living or breathing motion, artificial-life visuals, or as a study of emergent systems.",
+      "path": "libraries/generative/lenia.md",
+      "entry": "libraries/generative/lenia.md",
+      "source": "https://github.com/Chakazul/Lenia/tree/adfc542939266de7f4bb7ebb552e8499701ee107",
+      "license": "MIT"
     },
     {
       "name": "hairline",
