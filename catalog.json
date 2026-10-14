@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 45,
+  "count": 46,
   "entries": [
     {
       "name": "animos-showreel",
@@ -585,6 +585,25 @@
       "path": "resources/inspiration/chia-amisola-no-gardens.md",
       "entry": "resources/inspiration/chia-amisola-no-gardens.md",
       "source": "https://www.instagram.com/p/DeKHh_HEm9z/"
+    },
+    {
+      "name": "coding-effects-conic-gradient-poster",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "creative-coding",
+        "canvas",
+        "explainer",
+        "technical-drawing",
+        "interactive-docs",
+        "gradient"
+      ],
+      "description": "@coding.effects 'Function Poster' for Canvas createConicGradient(): an animated, interactive explainer laid out like a technical drawing on off-white paper. A live conic gradient has draggable center and startAngle handles, a color-stop track with 0–1 markers, angle annotations and the matching code block underneath. Use as reference for explaining an API or algorithm visually, for interactive docs, and for 'engineering drawing' poster styling.",
+      "path": "resources/inspiration/coding-effects-conic-gradient-poster.md",
+      "entry": "resources/inspiration/coding-effects-conic-gradient-poster.md",
+      "source": "https://www.instagram.com/p/DdAJ6iSSWMw/",
+      "status": "favorite"
     },
     {
       "name": "field-io-ibm-quantum-compass",

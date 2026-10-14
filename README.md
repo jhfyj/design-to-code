@@ -86,7 +86,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [hairline](libraries/illustration/hairline.md) | illustration | Hairline: 33 isometric line-drawing figures (terrain, vault, padlock, router, sieve, laptop…) in SVG that react to the pointer. No depend… | `illustration` `svg` `isometric` `interactive` `empty-state` `react` |
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 
-### Resources (24)
+### Resources (25)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -103,6 +103,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [avia-restaurant-reel](resources/inspiration/avia-restaurant-reel.md) | inspiration | Restaurant brand reel ('Meet you at Avia.'): moody close-up food and cocktail cinematography cut to music. Commenters call it a trend mad… | `instagram` `video` `brand` `hospitality` `social` `editing` |
 | [ben-helbach-light-architecture](resources/inspiration/ben-helbach-light-architecture.md) | inspiration | Beat-matched light and architecture video ('This good?', #dopamine #architecture #beatmatching). Lighting effects sync to music over real… | `instagram` `video` `motion` `light` `architecture` `beat-sync` |
 | [chia-amisola-no-gardens](resources/inspiration/chia-amisola-no-gardens.md) | inspiration | Chia Amisola's 'There Are No Gardens on the Internet' (2026 Hyundai Artlab Digital Commission): a hypertext garden where you click everyt… | `instagram` `web-art` `hypertext` `digital-garden` `interaction` `narrative` |
+| [coding-effects-conic-gradient-poster](resources/inspiration/coding-effects-conic-gradient-poster.md) | inspiration | @coding.effects 'Function Poster' for Canvas createConicGradient(): an animated, interactive explainer laid out like a technical drawing… | `instagram` `creative-coding` `canvas` `explainer` `technical-drawing` `interactive-docs` `gradient` |
 | [field-io-ibm-quantum-compass](resources/inspiration/field-io-ibm-quantum-compass.md) | inspiration | FIELD.IO's visual language for IBM Quantum Compass: forms radiate, converge and align based on quantum states, linking the science to way… | `instagram` `generative` `motion-identity` `ibm` `data-driven` `wayfinding` |
 | [filatov-experimental-graphics](resources/inspiration/filatov-experimental-graphics.md) | inspiration | Daniil Filatov's 12 art-directed Recraft prompts for experimental posters. Analyzed and turned into the art-directed-image-prompts skill.… | `instagram` `prompting` `image-generation` `poster` `recraft` |
 | [oliver-hamrin-poster-drafts](resources/inspiration/oliver-hamrin-poster-drafts.md) | inspiration | Oliver Hamrin's 'recent throwaways/drafts': nine posters mixing film key art (True Detective, The Place Beyond the Pines, American Psycho… | `instagram` `poster` `typography` `film-poster` `collage` `type-specimen` |
