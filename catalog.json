@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 25,
+  "count": 30,
   "entries": [
     {
       "name": "animos-showreel",
@@ -49,6 +49,23 @@
       "path": "skills/art-directed-image-prompts",
       "entry": "skills/art-directed-image-prompts/SKILL.md",
       "source": "https://filatov.design/collections/experimental-graphics"
+    },
+    {
+      "name": "canvas-first-design",
+      "type": "skill",
+      "category": "process",
+      "tags": [
+        "process",
+        "design-first",
+        "canvas",
+        "lunagraph",
+        "figma",
+        "prototyping",
+        "handoff"
+      ],
+      "description": "Design-before-code process for building UI with an agent. Define the job to be done, explore and rate several directions on a design canvas (Lunagraph, Figma via MCP, or an HTML scratch canvas), prototype and test the winner as the user, design every state, then implement and hand off with annotations. Use when starting a new screen, flow or feature and the user wants it designed properly, not just coded, or says \"design it first\" or \"use the canvas\".",
+      "path": "skills/canvas-first-design",
+      "entry": "skills/canvas-first-design/SKILL.md"
     },
     {
       "name": "emil-kowalski-skills",
@@ -183,6 +200,22 @@
       "status": "favorite"
     },
     {
+      "name": "lunagraph",
+      "type": "library",
+      "category": "agent-tools",
+      "tags": [
+        "canvas",
+        "design-to-code",
+        "react",
+        "mcp",
+        "claude-code"
+      ],
+      "description": "Lunagraph: a design canvas that works in real HTML/CSS/React. You draw screens, set styles and props, lay out every state side by side, and it outputs code, driven by Claude Code, Codex or Cursor through an in-app chat or MCP. Use for design-first work where the agent should explore on a canvas before touching the codebase.",
+      "path": "libraries/agent-tools/lunagraph.md",
+      "entry": "libraries/agent-tools/lunagraph.md",
+      "source": "https://www.lunagraph.com/"
+    },
+    {
       "name": "rivet-design",
       "type": "library",
       "category": "agent-tools",
@@ -265,6 +298,59 @@
       "path": "resources/directories/claudeers.md",
       "entry": "resources/directories/claudeers.md",
       "source": "https://claudeers.com/category/skills"
+    },
+    {
+      "name": "mobbin",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "ui-patterns",
+        "flows",
+        "mobile",
+        "web",
+        "screenshots"
+      ],
+      "description": "Mobbin: a searchable library of 600k+ real mobile and web app screenshots and full user flows (onboarding, paywalls, settings, empty states…). Use when designing a specific screen or flow and you want to see how shipped apps solve it, before designing from scratch.",
+      "path": "resources/galleries/mobbin.md",
+      "entry": "resources/galleries/mobbin.md",
+      "source": "https://mobbin.com/"
+    },
+    {
+      "name": "recent-design",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "inspiration",
+        "web",
+        "branding",
+        "motion",
+        "launch-videos"
+      ],
+      "description": "Recent (recent.design): a curated feed of current design work, filterable by Web, Interface, Branding, Motion, Illustration, Posters and Print, with separate boards for launch videos, websites, OG images, app screenshots and app icons, plus tools, skills and design jobs. Use when hunting for fresh, high-taste references across disciplines.",
+      "path": "resources/galleries/recent-design.md",
+      "entry": "resources/galleries/recent-design.md",
+      "source": "https://recent.design/",
+      "status": "favorite"
+    },
+    {
+      "name": "spotted-in-prod",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "ios",
+        "mobile",
+        "interaction",
+        "motion",
+        "gestures"
+      ],
+      "description": "Spotted in Prod: a curated collection of standout iOS apps and interactions as video clips, tagged by style (minimal, skeuomorphic, liquid glass, brutalist…), gesture (drag, scrub, long-press, gyroscope…) and pattern (onboarding, paywall, empty state…). Use when designing iOS or mobile motion and micro-interactions.",
+      "path": "resources/galleries/spotted-in-prod.md",
+      "entry": "resources/galleries/spotted-in-prod.md",
+      "source": "https://www.spottedinprod.com/",
+      "status": "favorite"
     },
     {
       "name": "akshat-garden-product",
