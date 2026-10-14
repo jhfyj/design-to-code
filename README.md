@@ -87,7 +87,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [archies-appstore-lookup](libraries/research/archies-appstore-lookup.md) | research | 10K / App Store Indexor: a self-hosted Next.js app that lets you search US App Store top charts in plain English, by feature or by look (… | `market-research` `app-store` `ios` `embeddings` `competitor-research` `nextjs` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (26)
+### Resources (27)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -108,6 +108,7 @@ _Nothing yet — see [_templates](_templates/)._
 | [coding-effects-conic-gradient-poster](resources/inspiration/coding-effects-conic-gradient-poster.md) | inspiration | @coding.effects 'Function Poster' for Canvas createConicGradient(): an animated, interactive explainer laid out like a technical drawing… | `instagram` `creative-coding` `canvas` `explainer` `technical-drawing` `interactive-docs` `gradient` |
 | [field-io-ibm-quantum-compass](resources/inspiration/field-io-ibm-quantum-compass.md) | inspiration | FIELD.IO's visual language for IBM Quantum Compass: forms radiate, converge and align based on quantum states, linking the science to way… | `instagram` `generative` `motion-identity` `ibm` `data-driven` `wayfinding` |
 | [filatov-experimental-graphics](resources/inspiration/filatov-experimental-graphics.md) | inspiration | Daniil Filatov's 12 art-directed Recraft prompts for experimental posters. Analyzed and turned into the art-directed-image-prompts skill.… | `instagram` `prompting` `image-generation` `poster` `recraft` |
+| [guanjun-tear-and-mend](resources/inspiration/guanjun-tear-and-mend.md) | inspiration | 'Tear & Mend' by @cc.guanjun: a hand-tracked web experiment where you grab the live webcam image with your fingers and rip it apart like… | `instagram` `creative-coding` `threejs` `mediapipe` `hand-tracking` `webcam` `web-audio` `gesture` |
 | [oliver-hamrin-poster-drafts](resources/inspiration/oliver-hamrin-poster-drafts.md) | inspiration | Oliver Hamrin's 'recent throwaways/drafts': nine posters mixing film key art (True Detective, The Place Beyond the Pines, American Psycho… | `instagram` `poster` `typography` `film-poster` `collage` `type-specimen` |
 | [pepepepebrick-av-for-dogs](resources/inspiration/pepepepebrick-av-for-dogs.md) | inspiration | 'What if Audio-Visuals Were Made for Dogs?' (TTXC × MUTEK): an AV performance designed for dogs and humans, using a blue/yellow palette d… | `instagram` `audiovisual` `concept` `accessibility` `color-theory` `performance` |
 | [tee-ken-ng-shadow-game](resources/inspiration/tee-ken-ng-shadow-game.md) | inspiration | Tee Ken Ng's 'Plato's game': a projected platformer where real objects' shadows become the level. A webcam reads the shadows, TouchDesign… | `instagram` `installation` `projection` `touchdesigner` `godot` `tangible` `game` |

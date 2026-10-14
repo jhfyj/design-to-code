@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 48,
+  "count": 49,
   "entries": [
     {
       "name": "animos-showreel",
@@ -674,6 +674,26 @@
       "path": "resources/inspiration/filatov-experimental-graphics.md",
       "entry": "resources/inspiration/filatov-experimental-graphics.md",
       "source": "https://www.instagram.com/p/Dd9NKvQDe5B/"
+    },
+    {
+      "name": "guanjun-tear-and-mend",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "creative-coding",
+        "threejs",
+        "mediapipe",
+        "hand-tracking",
+        "webcam",
+        "web-audio",
+        "gesture"
+      ],
+      "description": "'Tear & Mend' by @cc.guanjun: a hand-tracked web experiment where you grab the live webcam image with your fingers and rip it apart like paper, with jagged torn edges, then mend it back. Built with Three.js, MediaPipe hand tracking and Web Audio. Use as reference for gesture or hand-tracking interactions, tactile webcam effects and physical metaphors in WebGL.",
+      "path": "resources/inspiration/guanjun-tear-and-mend.md",
+      "entry": "resources/inspiration/guanjun-tear-and-mend.md",
+      "source": "https://www.instagram.com/p/DcvuZg4MRHM/",
+      "status": "favorite"
     },
     {
       "name": "oliver-hamrin-poster-drafts",
