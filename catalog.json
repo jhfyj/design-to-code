@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 2,
+  "count": 24,
   "entries": [
     {
       "name": "animos-showreel",
@@ -18,6 +18,39 @@
       "entry": "skills/animos-showreel/SKILL.md"
     },
     {
+      "name": "arena-skill",
+      "type": "skill",
+      "category": "workflow",
+      "tags": [
+        "multi-agent",
+        "subagents",
+        "tournament",
+        "prompting",
+        "external"
+      ],
+      "description": "Claude Code skill that runs up to 100 sub-agents on the same task, each with a different strategy card, and has them attack each other in a bracket until one solution survives. Use when Claude keeps giving weak answers to a hard creative or technical problem and it's worth spending tokens to get the best one (e.g. headlines, naming, tricky bugs).",
+      "path": "skills/arena-skill",
+      "entry": "skills/arena-skill/README.md",
+      "source": "https://github.com/Jakeschincariol/arena-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "art-directed-image-prompts",
+      "type": "skill",
+      "category": "image-gen",
+      "tags": [
+        "prompting",
+        "image-generation",
+        "art-direction",
+        "poster",
+        "recraft"
+      ],
+      "description": "Write image-generation prompts that read like an art director's brief (medium, composition, palette, texture, production flaws, exclusions) instead of a vague \"make it cool\". Use when generating posters, editorial graphics, key visuals, textures or experimental imagery with Recraft, Midjourney, GPT Image, Flux or similar, or when an image output looks like generic AI slop.",
+      "path": "skills/art-directed-image-prompts",
+      "entry": "skills/art-directed-image-prompts/SKILL.md",
+      "source": "https://filatov.design/collections/experimental-graphics"
+    },
+    {
       "name": "emil-kowalski-skills",
       "type": "skill",
       "category": "motion",
@@ -31,6 +64,338 @@
       "path": "skills/emil-kowalski",
       "entry": "skills/emil-kowalski/README.md",
       "source": "https://github.com/emilkowalski/skills",
+      "status": "favorite"
+    },
+    {
+      "name": "taste-skill",
+      "type": "skill",
+      "category": "design-taste",
+      "tags": [
+        "frontend",
+        "taste",
+        "art-direction",
+        "external"
+      ],
+      "description": "External skill pack (Leonxlnx, MIT, ~96k★) that gives coding agents design taste: art direction, reference images and a browser check instead of generic AI pages. Includes brandkit, minimalist, brutalist, soft, redesign and image-to-code variants. Use when an agent is building a frontend from scratch and the output looks generic.",
+      "path": "skills/taste-skill",
+      "entry": "skills/taste-skill/README.md",
+      "source": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "web-design-guidelines",
+      "type": "skill",
+      "category": "review",
+      "tags": [
+        "audit",
+        "accessibility",
+        "ux",
+        "vercel",
+        "external"
+      ],
+      "description": "Vercel's audit skill that reviews UI code against the Web Interface Guidelines (accessibility, UX, interaction details) and reports file:line findings. Use after building UI, or when asked to 'review my UI', 'check accessibility' or 'audit design'.",
+      "path": "skills/web-design-guidelines",
+      "entry": "skills/web-design-guidelines/README.md",
+      "source": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md"
+    },
+    {
+      "name": "cognition",
+      "type": "brand",
+      "category": "ai",
+      "tags": [
+        "light",
+        "editorial",
+        "serif",
+        "square",
+        "blue",
+        "research"
+      ],
+      "description": "Cognition (Devin) brand kit — research-paper editorial with a serif body (stkBureau Serif), NB International headings, warm paper background (#F7F6F5), one electric-blue accent (#2200FF) and square corners. Use when you want a document-like, academic, quietly technical feel.",
+      "path": "brands/cognition",
+      "entry": "brands/cognition/README.md",
+      "source": "https://cognition.com"
+    },
+    {
+      "name": "elevenlabs",
+      "type": "brand",
+      "category": "ai",
+      "tags": [
+        "light",
+        "editorial",
+        "pastel-gradient",
+        "waldenburg",
+        "inter",
+        "voice-ai"
+      ],
+      "description": "ElevenLabs brand kit — editorial, print-magazine feel with Waldenburg Light (300) display type, Inter body, off-white canvas, warm near-black ink and soft pastel gradient orbs as the only color. Use when you want something calm, premium and atmospheric rather than techy.",
+      "path": "brands/elevenlabs",
+      "entry": "brands/elevenlabs/README.md",
+      "source": "https://elevenlabs.io"
+    },
+    {
+      "name": "linear",
+      "type": "brand",
+      "category": "software",
+      "tags": [
+        "dark",
+        "inter",
+        "lavender",
+        "product-ui",
+        "hairline"
+      ],
+      "description": "Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weights (510) with tight tracking, hairline-bordered charcoal panels. Use for dense, premium dark-mode software and dev-tool UIs.",
+      "path": "brands/linear",
+      "entry": "brands/linear/README.md",
+      "source": "https://linear.app"
+    },
+    {
+      "name": "ramp",
+      "type": "brand",
+      "category": "fintech",
+      "tags": [
+        "light",
+        "lime",
+        "lausanne",
+        "single-weight",
+        "fintech"
+      ],
+      "description": "Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when you want a calm, confident fintech look that relies on restraint and one loud color.",
+      "path": "brands/ramp",
+      "entry": "brands/ramp/README.md",
+      "source": "https://ramp.com"
+    },
+    {
+      "name": "awesome-design-md",
+      "type": "librarie",
+      "category": "agent-tools",
+      "tags": [
+        "design-md",
+        "brand",
+        "tokens",
+        "agents"
+      ],
+      "description": "VoltAgent's collection of DESIGN.md files (about 80 brands: Linear, Stripe, Vercel, Notion, Apple, Figma, ElevenLabs…) that describe each brand's tokens and components so a coding agent can reproduce the look. Use when starting a UI that should feel like a known brand, before writing your own DESIGN.md.",
+      "path": "libraries/agent-tools/awesome-design-md.md",
+      "entry": "libraries/agent-tools/awesome-design-md.md",
+      "source": "https://github.com/VoltAgent/awesome-design-md",
+      "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "rivet-design",
+      "type": "librarie",
+      "category": "agent-tools",
+      "tags": [
+        "visual-editor",
+        "ai",
+        "local",
+        "cli"
+      ],
+      "description": "Rivet: a local visual editor for web apps. Click elements in your running app, tweak them visually, and AI writes the code changes; it can also explore design variants. Use when fine-tuning the look of a running site faster than describing changes in chat.",
+      "path": "libraries/agent-tools/rivet-design.md",
+      "entry": "libraries/agent-tools/rivet-design.md",
+      "source": "https://github.com/rivet-design/rivet",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "name": "screenshot-to-code",
+      "type": "librarie",
+      "category": "agent-tools",
+      "tags": [
+        "screenshot",
+        "image-to-code",
+        "tailwind",
+        "react",
+        "vision"
+      ],
+      "description": "Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup or Figma frame into clean HTML/Tailwind, React or Vue code using vision models. Use for quick first-pass code from a visual reference or to clone a layout for study.",
+      "path": "libraries/agent-tools/screenshot-to-code.md",
+      "entry": "libraries/agent-tools/screenshot-to-code.md",
+      "source": "https://github.com/abi/screenshot-to-code",
+      "license": "MIT"
+    },
+    {
+      "name": "mint-complete-shelf",
+      "type": "resource",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "3d",
+        "interactive",
+        "bookshelf",
+        "mint"
+      ],
+      "description": "Open-source Three.js experience: a warm editorial 3D bookshelf with 19 procedural hardcovers you can pull out, orbit and inspect. Built with Mint MCP and Mint Three.js Skills. Use as a reference for interactive 3D product or portfolio browsing.",
+      "path": "resources/3d/mint-complete-shelf.md",
+      "entry": "resources/3d/mint-complete-shelf.md",
+      "source": "https://github.com/mintdotgg/mint-playground/blob/main/experiences/complete-shelf/README.md",
+      "license": "MIT"
+    },
+    {
+      "name": "claudeers",
+      "type": "resource",
+      "category": "directories",
+      "tags": [
+        "directory",
+        "skills",
+        "claude",
+        "discovery"
+      ],
+      "description": "Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands. Use when looking for an existing skill before writing one.",
+      "path": "resources/directories/claudeers.md",
+      "entry": "resources/directories/claudeers.md",
+      "source": "https://claudeers.com/category/skills"
+    },
+    {
+      "name": "akshat-garden-product",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "product-design",
+        "micro-interaction",
+        "delight",
+        "garden"
+      ],
+      "description": "A garden-themed product with a simple idea, lovely interaction and tiny details that make software feel alive (shared by Nina Skrbic). Use as reference for delightful micro-interactions in product UI.",
+      "path": "resources/inspiration/akshat-garden-product.md",
+      "entry": "resources/inspiration/akshat-garden-product.md",
+      "source": "https://www.instagram.com/p/DeJlLf2jVsa/"
+    },
+    {
+      "name": "avia-restaurant-reel",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "video",
+        "brand",
+        "hospitality",
+        "social",
+        "editing"
+      ],
+      "description": "Restaurant brand reel ('Meet you at Avia.'): moody close-up food and cocktail cinematography cut to music. Commenters call it a trend made its own. Use as reference for hospitality brand video and social content tone.",
+      "path": "resources/inspiration/avia-restaurant-reel.md",
+      "entry": "resources/inspiration/avia-restaurant-reel.md",
+      "source": "https://www.instagram.com/p/DeGk1JMDuN-/"
+    },
+    {
+      "name": "ben-helbach-light-architecture",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "video",
+        "motion",
+        "light",
+        "architecture",
+        "beat-sync"
+      ],
+      "description": "Beat-matched light and architecture video ('This good?', #dopamine #architecture #beatmatching). Lighting effects sync to music over real spaces (43k likes). Use as reference for rhythmic motion and light-as-material visuals.",
+      "path": "resources/inspiration/ben-helbach-light-architecture.md",
+      "entry": "resources/inspiration/ben-helbach-light-architecture.md",
+      "source": "https://www.instagram.com/p/Dd8pA0Rom1y/"
+    },
+    {
+      "name": "chia-amisola-no-gardens",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "web-art",
+        "hypertext",
+        "digital-garden",
+        "interaction",
+        "narrative"
+      ],
+      "description": "Chia Amisola's 'There Are No Gardens on the Internet' (2026 Hyundai Artlab Digital Commission): a hypertext garden where you click everything to uncover the labor and infrastructure behind the internet. Use as reference for exploratory, click-to-discover web art and digital-garden narratives.",
+      "path": "resources/inspiration/chia-amisola-no-gardens.md",
+      "entry": "resources/inspiration/chia-amisola-no-gardens.md",
+      "source": "https://www.instagram.com/p/DeKHh_HEm9z/"
+    },
+    {
+      "name": "field-io-ibm-quantum-compass",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "generative",
+        "motion-identity",
+        "ibm",
+        "data-driven",
+        "wayfinding"
+      ],
+      "description": "FIELD.IO's visual language for IBM Quantum Compass: forms radiate, converge and align based on quantum states, linking the science to wayfinding. Use as reference for generative brand systems and science-driven motion identity.",
+      "path": "resources/inspiration/field-io-ibm-quantum-compass.md",
+      "entry": "resources/inspiration/field-io-ibm-quantum-compass.md",
+      "source": "https://www.instagram.com/p/DebwEV3CPK1/"
+    },
+    {
+      "name": "filatov-experimental-graphics",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "prompting",
+        "image-generation",
+        "poster",
+        "recraft"
+      ],
+      "description": "Daniil Filatov's 12 art-directed Recraft prompts for experimental posters. Analyzed and turned into the art-directed-image-prompts skill. Use for image-gen prompt structure.",
+      "path": "resources/inspiration/filatov-experimental-graphics.md",
+      "entry": "resources/inspiration/filatov-experimental-graphics.md",
+      "source": "https://www.instagram.com/p/Dd9NKvQDe5B/"
+    },
+    {
+      "name": "pepepepebrick-av-for-dogs",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "audiovisual",
+        "concept",
+        "accessibility",
+        "color-theory",
+        "performance"
+      ],
+      "description": "'What if Audio-Visuals Were Made for Dogs?' (TTXC × MUTEK): an AV performance designed for dogs and humans, using a blue/yellow palette dogs can see, low contrast, heartbeat tempos, and split human/dog frames. Use as reference for audience-specific design constraints and AV concepts.",
+      "path": "resources/inspiration/pepepepebrick-av-for-dogs.md",
+      "entry": "resources/inspiration/pepepepebrick-av-for-dogs.md",
+      "source": "https://www.instagram.com/p/DeZgV_rGm5b/"
+    },
+    {
+      "name": "ya-demidov-1bit-express",
+      "type": "resource",
+      "category": "inspiration",
+      "tags": [
+        "instagram",
+        "dithering",
+        "1-bit",
+        "creative-coding",
+        "pixel-art",
+        "interactive"
+      ],
+      "description": "'1-bit express': interactive 1-bit dithered pixel-art animation (#creativecoding #dithering). Use as reference for dither shaders, 1-bit aesthetics and atmospheric low-fi creative coding.",
+      "path": "resources/inspiration/ya-demidov-1bit-express.md",
+      "entry": "resources/inspiration/ya-demidov-1bit-express.md",
+      "source": "https://www.instagram.com/p/DeR6WhVNaI0/"
+    },
+    {
+      "name": "elaine-yu",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "playful",
+        "metaphor",
+        "blue",
+        "illustration"
+      ],
+      "description": "Elaine Yu's portfolio: playful, transit-ticket themed (FROM home TO play, stops, boarding pass with a live clock) on a saturated cobalt (#1A52D4) background, with hand-drawn illustration. Use as inspiration for a personality-driven, narrative portfolio with a strong single metaphor.",
+      "path": "resources/portfolios/elaine-yu.md",
+      "entry": "resources/portfolios/elaine-yu.md",
+      "source": "https://www.elaineyu.design/",
       "status": "favorite"
     }
   ]

@@ -9,7 +9,7 @@ import { join, relative, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SECTIONS = ["skills", "fonts", "libraries", "resources", "snippets"];
+const SECTIONS = ["skills", "brands", "fonts", "libraries", "resources", "snippets"];
 // Which file in a folder is the entry. A folder with none of these is just a grouping folder.
 const ENTRY_FILES = ["SKILL.md", "README.md"];
 
