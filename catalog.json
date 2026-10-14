@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 59,
+  "count": 66,
   "entries": [
     {
       "name": "animos-showreel",
@@ -204,6 +204,56 @@
       "source": "https://ramp.com"
     },
     {
+      "name": "agile",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "display",
+        "serif",
+        "modern"
+      ],
+      "description": "'Agile': unconfirmed, since several typefaces share the name. The best guess is Agile Jewelry (Nathatype), a stylish modern display serif with hooked terminals and curvy endings for big headlines. Alternatives include Agile Sans (Fenotype humanist sans) and Linotype Agilita.",
+      "path": "fonts/display/agile",
+      "entry": "fonts/display/agile/README.md",
+      "source": "https://creativemarket.com/nathatype/10976397-Agile-Jewelry",
+      "license": "commercial",
+      "status": "inbox"
+    },
+    {
+      "name": "camood",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "decorative",
+        "display",
+        "logo",
+        "elegant",
+        "ligatures"
+      ],
+      "description": "Camood (Fontcade): a stylish decorative display font with elegant ornamental details, uppercase plus ligatures. Use for logos, branding, posters and invitations that need a refined, decorative headline.",
+      "path": "fonts/display/camood",
+      "entry": "fonts/display/camood/README.md",
+      "source": "https://fontcade.gumroad.com/l/camood",
+      "license": "personal-use",
+      "status": "favorite"
+    },
+    {
+      "name": "circle",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "display",
+        "geometric",
+        "rounded"
+      ],
+      "description": "'Circle' (saved as 'cirlce'): not identified yet, since many fonts share the name. The likely candidate is Circle Thin by 177Studio, a thin display face that's free for personal use. Confirm which one before using it.",
+      "path": "fonts/display/circle",
+      "entry": "fonts/display/circle/README.md",
+      "source": "https://www.fontspace.com/circle-thin-font-f57622",
+      "license": "personal-use",
+      "status": "inbox"
+    },
+    {
       "name": "itsy-bitsy",
       "type": "font",
       "category": "display",
@@ -239,6 +289,76 @@
       "entry": "fonts/foundries/typetype/README.md",
       "source": "https://typetype.org/fonts/",
       "license": "commercial"
+    },
+    {
+      "name": "qasiru",
+      "type": "font",
+      "category": "script",
+      "tags": [
+        "handwritten",
+        "script",
+        "casual",
+        "playful"
+      ],
+      "description": "Qasiru (Phoenix Group, by Alif Naufal Muzakki): a casual hand-drawn script with uneven strokes and a playful, romantic mood. Saved as 'Qasira', so the match is unconfirmed. Use for friendly, personal headlines, cards and social graphics.",
+      "path": "fonts/script/qasiru",
+      "entry": "fonts/script/qasiru/README.md",
+      "source": "https://myfonts.com/collections/qasiru-font-phoenix-group",
+      "license": "commercial",
+      "status": "inbox"
+    },
+    {
+      "name": "rancoons",
+      "type": "font",
+      "category": "script",
+      "tags": [
+        "script",
+        "playful",
+        "decorative"
+      ],
+      "description": "Rancoons: a playful, decorative script font, available through Creative Fabrica's subscription. Saved as 'Rancoon', so the match is unconfirmed. Use for fun, informal headlines and crafts (Cricut-friendly).",
+      "path": "fonts/script/rancoons",
+      "entry": "fonts/script/rancoons/README.md",
+      "source": "https://www.creativefabrica.com/product/rancoons",
+      "license": "subscription",
+      "status": "inbox"
+    },
+    {
+      "name": "black-aroug",
+      "type": "font",
+      "category": "serif",
+      "tags": [
+        "serif",
+        "elegant",
+        "luxury",
+        "editorial",
+        "packaging"
+      ],
+      "description": "Black Aroug (Nirmana Visual): a contemporary serif with delicate curves and subtle elegance. Use for luxury, fashion, beauty and editorial branding, logos, packaging and elegant headlines.",
+      "path": "fonts/serif/black-aroug",
+      "entry": "fonts/serif/black-aroug/README.md",
+      "source": "https://www.dafont.com/black-aroug.font",
+      "license": "personal-use",
+      "status": "favorite"
+    },
+    {
+      "name": "nexus",
+      "type": "font",
+      "category": "superfamily",
+      "tags": [
+        "superfamily",
+        "serif",
+        "sans",
+        "slab",
+        "editorial",
+        "book"
+      ],
+      "description": "Nexus (Martin Majoor, FontFont): an award-winning type system of connected Serif, Sans and slab-like Mix, plus Nexus Typewriter. It has small caps, multiple figure styles, 100+ swash italics and arrows. Use for complex editorial or book typography that needs a serif and sans that truly match. The match is unconfirmed.",
+      "path": "fonts/superfamily/nexus",
+      "entry": "fonts/superfamily/nexus/README.md",
+      "source": "https://www.myfonts.com/fonts/fontfont/nexus-sans/",
+      "license": "commercial",
+      "status": "inbox"
     },
     {
       "name": "awesome-design-md",
