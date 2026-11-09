@@ -1371,13 +1371,18 @@
       "type": "resource",
       "category": "portfolios",
       "tags": [
-        "portfolio"
+        "portfolio",
+        "motion",
+        "dark",
+        "tactile",
+        "analog",
+        "presentation"
       ],
-      "description": "Royden's portfolio (royden.so), saved as a favorite portfolio reference. Not reviewed yet, so fill in what makes it good and when to use it.",
+      "description": "Royden So's portfolio (roydenso.com): a near-black, softly lit table where real hands slide a print of the work into the middle of the frame, hold it, and let go. Analog objects (pen, mechanical pencil) sit beside the type. Use for calm, tactile, presented-by-hand motion: the work shown as a physical object, one piece at a time.",
       "path": "resources/portfolios/royden.md",
       "entry": "resources/portfolios/royden.md",
-      "source": "https://royden.so/",
-      "status": "inbox"
+      "source": "https://roydenso.com/",
+      "status": "favorite"
     },
     {
       "name": "the-kumquatery",
