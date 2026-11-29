@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 97,
+  "count": 98,
   "entries": [
     {
       "name": "animos-showreel",
@@ -84,6 +84,22 @@
       "entry": "skills/emil-kowalski/README.md",
       "source": "https://github.com/emilkowalski/skills",
       "license": "MIT",
+      "status": "favorite"
+    },
+    {
+      "name": "figma-design-to-code",
+      "type": "skill",
+      "category": "design-to-code",
+      "tags": [
+        "figma",
+        "mcp",
+        "implementation",
+        "code-connect",
+        "assets"
+      ],
+      "description": "Figma's official workflow for turning a Figma frame into production code with the Figma MCP server (get_design_context, screenshots, assets, Code Connect). Use when an agent is implementing, building or porting a Figma design or screen as code, and always before calling get_design_context.",
+      "path": "skills/figma-design-to-code",
+      "entry": "skills/figma-design-to-code/SKILL.md",
       "status": "favorite"
     },
     {
