@@ -12,7 +12,7 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 |---|---|---|
 | [`skills/`](skills/) | Agent skills (Claude `SKILL.md` format), or pointers to external skill packs | a folder with `SKILL.md` (mine) or `README.md` (external) |
 | [`brands/`](brands/) | Brand kits of sites I admire | a folder with `README.md` + `DESIGN.md` (+ `logo.svg`) |
-| [`fonts/`](fonts/) | Niche and favorite typefaces | a folder with `README.md` + font files + license |
+| [`fonts/`](fonts/) | Niche and favorite typefaces | a folder with `README.md` + license notes (font files stay local, never committed) |
 | [`libraries/`](libraries/) | Code libraries and packages I like | one `.md` file, grouped in category subfolders |
 | [`resources/`](resources/) | Articles, tools, inspiration, references | one `.md` file, grouped in category subfolders |
 | [`snippets/`](snippets/) | Reusable code I've written (effects, components, CSS) | a folder with `README.md` + the code |

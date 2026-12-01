@@ -12,7 +12,7 @@ source: https://www.fontspace.com/itsy-bitsy-font-f162973
 **Designer:** Jonathan S. Harris (jshcreates.com)
 **Styles:** Regular only
 **License:** **free for personal use only.** Commercial use needs a license bought from the designer's site.
-**Get it:** [FontSpace](https://www.fontspace.com/itsy-bitsy-font-f162973). Download it yourself and drop the files in this folder. They aren't committed yet.
+**Get it:** [FontSpace](https://www.fontspace.com/itsy-bitsy-font-f162973). Download it yourself and drop the files in this folder. They stay on your computer and are never committed.
 
 > ⚠️ Several different fonts share this name: a bubbly display font on Creative Fabrica, a tiny-print text face by Aklamert on Coroflot, and an 8×9 pixel font for the Bitsy game engine (public domain, by miniwoolf on itch.io). This entry assumes the Harris handwritten one, the most common. **If you meant a different one, tell Claude and it'll fix the entry.**
 

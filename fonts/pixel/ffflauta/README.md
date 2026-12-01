@@ -12,7 +12,7 @@ status: favorite
 
 **Foundry:** [Basement Foundry](https://foundry.basement.studio) (basement.studio), whose other fonts include Basement Grotesque, Adhesion, B-Mecha, Blob, Bunker, Caniche, Carpenter, Curia, Trovador and XER0.
 **Specs:** 4 styles / 4 weights · 170 glyphs · v2.0 · OTF, WOFF, WOFF2, TTF
-**License:** buy it on the font page (see their EULA). Don't commit the files unless you own a license, and only to a private repo.
+**License:** buy it on the font page (see their EULA). Keep the files on your own computer. This repo is public, so font files are never committed.
 
 ## Use it
 

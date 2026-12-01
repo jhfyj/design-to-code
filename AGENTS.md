@@ -21,7 +21,7 @@ This repo is a **library to pull from**, not a project to build. When a user say
 |---|---|
 | `brand` | Copy its `DESIGN.md` into the project root and follow it for tokens, type and components. Read the brand's `README.md` for live-check corrections and font substitutes. Never ship the brand's logo or paid fonts in the user's work. |
 | `skill` | Copy the whole folder to the project's `.claude/skills/<name>/`. Keep `references/` and `scripts/` with it. If the entry has a `source` URL instead of files (an external skill pack), install from that source as its README says. |
-| `font` | Copy the font files to the project's font folder (e.g. `public/fonts/`) and use the `@font-face` block in the font's README. Check `license` — some are personal-use only; warn the user if the project is commercial. |
+| `font` | Copy the font files (kept locally, never committed) to the project's font folder (e.g. `public/fonts/`) and use the `@font-face` block in the font's README. Check `license` — some are personal-use only; warn the user if the project is commercial. |
 | `library` | Install with the command in the entry (`npm i …` or the CDN `<script>`). Follow the "Notes / gotchas" section. |
 | `resource` | Read it for guidance. Don't copy it into the project. |
 | `snippet` | Copy the code files, adapt names and tokens to the project. Keep the attribution comment. |
@@ -36,7 +36,7 @@ When the user asks you to add something here:
 2. Put it in the right section and category subfolder (create the subfolder if it's a new category; use lowercase-kebab-case).
 3. Write `description` as **when to use it** — that's what future agents match on.
 4. Run `node scripts/build-index.mjs` and commit both the entry and the regenerated `catalog.json` / `README.md`.
-5. Don't add commercial font files or paid assets unless the user confirms the repo is private.
+5. This repo is public. Never commit font files or paid assets. Font files are blocked by .gitignore and stay on the local machine only.
 
 ### Frontmatter fields
 

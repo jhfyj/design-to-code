@@ -33,5 +33,5 @@ You can filter the site by **Tags**, **Purpose**, **Languages**, and **Font alte
 ## Notes
 
 - Feature depth (variable axes, alternates, small caps, figure styles) varies by family. Check the family page before committing.
-- Don't commit purchased or trial font files here unless the license allows it. This repo is private, but licenses are often per seat or per project.
+- Don't commit purchased or trial font files here. This repo is public, and font files are blocked from being committed.
 - To add a specific family I like, create `fonts/<category>/<tt-name>/README.md` from the font template and link it back here.

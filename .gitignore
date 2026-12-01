@@ -4,3 +4,10 @@ Thumbs.db
 *.mp4
 *.mov
 __pycache__/
+
+# Font files are never committed (this repo is public; many fonts are paid or personal-use only)
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
