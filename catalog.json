@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 100,
+  "count": 110,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1410,6 +1410,74 @@
       "status": "favorite"
     },
     {
+      "name": "bao-to",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "design-engineer",
+        "interactive",
+        "canvas",
+        "art"
+      ],
+      "description": "Bao To (Columbia CS + Visual Art): design engineer and studio artist. The hero is an interactive canvas pond you can tap, feed and add ducks to. Projects are tagged by stack and scope (3-hour project, 2-day concept). Use when a portfolio should open with something to play with, or for design-engineer work with art alongside.",
+      "path": "resources/portfolios/bao-to.md",
+      "entry": "resources/portfolios/bao-to.md",
+      "source": "https://www.baothiento.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "caleb-wu",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "craft",
+        "minimal",
+        "delight",
+        "motion"
+      ],
+      "description": "Caleb Wu: \"sweating the visual details.\" Designing at Datacurve, prev. Ando, RevisionDojo (YC F24) and Metalab. Few projects, each with one big line, a chapter counter (1 of 5) and a sticker sheet you collect by visiting. Use for a tight, craft-first portfolio or small delight like collectibles.",
+      "path": "resources/portfolios/caleb-wu.md",
+      "entry": "resources/portfolios/caleb-wu.md",
+      "source": "https://calebwu.ca/",
+      "status": "favorite"
+    },
+    {
+      "name": "charles-zhang",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "ima",
+        "nyu",
+        "design-engineer",
+        "photography"
+      ],
+      "description": "Charles Zhang (NYU Tisch IMA + CS): designs, codes and makes digital art across the whole stack. Projects are tools he named and built (interTabs, interCalculator, planmo, NYU Booking App) plus a photo collection. Use for an IMA-style portfolio where code is a creative medium.",
+      "path": "resources/portfolios/charles-zhang.md",
+      "entry": "resources/portfolios/charles-zhang.md",
+      "source": "https://inthecreating.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "david-stirling",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "typographic",
+        "engineering",
+        "b2b",
+        "voice"
+      ],
+      "description": "David Stirling (Waterloo Systems Design Engineering): designer combining exciting design with pragmatic execution. Designing AI for finance at Rogo, prev. Persona. Bracketed counts ([4]), && in place of and, blackletter and sports graphics in Other Work. Use for a type-led, engineering-flavored portfolio with a strong voice.",
+      "path": "resources/portfolios/david-stirling.md",
+      "entry": "resources/portfolios/david-stirling.md",
+      "source": "https://www.davidbstirling.com/",
+      "status": "favorite"
+    },
+    {
       "name": "elaine-yu",
       "type": "resource",
       "category": "portfolios",
@@ -1424,6 +1492,74 @@
       "path": "resources/portfolios/elaine-yu.md",
       "entry": "resources/portfolios/elaine-yu.md",
       "source": "https://www.elaineyu.design/",
+      "status": "favorite"
+    },
+    {
+      "name": "fiona-fang",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "whimsical",
+        "illustration",
+        "concepts",
+        "playful"
+      ],
+      "description": "Fiona Fang (Waterloo): \"designing for a more whimsical world.\" A mixed grid of internships, projects and quick concepts (rideshare for Luma, spoiler-free Netflix) plus a playable raccoon-detective portfolio. Use for whimsical custom illustration that blends the site look with each project, or for posting fast concept work.",
+      "path": "resources/portfolios/fiona-fang.md",
+      "entry": "resources/portfolios/fiona-fang.md",
+      "source": "https://fionafang.ca/",
+      "status": "favorite"
+    },
+    {
+      "name": "lydia-shan",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "ambient-motion",
+        "bento",
+        "custom-cursor",
+        "product-design"
+      ],
+      "description": "Lydia Shan (Toronto, prev. Shopify): product designer \"designing, building, and making things that feel right.\" Her 2026 site has water ripples, animated koi fish, a custom cursor, a bento project grid and an activity log. Use for calm, ambient interaction on a portfolio or a bento grid with a living activity feed.",
+      "path": "resources/portfolios/lydia-shan.md",
+      "entry": "resources/portfolios/lydia-shan.md",
+      "source": "https://www.lydiashan.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "mandy-chen",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "impact-first",
+        "case-study",
+        "experiments",
+        "community"
+      ],
+      "description": "Mandy Chen (Yale CS + Art): product designer who designs and builds products and the communities around them. Each case study leads with a one-line result (sign-ups doubled, shipping on 10M laptops) before the role. Use when writing impact-first project cards or a numbered experiments index.",
+      "path": "resources/portfolios/mandy-chen.md",
+      "entry": "resources/portfolios/mandy-chen.md",
+      "source": "https://mandyychen.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "michelle-liu",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "side-projects",
+        "playful",
+        "product-design",
+        "community"
+      ],
+      "description": "Michelle Liu: designing tools for human connection and creativity. Currently at Instagram, prev. Apple, Roblox, Adobe and NASA JPL. Big-name work up top, then a playful grid of small personal tools (Screentime Receipt, Film Diary, Polaroid Studio, Sundays). Use when balancing internship case studies with personal side projects.",
+      "path": "resources/portfolios/michelle-liu.md",
+      "entry": "resources/portfolios/michelle-liu.md",
+      "source": "https://www.liumichelle.com/",
       "status": "favorite"
     },
     {
@@ -1442,6 +1578,40 @@
       "path": "resources/portfolios/royden.md",
       "entry": "resources/portfolios/royden.md",
       "source": "https://roydenso.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "sophie-manalo",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "technical-designer",
+        "nyu",
+        "tags",
+        "product-design"
+      ],
+      "description": "Sophie Manalo (NYU HCI + Design): technical product designer with visual design and frontend background. Prev. GoFundMe and Photonium (YC S25). Cards carry tags like 0 to 1, AI workflow, React. Use when showing a mix of internship, 0 to 1, physical and brand work, or a work / play / writings split.",
+      "path": "resources/portfolios/sophie-manalo.md",
+      "entry": "resources/portfolios/sophie-manalo.md",
+      "source": "https://www.sophiamanalo.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "surya-narreddi",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "design-engineer",
+        "ai",
+        "creative-tools",
+        "point-of-view"
+      ],
+      "description": "Surya Narreddi (NYU ITP grad, design engineer at WebSim): designer and technologist exploring how AI reshapes creating software. Frames his work as three relationships: humans designing for humans, humans for agents, agents for humans and agents. Use when positioning AI or creative-tool work with a clear point of view.",
+      "path": "resources/portfolios/surya-narreddi.md",
+      "entry": "resources/portfolios/surya-narreddi.md",
+      "source": "https://surya.website/",
       "status": "favorite"
     },
     {

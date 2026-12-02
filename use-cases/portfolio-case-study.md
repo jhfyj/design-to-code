@@ -6,6 +6,8 @@ tags: [use-case, portfolio, case-study, web]
 
 My portfolio site (hfyj-art.com), its grid and card views, and long case study pages like SPOT.
 
+A lot of these portfolios are by friends, and I really admire them. Borrow ideas, never copy a layout or a signature detail outright.
+
 ## Sounds like
 
 - "make this case study page feel less static"
@@ -17,13 +19,23 @@ My portfolio site (hfyj-art.com), its grid and card views, and long case study p
 ## Pull first
 
 - [royden](../resources/portfolios/royden.md): how real hands and prints can present work
-- [vienney](../resources/portfolios/vienney.md): dense grid of named product surfaces
-- [elaine-yu](../resources/portfolios/elaine-yu.md): playful, themed portfolio with one strong idea
+- [fiona-fang](../resources/portfolios/fiona-fang.md): whimsical custom illustration per project
+- [caleb-wu](../resources/portfolios/caleb-wu.md): craft-first, few projects, small delight
+- [michelle-liu](../resources/portfolios/michelle-liu.md): big-name work plus small personal tools
+- [mandy-chen](../resources/portfolios/mandy-chen.md): result-first project cards
 - [brian-lovin-portfolio-presentation](../resources/references/brian-lovin-portfolio-presentation.md): how to structure the story
 - [design-spells](../resources/galleries/design-spells.md): small details that make a page feel alive
 
 ## Also good
 
+- [vienney](../resources/portfolios/vienney.md): dense grid of named product surfaces
+- [elaine-yu](../resources/portfolios/elaine-yu.md): one strong metaphor
+- [sophie-manalo](../resources/portfolios/sophie-manalo.md): tags that show range
+- [bao-to](../resources/portfolios/bao-to.md): a toy as the hero
+- [lydia-shan](../resources/portfolios/lydia-shan.md): ambient motion, bento grid, activity log
+- [david-stirling](../resources/portfolios/david-stirling.md): type-led, engineering voice
+- [charles-zhang](../resources/portfolios/charles-zhang.md): IMA, code as a creative medium
+- [surya-narreddi](../resources/portfolios/surya-narreddi.md): a point of view before the work
 - [alessandro-alpago](../resources/portfolios/alessandro-alpago.md)
 - [the-kumquatery](../resources/portfolios/the-kumquatery.md)
 - [minimal-gallery](../resources/galleries/minimal-gallery.md): portfolio filter
