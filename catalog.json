@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 119,
+  "count": 120,
   "entries": [
     {
       "name": "animos-showreel",
@@ -85,6 +85,28 @@
       "source": "https://claudemarketplaces.com/skills/coreyhaines31/marketingskills/copywriting",
       "license": "MIT",
       "status": "trying"
+    },
+    {
+      "name": "distance-aware-rendering",
+      "type": "skill",
+      "category": "performance",
+      "tags": [
+        "performance",
+        "lod",
+        "three-js",
+        "webgl",
+        "shaders",
+        "instancing",
+        "foliage",
+        "particles",
+        "alpha",
+        "textures",
+        "generative"
+      ],
+      "description": "Make big fields of small things (flowers, grass, particles, confetti, dots) look full and readable far away while rendering less. Scale up and thin out by distance band, bleed texture colour into transparent pixels, then bias mips and lower the alpha cutoff with distance. Learned from @memoryfloater's flower-field breakdown. Use for Three.js / WebGL scenes, canvas particle fields, generative art and experimental web pieces that get dense, slow or turn to noise when zoomed out.",
+      "path": "skills/distance-aware-rendering",
+      "entry": "skills/distance-aware-rendering/SKILL.md",
+      "source": "https://www.instagram.com/p/DgAFMl4o27h/"
     },
     {
       "name": "emil-kowalski-skills",

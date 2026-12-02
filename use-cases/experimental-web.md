@@ -21,6 +21,7 @@ Art and class projects on the web: a site that decays over time, bots, webcam an
 
 ## Also good
 
+- [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): big Three.js / canvas fields that stay full and fast when zoomed out
 - [pepepepebrick-av-for-dogs](../resources/inspiration/pepepepebrick-av-for-dogs.md)
 - [chedil-marak-art-portal](../resources/inspiration/chedil-marak-art-portal.md)
 - [field-io-ibm-quantum-compass](../resources/inspiration/field-io-ibm-quantum-compass.md)

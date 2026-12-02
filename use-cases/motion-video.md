@@ -22,6 +22,7 @@ Rendered video: product motion tests, showreels, LinkedIn and Instagram clips an
 
 ## Also good
 
+- [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): before/after panels for explaining a technical trick, plus 3D field performance
 - [effect-app](../resources/tools/effect-app.md): film, VHS, duotone looks
 - [avia-restaurant-reel](../resources/inspiration/avia-restaurant-reel.md): moody close-up pacing
 - [ben-helbach-light-architecture](../resources/inspiration/ben-helbach-light-architecture.md): beat-matched cuts

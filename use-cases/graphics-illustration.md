@@ -22,6 +22,7 @@ Icons, spot illustrations, posters, generative visuals and picking type.
 
 ## Also good
 
+- [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): generative fields and thin lines that hold up at small sizes
 - [geist](../fonts/sans/geist/README.md): clean Swiss sans + mono, free
 - [hairline-create](../skills/hairline-create/README.md)
 - [filatov-experimental-graphics](../resources/inspiration/filatov-experimental-graphics.md)
