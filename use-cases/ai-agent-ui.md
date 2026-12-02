@@ -21,6 +21,7 @@ Chat boxes, thinking states, agent steps and approvals (like the agent tab in th
 
 ## Also good
 
+- [geist](../fonts/sans/geist/README.md): the default type of AI and dev-tool UI, plus Geist Mono
 - [canvas-ui](../libraries/ui/canvas-ui.md)
 - [reevo-ai](../resources/inspiration/reevo-ai.md)
 - [elevenlabs](../brands/elevenlabs/README.md)

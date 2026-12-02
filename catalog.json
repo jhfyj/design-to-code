@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 118,
+  "count": 119,
   "entries": [
     {
       "name": "animos-showreel",
@@ -371,6 +371,26 @@
       "source": "https://foundry.basement.studio/fonts/ffflauta",
       "license": "commercial",
       "status": "favorite"
+    },
+    {
+      "name": "geist",
+      "type": "font",
+      "category": "sans",
+      "tags": [
+        "sans",
+        "geometric",
+        "swiss",
+        "variable",
+        "ui",
+        "mono",
+        "free"
+      ],
+      "description": "Geist (Vercel): a clean Swiss-style geometric sans with a matching mono, pixel and serif. Free (OFL) and on Google Fonts. Use for product UI, dev-tool and AI interfaces, dashboards, and crisp headlines; Geist Mono for code, stats and labels.",
+      "path": "fonts/sans/geist",
+      "entry": "fonts/sans/geist/README.md",
+      "source": "https://vercel.com/font",
+      "license": "OFL",
+      "status": "trying"
     },
     {
       "name": "qasiru",

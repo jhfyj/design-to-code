@@ -22,6 +22,7 @@ Icons, spot illustrations, posters, generative visuals and picking type.
 
 ## Also good
 
+- [geist](../fonts/sans/geist/README.md): clean Swiss sans + mono, free
 - [hairline-create](../skills/hairline-create/README.md)
 - [filatov-experimental-graphics](../resources/inspiration/filatov-experimental-graphics.md)
 - [oliver-hamrin-poster-drafts](../resources/inspiration/oliver-hamrin-poster-drafts.md)
