@@ -23,7 +23,7 @@ Requires `ffmpeg`/`ffprobe` on PATH and Python 3.
 ## Where files go
 - **Input:** the user drops their Animos exports (and any music) directly into this skill folder (`~/.claude/skills/animos-showreel/`), next to SKILL.md. Treat every video or audio file at that top level as an input clip.
 - **Working files:** put `_inspect/` and `reel_spec.json` in the skill folder too. The spec references clips by bare filename.
-- **Output:** never write the reel into the skill folder. The default is `C:\Users\jenni\Videos\Showreels\<name>_<YYYY-MM-DD>.mp4` (create the folder if needed), unless the user names another place. Set `"output"` in the spec to that absolute path.
+- **Output:** never write the reel into the skill folder. The default is `Showreels/<name>_<YYYY-MM-DD>.mp4` inside the user's Videos folder (`~/Videos`, or `~/Movies` on a Mac) (create the folder if needed), unless the user names another place. Set `"output"` in the spec to that absolute path.
 - **Cleanup:** the user wants the inputs cleared afterwards to save storage. See step 5.
 
 ## Workflow

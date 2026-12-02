@@ -20,7 +20,7 @@ External pack. The files stay upstream. Checked 2026-12-01 (19 skills, site upda
 npx skills@latest add emilkowalski/skills
 ```
 
-Local clone: `C:\dev\emil-skills` (run `git pull` before copying). To pull just one skill, copy `skills/<name>/` from upstream into the project's `.claude/skills/`.
+If you keep a local clone, run `git pull` before copying. To pull just one skill, copy `skills/<name>/` from upstream into the project's `.claude/skills/`.
 
 ## Which skill when
 

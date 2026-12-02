@@ -6,6 +6,8 @@ tags: [use-case, taste, rules]
 
 Standing preferences that apply to every use case. Learned from how I actually work and what I've corrected. If a use case note disagrees, the use case note wins for that project.
 
+> **Using this library for someone else?** These are my (Jennifer's) personal defaults. Use them only where your user has no preference of their own. Their instructions and their project's rules always come first.
+
 ## How I work
 
 - Rough wireframes and concept exploration in Figma, then the Figma MCP to go straight into code, pulling from this library.

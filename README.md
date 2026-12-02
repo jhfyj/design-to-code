@@ -1,6 +1,39 @@
 # Design → Code
 
-My library for turning design and concepts into code: agent skills, fonts, libraries, references and reusable snippets, sorted by category so I can pull what a project needs.
+A design library for AI coding agents: agent skills, brand kits, fonts, libraries, portfolios, references and reusable snippets, sorted by the kind of thing you're making so an agent pulls the right ones instead of guessing. I'm Jennifer Huang, and this is what I reach for when I design with AI. It's open for anyone to use.
+
+## Use it with your agent
+
+Paste this into your agent, or into your project's `CLAUDE.md` / `AGENTS.md` / Cursor rules so it applies every time:
+
+```md
+Use https://github.com/jhfyj/design-to-code as a design reference library. Read its AGENTS.md first, match my request to a note in use-cases/, pull only the entries it points to, and tell me which ones you used. My own preferences and this project's rules come before its taste rules.
+```
+
+**Claude Code, always on:** clone it and link the skill once. Claude then checks the library before any design work, without being asked.
+
+```bash
+# Mac / Linux
+git clone https://github.com/jhfyj/design-to-code ~/design-to-code
+ln -s ~/design-to-code/agent-access/design-to-code ~/.claude/skills/design-to-code
+```
+
+```powershell
+# Windows
+git clone https://github.com/jhfyj/design-to-code "$HOME\design-to-code"
+New-Item -ItemType Junction -Path "$HOME\.claude\skills\design-to-code" -Target "$HOME\design-to-code\agent-access\design-to-code"
+```
+
+Run `git -C ~/design-to-code pull` now and then to get new entries.
+
+**Good to know**
+
+- The [taste rules](use-cases/taste-rules.md) are my defaults (weights, type, wording). Your agent should treat them as suggestions and follow you first.
+- No font files live here. Each font entry links to where to get it, and paid fonts list a free stand-in.
+- Brand kits are for learning a system. Don't ship other companies' logos or paid fonts.
+- Want the agent to learn from your corrections? Fork the repo and point it at your fork. It writes lessons into the use case notes.
+
+---
 
 **Agents: start at [AGENTS.md](AGENTS.md).** It explains how to find and pull entries into a project.
 
@@ -19,29 +52,26 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 | [`resources/`](resources/) | Articles, tools, inspiration, references | one `.md` file, grouped in category subfolders |
 | [`snippets/`](snippets/) | Reusable code I've written (effects, components, CSS) | a folder with `README.md` + the code |
 | [`use-cases/`](use-cases/README.md) | What to pull for each kind of request, plus my taste rules | one `.md` note per use case |
-| [`_templates/`](_templates/) | Copy-paste starters for each entry type | — |
+| [`_templates/`](_templates/) | Copy-paste starters for each entry type | |
 
 Every entry starts with a small frontmatter block (`name`, `description`, `category`, `tags`). That is what the index reads, and what agents search.
 
 ## Adding something
 
+This part is for me, or for you in your own fork.
+
 1. Copy the matching file from [`_templates/`](_templates/) into the right folder.
 2. Fill in the frontmatter. Make `description` say **when to use it**, not just what it is.
-3. Run `node scripts/build-index.mjs` — it updates the catalog below and `catalog.json`.
+3. Run `node scripts/build-index.mjs`. It updates the catalog below and `catalog.json`.
 4. Commit.
 
-Or just tell Claude: *"Add this to my design-to-code repo"* and hand it the file or link.
+Or just tell your agent: *"Add this to my design-to-code repo"* and hand it the file or link (in your own clone or fork).
 
 **Fastest:** the [browser extension](extension/) saves the current page in one click (Alt+Shift+S), with a screenshot. A GitHub Action rebuilds the catalog after every save.
 
 ## Using it in a new project
 
-Put this in the new project's `CLAUDE.md`:
-
-```md
-Design resources: https://github.com/jhfyj/design-to-code (local clone: C:\dev\design-to-code).
-Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs.
-```
+See [Use it with your agent](#use-it-with-your-agent) at the top.
 
 ---
 

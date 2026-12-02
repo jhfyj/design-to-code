@@ -27,12 +27,14 @@ Nothing fits? Search `catalog.json` by tags and description, then add a new use 
 
 ## Keeping it trained
 
-When you work from this library for me:
+When you work from this library for me (or for whoever owns this clone or fork):
 
 1. **I correct a pick or a rule** ("no, use X", "too much text"): add a dated line under **Learned** in that use case note, and move the entry up or down.
 2. **A new entry gets added to the repo**: link it from every use case it fits, in "Pull first" only if it's clearly the best starting point.
 3. **A request doesn't fit any use case**: make a new note from an existing one and add a row to the table above.
 4. **A rule applies everywhere**: put it in [taste rules](taste-rules.md), not in each note.
+
+Working for someone who doesn't own this clone? Save their corrections in their project's `CLAUDE.md` / `AGENTS.md` instead, and never push to the upstream repo.
 
 ## Obsidian
 
