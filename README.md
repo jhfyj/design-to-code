@@ -117,7 +117,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [drawably](libraries/ui/drawably.md) | ui | drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underline… | `ui` `hand-drawn` `sketch` `playful` `react` `zero-deps` `annotation` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (73)
+### Resources (74)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -169,6 +169,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [jean-chen](resources/portfolios/jean-chen.md) | portfolios | Jean Chen (CMU, Communication Design + HCI; ex-Robinhood, Rivet, Figma Campus Leader): brand + product designer whose portfolio is a dire… | `portfolio` `brand` `product` `directory` `filters` `playful-about` `student` |
 | [lydia-shan](resources/portfolios/lydia-shan.md) | portfolios | Lydia Shan (Toronto, prev. Shopify): product designer "designing, building, and making things that feel right." Her 2026 site has water r… | `portfolio` `ambient-motion` `bento` `custom-cursor` `product-design` |
 | [mandy-chen](resources/portfolios/mandy-chen.md) | portfolios | Mandy Chen (Yale CS + Art): product designer who designs and builds products and the communities around them. Each case study leads with… | `portfolio` `impact-first` `case-study` `experiments` `community` |
+| [mayank-kinger](resources/portfolios/mayank-kinger.md) | portfolios | Mayank Kinger: a product designer and design engineer (Lead Product Designer at Ikon Technologies, previously PathAI and BigBasket) focus… | `portfolio` `product-design` `design-engineering` `b2b` `enterprise` `design-systems` |
 | [michelle-liu](resources/portfolios/michelle-liu.md) | portfolios | Michelle Liu: designing tools for human connection and creativity. Currently at Instagram, prev. Apple, Roblox, Adobe and NASA JPL. Big-n… | `portfolio` `side-projects` `playful` `product-design` `community` |
 | [naheel-jawaid](resources/portfolios/naheel-jawaid.md) | portfolios | Naheel Jawaid (designer, prototyper and founder; Google AR/VR, YouTube AI agents; DoorDash; building the SVSD design school): portfolio i… | `portfolio` `prototyping` `ar-vr` `ai` `index` `founder` |
 | [rachel-chen](resources/portfolios/rachel-chen.md) | portfolios | Rachel Chen (designing at Ramp; ex-Notion design engineering, Bloomberg, 1Password): product designer who builds. Homepage is one line of… | `portfolio` `design-engineer` `status-labels` `product` `minimal` |

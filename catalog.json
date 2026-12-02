@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 121,
+  "count": 122,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1714,6 +1714,24 @@
       "path": "resources/portfolios/mandy-chen.md",
       "entry": "resources/portfolios/mandy-chen.md",
       "source": "https://mandyychen.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "mayank-kinger",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "product-design",
+        "design-engineering",
+        "b2b",
+        "enterprise",
+        "design-systems"
+      ],
+      "description": "Mayank Kinger: a product designer and design engineer (Lead Product Designer at Ikon Technologies, previously PathAI and BigBasket) focused on complex B2B systems. His portfolio pairs result-first case study cards with a design engineering lab of live coded builds (an F1 race sim, a model benchmark, a design system playground, a 3D product viewer). Use as a reference for B2B and enterprise case studies, result-first project cards, and showing design engineering work next to product work.",
+      "path": "resources/portfolios/mayank-kinger.md",
+      "entry": "resources/portfolios/mayank-kinger.md",
+      "source": "https://www.kingermayank.com/",
       "status": "favorite"
     },
     {

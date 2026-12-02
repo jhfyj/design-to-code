@@ -1,6 +1,8 @@
 ---
+- [mayank-kinger](../resources/portfolios/mayank-kinger.md): B2B and design-system case studies, result-first cards, a lab of live coded builds
 tags: [use-case, portfolio, case-study, web]
 ---
+- [mayank-kinger](../resources/portfolios/mayank-kinger.md): B2B and design-system case studies, result-first cards, a lab of live coded builds
 
 # Portfolio site and case study pages
 
