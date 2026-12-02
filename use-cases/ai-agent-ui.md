@@ -21,6 +21,7 @@ Chat boxes, thinking states, agent steps and approvals (like the agent tab in th
 
 ## Also good
 
+- [paradigm](../brands/paradigm/README.md): research-lab look, live explanatory hero, keyboard-first UI
 - [allo](../fonts/sans/allo/README.md): friendlier alternative to Geist or Inter, has UI symbols and typed arrows
 - [geist](../fonts/sans/geist/README.md): the default type of AI and dev-tool UI, plus Geist Mono
 - [canvas-ui](../libraries/ui/canvas-ui.md)

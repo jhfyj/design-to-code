@@ -66,13 +66,14 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [transitions-dev](skills/transitions-dev) | motion | Transitions.dev (Jakub Antalik): a library of 43+ production-ready UI transitions (modal open/close, menu dropdown, card resize, number p… | `motion` `transitions` `animation` `audit` `react` `css` `external` `skill` |
 | [web-design-guidelines](skills/web-design-guidelines) | review | Vercel Labs' audit skill that reviews UI code against the Web Interface Guidelines (accessibility, UX, interaction details) and reports f… | `audit` `accessibility` `ux` `design-review` `vercel` `external` |
 
-### Brands (4)
+### Brands (5)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [cognition](brands/cognition) | ai | Cognition (Devin) brand kit — research-paper editorial with a serif body (stkBureau Serif), NB International headings, warm paper backgro… | `light` `editorial` `serif` `square` `blue` `research` |
 | [elevenlabs](brands/elevenlabs) | ai | ElevenLabs brand kit — editorial, print-magazine feel with Waldenburg Light (300) display type, Inter body, off-white canvas, warm near-b… | `light` `editorial` `pastel-gradient` `waldenburg` `inter` `voice-ai` |
 | [linear](brands/linear) | software | Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weig… | `dark` `inter` `lavender` `product-ui` `hairline` |
+| [paradigm](brands/paradigm) | ai | Paradigm's brand (paradigm.xyz, the crypto / AI / robotics investment firm): white page, black ink, one pure-green #00FF00 accent, a cust… | `light` `editorial` `serif` `mono` `green` `single-weight` `keyboard` `research` `ai` `crypto` |
 | [ramp](brands/ramp) | fintech | Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when yo… | `light` `lime` `lausanne` `single-weight` `fintech` |
 
 ### Fonts (16)

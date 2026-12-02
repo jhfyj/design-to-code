@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 131,
+  "count": 132,
   "entries": [
     {
       "name": "animos-showreel",
@@ -271,6 +271,28 @@
       "path": "brands/linear",
       "entry": "brands/linear/README.md",
       "source": "https://linear.app"
+    },
+    {
+      "name": "paradigm",
+      "type": "brand",
+      "category": "ai",
+      "tags": [
+        "light",
+        "editorial",
+        "serif",
+        "mono",
+        "green",
+        "single-weight",
+        "keyboard",
+        "research",
+        "ai",
+        "crypto"
+      ],
+      "description": "Paradigm's brand (paradigm.xyz, the crypto / AI / robotics investment firm): white page, black ink, one pure-green #00FF00 accent, a custom serif for titles and a custom semi-mono for everything else, all at weight 400. Keyboard-first UI with bracketed shortcuts ([M], Find [F], [2]) and live, explanatory hero visuals. Use when you want an editorial, research-lab, technical look that feels smart and calm, not startup-generic.",
+      "path": "brands/paradigm",
+      "entry": "brands/paradigm/README.md",
+      "source": "https://www.paradigm.xyz/",
+      "status": "trying"
     },
     {
       "name": "ramp",
