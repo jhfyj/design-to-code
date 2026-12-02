@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 98,
+  "count": 100,
   "entries": [
     {
       "name": "animos-showreel",
@@ -68,6 +68,25 @@
       "entry": "skills/canvas-first-design/SKILL.md"
     },
     {
+      "name": "copywriting",
+      "type": "skill",
+      "category": "writing",
+      "tags": [
+        "copywriting",
+        "marketing",
+        "landing-page",
+        "headlines",
+        "voice",
+        "external"
+      ],
+      "description": "External skill by Corey Haines (part of marketingskills, MIT, ~64k★) for writing and rewriting marketing page copy (homepage, landing, pricing, feature and about pages, headlines, proof points). Diagnoses first, keeps the author's own voice, rejects AI tells and only makes claims it can source. Use when writing or tightening copy for a landing page, portfolio, case study intro or product page.",
+      "path": "skills/copywriting",
+      "entry": "skills/copywriting/README.md",
+      "source": "https://claudemarketplaces.com/skills/coreyhaines31/marketingskills/copywriting",
+      "license": "MIT",
+      "status": "trying"
+    },
+    {
       "name": "emil-kowalski-skills",
       "type": "skill",
       "category": "motion",
@@ -77,9 +96,10 @@
         "taste",
         "polish",
         "review",
+        "gestures",
         "external"
       ],
-      "description": "External skill pack by Emil Kowalski (ex-Vercel/Linear, MIT, ~46k★) for UI and animation craft. 15 skills covering building and reviewing animations, animation performance, motion vocabulary, Apple-style fluid design, stress-testing UI with bad data, picking UI libraries, making web apps feel native on mobile, prototyping variants, Sonner toasts, Expo/React Native motion and Swift. Use when building, polishing or reviewing interface motion and UI details.",
+      "description": "External skill pack by Emil Kowalski (ex-Vercel/Linear, MIT, ~62k★) for UI and animation craft, documented at aiforui.dev/skills. 19 skills covering motion vocabulary, building, choreographing and reviewing animations, gestures, Apple-style fluid motion, animation performance, stress-testing UI with bad data, picking UI libraries, making web apps feel native on mobile, prototyping variants, removing unneeded motion, Sonner toasts, Expo motion and Swift. Use when building, polishing or reviewing interface motion and UI details.",
       "path": "skills/emil-kowalski",
       "entry": "skills/emil-kowalski/README.md",
       "source": "https://github.com/emilkowalski/skills",
@@ -170,13 +190,15 @@
         "audit",
         "accessibility",
         "ux",
+        "design-review",
         "vercel",
         "external"
       ],
-      "description": "Vercel's audit skill that reviews UI code against the Web Interface Guidelines (accessibility, UX, interaction details) and reports file:line findings. Use after building UI, or when asked to 'review my UI', 'check accessibility' or 'audit design'.",
+      "description": "Vercel Labs' audit skill that reviews UI code against the Web Interface Guidelines (accessibility, UX, interaction details) and reports file:line findings. Use after building UI, or when asked to 'review my UI', 'check accessibility' or 'audit design'.",
       "path": "skills/web-design-guidelines",
       "entry": "skills/web-design-guidelines/README.md",
-      "source": "https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md"
+      "source": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "status": "favorite"
     },
     {
       "name": "cognition",
@@ -614,6 +636,25 @@
       "source": "https://hairline.lucasmarkes.com/",
       "license": "MIT",
       "status": "favorite"
+    },
+    {
+      "name": "designbookmark-motion",
+      "type": "library",
+      "category": "motion",
+      "tags": [
+        "motion",
+        "animation",
+        "components",
+        "micro-interactions",
+        "ai-ui",
+        "copy-paste",
+        "prompts"
+      ],
+      "description": "DesignBookmark Motion, a gallery of animated UI components running live (buttons, inputs, navigation, cards, AI, text), each with one-click 'Copy for Claude', 'Copy for Codex' or 'Copy code'. Use when you want a ready-made micro-interaction (morph tooltip, spring dropdown, hold to publish, swipe deck, OTP code, thinking sphere) to paste into a project and have the agent build it.",
+      "path": "libraries/motion/designbookmark-motion.md",
+      "entry": "libraries/motion/designbookmark-motion.md",
+      "source": "https://designbookmark.com/motion",
+      "status": "trying"
     },
     {
       "name": "motion-dev-examples",
