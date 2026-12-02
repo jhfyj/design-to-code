@@ -1,0 +1,81 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.hasProperty("name")
+    - file.hasProperty("description")
+    - or:
+        - file.inFolder("skills")
+        - file.inFolder("brands")
+        - file.inFolder("fonts")
+        - file.inFolder("libraries")
+        - file.inFolder("resources")
+        - file.inFolder("snippets")
+properties:
+  note.name:
+    displayName: Entry
+  file.folder:
+    displayName: Where
+  note.status:
+    displayName: Status
+  note.tags:
+    displayName: Tags
+  note.description:
+    displayName: Use when
+  note.source:
+    displayName: Link
+views:
+  - type: table
+    name: Everything
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - note.name
+      - note.status
+      - note.tags
+      - note.description
+      - note.source
+  - type: table
+    name: Favorites
+    filters:
+      and:
+        - status == "favorite"
+    order:
+      - file.name
+      - note.name
+      - file.folder
+      - note.tags
+      - note.description
+  - type: table
+    name: Trying
+    filters:
+      and:
+        - status == "trying"
+    order:
+      - file.name
+      - note.name
+      - file.folder
+      - note.tags
+      - note.description
+  - type: table
+    name: Inbox (to triage)
+    filters:
+      and:
+        - status == "inbox"
+    order:
+      - file.name
+      - note.name
+      - file.folder
+      - note.source
+      - note.description
+  - type: table
+    name: Portfolios
+    filters:
+      and:
+        - file.inFolder("resources/portfolios")
+    order:
+      - file.name
+      - note.status
+      - note.description
+      - note.source

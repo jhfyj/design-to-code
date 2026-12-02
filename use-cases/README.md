@@ -37,3 +37,7 @@ When you work from this library for me:
 ## Obsidian
 
 This whole repo opens as an Obsidian vault (Open folder as vault, pick the repo folder). Links are plain relative Markdown links, so they work in Obsidian's graph and backlinks and on GitHub. Notes carry `#use-case` tags. Your `.obsidian/` settings stay local and aren't committed.
+
+In Obsidian, open **Library.base** (bookmarked) to browse every entry as a table, with views for Favorites, Trying, Inbox and Portfolios. New entries: Insert template picks from `_templates/`.
+
+From a terminal or agent: `node scripts/find.mjs --uc portfolio` or `node scripts/find.mjs scroll motion`.

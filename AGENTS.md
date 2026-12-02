@@ -11,10 +11,11 @@ This repo is a **library to pull from**, not a project to build. When a user say
 ## How to find things
 
 0. **Start at [`use-cases/README.md`](use-cases/README.md).** Match the request to a use case, pull that note's "Pull first" entries and follow its rules plus [`use-cases/taste-rules.md`](use-cases/taste-rules.md). Only fall back to the steps below when no use case fits.
-1. **Read `catalog.json` first.** It lists every entry with `name`, `type`, `category`, `tags`, `description` and `path`. Don't crawl the folders.
-2. Match entries to the task by `description` (written as "use when…") and `tags`.
-3. Open only the entry files you picked (`entry` field) for the details.
-4. Tell the user what you picked and why, in a short list, before copying anything large.
+1. **Quick lookup:** `node scripts/find.mjs --uc <use case>` prints a use case's Pull first entries, backups and rules; `node scripts/find.mjs <words>` searches the catalog (`--type`, `--status`, `--json`).
+2. **Read `catalog.json` first.** It lists every entry with `name`, `type`, `category`, `tags`, `description` and `path`. Don't crawl the folders.
+3. Match entries to the task by `description` (written as "use when…") and `tags`.
+4. Open only the entry files you picked (`entry` field) for the details.
+5. Tell the user what you picked and why, in a short list, before copying anything large.
 
 ## How to pull each type into a project
 
@@ -28,6 +29,13 @@ This repo is a **library to pull from**, not a project to build. When a user say
 | `snippet` | Copy the code files, adapt names and tokens to the project. Keep the attribution comment. |
 
 Pull only what the task needs. Never copy the whole repo into a project.
+
+## Using this library from any project
+
+`agent-access/design-to-code/SKILL.md` is a Claude Code skill that sends any agent here before design work. Install it once per machine so it stays in sync with the repo:
+
+- Windows (PowerShell): `New-Item -ItemType Junction -Path "$HOME\.claude\skills\design-to-code" -Target "<repo>\agent-access\design-to-code"`
+- Mac: `ln -s <repo>/agent-access/design-to-code ~/.claude/skills/design-to-code`
 
 ## Adding to this repo
 
