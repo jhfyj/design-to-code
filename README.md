@@ -4,6 +4,8 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 
 **Agents: start at [AGENTS.md](AGENTS.md).** It explains how to find and pull entries into a project.
 
+**What to pull for what:** [use-cases/](use-cases/README.md) maps the kinds of things I build (portfolio pages, decks, app prototypes, motion, class projects…) to the entries to start with, plus my [taste rules](use-cases/taste-rules.md). Opens as an Obsidian vault too.
+
 ---
 
 ## How it's organized
@@ -16,6 +18,7 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 | [`libraries/`](libraries/) | Code libraries and packages I like | one `.md` file, grouped in category subfolders |
 | [`resources/`](resources/) | Articles, tools, inspiration, references | one `.md` file, grouped in category subfolders |
 | [`snippets/`](snippets/) | Reusable code I've written (effects, components, CSS) | a folder with `README.md` + the code |
+| [`use-cases/`](use-cases/README.md) | What to pull for each kind of request, plus my taste rules | one `.md` note per use case |
 | [`_templates/`](_templates/) | Copy-paste starters for each entry type | — |
 
 Every entry starts with a small frontmatter block (`name`, `description`, `category`, `tags`). That is what the index reads, and what agents search.

@@ -1,0 +1,56 @@
+---
+tags: [use-case, portfolio, case-study, web]
+---
+
+# Portfolio site and case study pages
+
+My portfolio site (hfyj-art.com), its grid and card views, and long case study pages like SPOT.
+
+## Sounds like
+
+- "make this case study page feel less static"
+- "add an Impact section"
+- "fix the grid view on mobile"
+- "turn this tile into a looping motion graphic"
+- "the hover zoom feels off"
+
+## Pull first
+
+- [royden](../resources/portfolios/royden.md): how real hands and prints can present work
+- [vienney](../resources/portfolios/vienney.md): dense grid of named product surfaces
+- [elaine-yu](../resources/portfolios/elaine-yu.md): playful, themed portfolio with one strong idea
+- [brian-lovin-portfolio-presentation](../resources/references/brian-lovin-portfolio-presentation.md): how to structure the story
+- [design-spells](../resources/galleries/design-spells.md): small details that make a page feel alive
+
+## Also good
+
+- [alessandro-alpago](../resources/portfolios/alessandro-alpago.md)
+- [the-kumquatery](../resources/portfolios/the-kumquatery.md)
+- [minimal-gallery](../resources/galleries/minimal-gallery.md): portfolio filter
+- [land-book](../resources/galleries/land-book.md): portfolio filter
+- [dark-design](../resources/galleries/dark-design.md): if the page goes dark
+- [emil-kowalski-skills](../skills/emil-kowalski/README.md): choreograph and animate for tiles, mobile-native for the phone view
+- [motion-dev-examples](../libraries/motion/motion-dev-examples.md)
+- [freemockup-video](../resources/tools/freemockup-video.md): device mockup clips for tiles
+- [copywriting](../skills/copywriting/README.md): headlines and section intros
+
+## My rules here
+
+- No text at 600+ weight except page titles. Subheads and labels are 400, titles max 500.
+- Side table of contents: 5 to 7 steps per project, never more. Merge sections instead.
+- Prefer motion tiles, real stills and UI over walls of screenshots or captions.
+- Credit teammates by full name.
+
+See also [taste rules](taste-rules.md).
+
+## Order of work
+
+1. Look at 2 or 3 portfolio references above and name the one you're borrowing from.
+2. Lay out sections and the 5 to 7 step table of contents.
+3. Build, then add motion only where it explains something.
+4. Check mobile and tablet grid before saying it's done.
+
+## Learned
+
+Add a dated line when I correct a pick or a new entry earns its place here.
+

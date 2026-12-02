@@ -10,6 +10,7 @@ This repo is a **library to pull from**, not a project to build. When a user say
 
 ## How to find things
 
+0. **Start at [`use-cases/README.md`](use-cases/README.md).** Match the request to a use case, pull that note's "Pull first" entries and follow its rules plus [`use-cases/taste-rules.md`](use-cases/taste-rules.md). Only fall back to the steps below when no use case fits.
 1. **Read `catalog.json` first.** It lists every entry with `name`, `type`, `category`, `tags`, `description` and `path`. Don't crawl the folders.
 2. Match entries to the task by `description` (written as "use when…") and `tags`.
 3. Open only the entry files you picked (`entry` field) for the details.
@@ -35,8 +36,13 @@ When the user asks you to add something here:
 1. Use the template in `_templates/` for that type. Every entry needs frontmatter.
 2. Put it in the right section and category subfolder (create the subfolder if it's a new category; use lowercase-kebab-case).
 3. Write `description` as **when to use it** — that's what future agents match on.
-4. Run `node scripts/build-index.mjs` and commit both the entry and the regenerated `catalog.json` / `README.md`.
-5. This repo is public. Never commit font files or paid assets. Font files are blocked by .gitignore and stay on the local machine only.
+4. Link the new entry from every note in [`use-cases/`](use-cases/) it fits.
+5. Run `node scripts/build-index.mjs` and commit both the entry and the regenerated `catalog.json` / `README.md`.
+6. This repo is public. Never commit font files or paid assets. Font files are blocked by .gitignore and stay on the local machine only.
+
+### Keeping the use cases trained
+
+When the user corrects a pick or states a preference while you work from this library, update the matching use case note (a dated line under **Learned**, or move the entry). Rules that apply everywhere go in `use-cases/taste-rules.md`. Details are in [`use-cases/README.md`](use-cases/README.md).
 
 ### Frontmatter fields
 

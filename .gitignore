@@ -11,3 +11,6 @@ __pycache__/
 *.woff
 *.woff2
 *.eot
+
+# Obsidian settings stay local
+.obsidian/
