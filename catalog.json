@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 122,
+  "count": 126,
   "entries": [
     {
       "name": "animos-showreel",
@@ -339,6 +339,52 @@
       "status": "inbox"
     },
     {
+      "name": "itc-benguiat",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "display",
+        "serif",
+        "decorative",
+        "art-nouveau",
+        "70s",
+        "80s",
+        "stranger-things",
+        "poster",
+        "designy",
+        "paid"
+      ],
+      "description": "ITC Benguiat / Benguiat Pro (Ed Benguiat, 1977): a decorative Art Nouveau-flavored serif with a very high x-height, the face of 80s Stephen King covers and the Stranger Things logo. Paid (ITC / Monotype). Use for titles, posters, book and album covers, and moody retro or supernatural branding.",
+      "path": "fonts/display/itc-benguiat",
+      "entry": "fonts/display/itc-benguiat/README.md",
+      "source": "https://www.myfonts.com/collections/benguiat-font-itc",
+      "license": "commercial",
+      "status": "trying"
+    },
+    {
+      "name": "itc-serif-gothic",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "display",
+        "hybrid",
+        "serif",
+        "sans",
+        "70s",
+        "sci-fi",
+        "lubalin",
+        "poster",
+        "designy",
+        "paid"
+      ],
+      "description": "ITC Serif Gothic (Herb Lubalin and Tony DiSpigna, 1972): a hybrid of a geometric sans and tiny pointed serifs, the face of 70s sci-fi posters. Paid (ITC / Monotype). Use for posters, album and book covers, event branding and retro-future titles that need more character than a plain sans.",
+      "path": "fonts/display/itc-serif-gothic",
+      "entry": "fonts/display/itc-serif-gothic/README.md",
+      "source": "https://www.myfonts.com/collections/serif-gothic-font-itc/",
+      "license": "commercial",
+      "status": "trying"
+    },
+    {
       "name": "itsy-bitsy",
       "type": "font",
       "category": "display",
@@ -354,6 +400,28 @@
       "entry": "fonts/display/itsy-bitsy/README.md",
       "source": "https://www.fontspace.com/itsy-bitsy-font-f162973",
       "license": "personal-use"
+    },
+    {
+      "name": "microgramma",
+      "type": "font",
+      "category": "display",
+      "tags": [
+        "display",
+        "sans",
+        "extended",
+        "wide",
+        "retro-future",
+        "sci-fi",
+        "technical",
+        "designy",
+        "paid"
+      ],
+      "description": "Microgramma (Butti and Novarese, Nebiolo 1952): a wide, squared-off geometric sans, the original retro-future typeface of sci-fi films, cars, electronics and racing numbers. Paid (Linotype / URW). Use for short display moments that should feel technical, futuristic or 60s-70s space age: titles, labels, numbers, posters and tech-y branding.",
+      "path": "fonts/display/microgramma",
+      "entry": "fonts/display/microgramma/README.md",
+      "source": "https://catalog.monotype.com/family/linotype/microgramma",
+      "license": "commercial",
+      "status": "trying"
     },
     {
       "name": "typetype",
@@ -484,6 +552,28 @@
       "source": "https://www.dafont.com/black-aroug.font",
       "license": "personal-use",
       "status": "favorite"
+    },
+    {
+      "name": "bookmania",
+      "type": "font",
+      "category": "serif",
+      "tags": [
+        "serif",
+        "bookman",
+        "retro",
+        "70s",
+        "swash",
+        "editorial",
+        "warm",
+        "designy",
+        "paid"
+      ],
+      "description": "Bookmania (Mark Simonson, 2011): a warm, sturdy Bookman revival with over 680 swash characters, 5 weights and real italics. Paid, also on Adobe Fonts. Use for editorial headlines, book and album covers, packaging, invitations and warm 60s-70s retro branding; it also works for text.",
+      "path": "fonts/serif/bookmania",
+      "entry": "fonts/serif/bookmania/README.md",
+      "source": "https://www.marksimonson.com/fonts/view/bookmania/",
+      "license": "commercial",
+      "status": "trying"
     },
     {
       "name": "nexus",

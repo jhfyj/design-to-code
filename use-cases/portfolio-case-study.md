@@ -1,8 +1,6 @@
 ---
-- [mayank-kinger](../resources/portfolios/mayank-kinger.md): B2B and design-system case studies, result-first cards, a lab of live coded builds
 tags: [use-case, portfolio, case-study, web]
 ---
-- [mayank-kinger](../resources/portfolios/mayank-kinger.md): B2B and design-system case studies, result-first cards, a lab of live coded builds
 
 # Portfolio site and case study pages
 
@@ -40,6 +38,7 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 - [david-stirling](../resources/portfolios/david-stirling.md): type-led, engineering voice
 - [charles-zhang](../resources/portfolios/charles-zhang.md): IMA, code as a creative medium
 - [surya-newa](../resources/portfolios/surya-newa.md): design engineer, live shipped sites, a lab of tiny interactions, a library of taste
+- [mayank-kinger](../resources/portfolios/mayank-kinger.md): B2B and design-system case studies, result-first cards, a lab of live coded builds
 - [jean-chen](../resources/portfolios/jean-chen.md): work as a filterable directory, draggable desk about page
 - [emily-shen](../resources/portfolios/emily-shen.md): tools used as the subtitle, emotional-first voice
 - [angelina-wu](../resources/portfolios/angelina-wu.md): typed project labels, a footer you can draw in

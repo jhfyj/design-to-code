@@ -75,14 +75,17 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [linear](brands/linear) | software | Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weig… | `dark` `inter` `lavender` `product-ui` `hairline` |
 | [ramp](brands/ramp) | fintech | Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when yo… | `light` `lime` `lausanne` `single-weight` `fintech` |
 
-### Fonts (12)
+### Fonts (16)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
 | [agile](fonts/display/agile) | display | 'Agile': unconfirmed, since several typefaces share the name. The best guess is Agile Jewelry (Nathatype), a stylish modern display serif… | `display` `serif` `modern` |
 | [camood](fonts/display/camood) | display | Camood (Fontcade): a stylish decorative display font with elegant ornamental details, uppercase plus ligatures. Use for logos, branding,… | `decorative` `display` `logo` `elegant` `ligatures` |
 | [circle](fonts/display/circle) | display | 'Circle' (saved as 'cirlce'): not identified yet, since many fonts share the name. The likely candidate is Circle Thin by 177Studio, a th… | `display` `geometric` `rounded` |
+| [itc-benguiat](fonts/display/itc-benguiat) | display | ITC Benguiat / Benguiat Pro (Ed Benguiat, 1977): a decorative Art Nouveau-flavored serif with a very high x-height, the face of 80s Steph… | `display` `serif` `decorative` `art-nouveau` `70s` `80s` `stranger-things` `poster` `designy` `paid` |
+| [itc-serif-gothic](fonts/display/itc-serif-gothic) | display | ITC Serif Gothic (Herb Lubalin and Tony DiSpigna, 1972): a hybrid of a geometric sans and tiny pointed serifs, the face of 70s sci-fi pos… | `display` `hybrid` `serif` `sans` `70s` `sci-fi` `lubalin` `poster` `designy` `paid` |
 | [itsy-bitsy](fonts/display/itsy-bitsy) | display | Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos tha… | `handwritten` `quirky` `playful` `display` `bubbly` |
+| [microgramma](fonts/display/microgramma) | display | Microgramma (Butti and Novarese, Nebiolo 1952): a wide, squared-off geometric sans, the original retro-future typeface of sci-fi films, c… | `display` `sans` `extended` `wide` `retro-future` `sci-fi` `technical` `designy` `paid` |
 | [typetype](fonts/foundries/typetype) | foundry | TypeType (TT Fonts): a type foundry with a large professional catalog (TT Norms Pro, TT Commons Pro, TT Hoves Pro, TT Neoris, TT Livret,… | `foundry` `commercial` `sans` `serif` `display` `cyrillic` `variable` `trial` |
 | [ffflauta](fonts/pixel/ffflauta) | pixel | FFFLAUTA (Basement Foundry, basement.studio): a pixel-perfect bitmap-style font that's a 'nostalgic and unnecessary tribute' to point-and… | `pixel` `bitmap` `retro` `display` `game` `y2k` |
 | [allo](fonts/sans/allo) | sans | Allo (Josh Puckett): a warm, friendly UI sans built from Inter, with variable weight, roundness and automatic optical size, true obliques… | `sans` `friendly` `rounded` `variable` `ui` `screen` `free` |
@@ -90,6 +93,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [qasiru](fonts/script/qasiru) | script | Qasiru (Phoenix Group, by Alif Naufal Muzakki): a casual hand-drawn script with uneven strokes and a playful, romantic mood. Saved as 'Qa… | `handwritten` `script` `casual` `playful` |
 | [rancoons](fonts/script/rancoons) | script | Rancoons: a playful, decorative script font, available through Creative Fabrica's subscription. Saved as 'Rancoon', so the match is uncon… | `script` `playful` `decorative` |
 | [black-aroug](fonts/serif/black-aroug) | serif | Black Aroug (Nirmana Visual): a contemporary serif with delicate curves and subtle elegance. Use for luxury, fashion, beauty and editoria… | `serif` `elegant` `luxury` `editorial` `packaging` |
+| [bookmania](fonts/serif/bookmania) | serif | Bookmania (Mark Simonson, 2011): a warm, sturdy Bookman revival with over 680 swash characters, 5 weights and real italics. Paid, also on… | `serif` `bookman` `retro` `70s` `swash` `editorial` `warm` `designy` `paid` |
 | [nexus](fonts/superfamily/nexus) | superfamily | Nexus (Martin Majoor, FontFont): an award-winning type system of connected Serif, Sans and slab-like Mix, plus Nexus Typewriter. It has s… | `superfamily` `serif` `sans` `slab` `editorial` `book` |
 
 ### Libraries (20)
