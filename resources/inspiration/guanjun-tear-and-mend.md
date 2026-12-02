@@ -5,6 +5,8 @@ category: inspiration
 tags: [instagram, creative-coding, threejs, mediapipe, hand-tracking, webcam, web-audio, gesture]
 source: https://www.instagram.com/p/DcvuZg4MRHM/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @cc.guanjun — Tear & Mend

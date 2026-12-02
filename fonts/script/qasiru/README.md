@@ -6,6 +6,8 @@ tags: [handwritten, script, casual, playful]
 license: commercial
 source: https://myfonts.com/collections/qasiru-font-phoenix-group
 status: inbox
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Qasiru (saved as "Qasira")

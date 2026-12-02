@@ -4,6 +4,8 @@ description: DesignBookmark Motion, a gallery of animated UI components running 
 tags: [motion, animation, components, micro-interactions, ai-ui, copy-paste, prompts]
 source: https://designbookmark.com/motion
 status: trying
+categories: ["[[Libraries]]"]
+created: 2026-12-02
 ---
 
 # DesignBookmark Motion

@@ -4,6 +4,8 @@ description: "Lydia Shan (Toronto, prev. Shopify): product designer \"designing,
 tags: [portfolio, ambient-motion, bento, custom-cursor, product-design]
 source: https://www.lydiashan.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Lydia Shan, lydiashan.com

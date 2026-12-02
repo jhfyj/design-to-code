@@ -1,5 +1,7 @@
 ---
 tags: [use-case, research, discovery]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Research and finding new tools

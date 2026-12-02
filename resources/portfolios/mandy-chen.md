@@ -4,6 +4,8 @@ description: "Mandy Chen (Yale CS + Art): product designer who designs and build
 tags: [portfolio, impact-first, case-study, experiments, community]
 source: https://mandyychen.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Mandy Chen, mandyychen.com

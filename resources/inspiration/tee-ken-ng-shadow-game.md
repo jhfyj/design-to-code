@@ -5,6 +5,8 @@ category: inspiration
 tags: [instagram, installation, projection, touchdesigner, godot, tangible, game]
 source: https://www.instagram.com/p/DeB5R7DhJjC/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @teekenng — Using real shadows to make a video game

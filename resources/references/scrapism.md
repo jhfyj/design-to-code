@@ -4,6 +4,8 @@ description: "Scrapism (Sam Lavigne, lav.io): a free guide to web scraping as an
 tags: [reference, tutorial, command-line, python, scraping, creative-coding, art]
 source: https://scrapism.lav.io/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Scrapism — Sam Lavigne

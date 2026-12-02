@@ -4,6 +4,8 @@ description: What it is in one line. Use when … .
 tags: [react, animation]
 source: https://github.com/owner/repo
 status: favorite
+categories: ["[[Libraries]]"]
+created: {{date}}
 ---
 
 # Library name

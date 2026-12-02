@@ -30,6 +30,12 @@ This repo is a **library to pull from**, not a project to build. When a user say
 
 Pull only what the task needs. Never copy the whole repo into a project.
 
+### Notes, Daily, Categories
+
+- `notes/` is my own writing (takeaways, critiques, things I learned). These notes aren't in `catalog.json`. Read one when its title or `topics` fit the task, for example my thinking on a tool I'm about to use. Never copy notes into a project.
+- `Daily/` (daily log) and `Categories/` (Obsidian overview pages) are for me in Obsidian. Skip them.
+- When I ask you to "add a note", use `_templates/note.md`, save it as `notes/<Title>.md`, and link the entries it mentions in `related`.
+
 ## Using this library from any project
 
 `agent-access/design-to-code/SKILL.md` is a Claude Code skill that sends any agent here before design work. Install it once per machine so it stays in sync with the repo:
@@ -63,6 +69,10 @@ When the user corrects a pick or states a preference while you work from this li
 | `source` | no | upstream URL |
 | `license` | fonts: yes | e.g. `OFL`, `MIT`, `personal-use` |
 | `status` | no | `favorite`, `trying`, `archived`, `inbox` (saved by the extension, not triaged yet) |
+| `categories` | yes (not in `SKILL.md`) | Obsidian wikilink to the section's category note: `["[[Libraries]]"]`. One of Skills, Brands, Fonts, Libraries, Resources, Snippets. |
+| `created` | yes (not in `SKILL.md`) | date the entry was added, `YYYY-MM-DD`. Replace a template's `{{date}}` with today. |
+
+Leave `categories` and `created` out of `SKILL.md` files, since the Claude skill format only allows certain top-level keys. The Bases find skills by folder instead.
 
 ### Inbox triage
 

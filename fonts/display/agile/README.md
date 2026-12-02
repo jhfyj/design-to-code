@@ -6,6 +6,8 @@ tags: [display, serif, modern]
 license: commercial
 source: https://creativemarket.com/nathatype/10976397-Agile-Jewelry
 status: inbox
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Agile

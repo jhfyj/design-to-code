@@ -1,0 +1,33 @@
+# kepano's Related base: notes that share links or tags with the current note. Embed with ![[Related.base]].
+filters:
+  and:
+    - file.path != this.file.path
+formulas:
+  LinksOverlap: formula.Related.length
+  Related: list(this.file.links).filter(list(file.links).containsAny(value)).unique()
+  BacklinksCount: file.backlinks.length
+  TagsOverlap: list(this.file.tags).filter(list(file.tags).containsAny(value)).unique().length
+properties:
+  file.name:
+    displayName: Name
+  formula.Related:
+    displayName: Shared links
+views:
+  - type: table
+    name: Related
+    filters:
+      or:
+        - formula.LinksOverlap > 2
+        - formula.TagsOverlap > 2
+        - file.hasLink(this)
+        - this.file.hasLink(file)
+    order:
+      - file.name
+      - note.description
+      - formula.Related
+    sort:
+      - property: formula.LinksOverlap
+        direction: DESC
+      - property: formula.TagsOverlap
+        direction: DESC
+    limit: 20

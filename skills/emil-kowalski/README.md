@@ -7,6 +7,8 @@ source: https://github.com/emilkowalski/skills
 docs: https://aiforui.dev/skills
 license: MIT
 status: favorite
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # Emil Kowalski: Skills for building better interfaces

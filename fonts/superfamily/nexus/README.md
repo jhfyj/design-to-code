@@ -6,6 +6,8 @@ tags: [superfamily, serif, sans, slab, editorial, book]
 license: commercial
 source: https://www.myfonts.com/fonts/fontfont/nexus-sans/
 status: inbox
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Nexus — Martin Majoor

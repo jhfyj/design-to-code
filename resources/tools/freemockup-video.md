@@ -4,6 +4,8 @@ description: "freemockup.video: a free browser tool that turns screenshots or sc
 tags: [mockup, video, device, portfolio, launch, free]
 source: https://www.freemockup.video/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # freemockup.video

@@ -4,6 +4,8 @@ description: Open-source app (abi, MIT, ~80k★) that turns a screenshot, mockup
 tags: [screenshot, image-to-code, tailwind, react, vision]
 source: https://github.com/abi/screenshot-to-code
 license: MIT
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # screenshot-to-code

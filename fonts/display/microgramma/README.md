@@ -6,6 +6,8 @@ tags: [display, sans, extended, wide, retro-future, sci-fi, technical, designy, 
 license: commercial
 source: https://catalog.monotype.com/family/linotype/microgramma
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # Microgramma

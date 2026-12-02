@@ -4,6 +4,8 @@ description: "AI UX Playground: 65+ AI UX references (live demos, forkable tools
 tags: [gallery, ai-ui, agent-ui, shaders, motion, patterns, prompts]
 source: https://www.aiuxplayground.com/inspirations
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # AI UX Playground

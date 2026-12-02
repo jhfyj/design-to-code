@@ -4,6 +4,8 @@ description: Ramp's brand kit — warm off-white and near-black with one acid-li
 category: fintech
 tags: [light, lime, lausanne, single-weight, fintech]
 source: https://ramp.com
+categories: ["[[Brands]]"]
+created: 2026-10-14
 ---
 
 # Ramp

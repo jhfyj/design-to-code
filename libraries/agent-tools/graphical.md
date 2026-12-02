@@ -4,6 +4,8 @@ description: "Graphical (graphicalui.com): a tool to create visual themes (style
 tags: [agent-tools, theme, design-system, shadcn, tokens, components]
 source: https://www.graphicalui.com/
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Graphical

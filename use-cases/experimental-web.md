@@ -1,5 +1,7 @@
 ---
 tags: [use-case, creative-coding, net-art, class]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Experimental web and creative coding

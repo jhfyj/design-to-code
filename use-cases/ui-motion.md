@@ -1,5 +1,7 @@
 ---
 tags: [use-case, motion, animation, interaction]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Animation and micro-interactions in UI

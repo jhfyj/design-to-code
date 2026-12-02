@@ -4,6 +4,8 @@ description: Linear brand kit — near-black product canvas, light-gray text, on
 category: software
 tags: [dark, inter, lavender, product-ui, hairline]
 source: https://linear.app
+categories: ["[[Brands]]"]
+created: 2026-10-14
 ---
 
 # Linear

@@ -6,6 +6,8 @@ tags: [sans, geometric, swiss, variable, ui, mono, free]
 license: OFL
 source: https://vercel.com/font
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # Geist (Vercel)

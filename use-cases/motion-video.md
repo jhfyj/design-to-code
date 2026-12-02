@@ -1,5 +1,7 @@
 ---
 tags: [use-case, video, reel, social]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Motion pieces, reels and social assets

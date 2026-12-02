@@ -4,6 +4,8 @@ description: "'1-bit express': interactive 1-bit dithered pixel-art animation (#
 category: inspiration
 tags: [instagram, dithering, 1-bit, creative-coding, pixel-art, interactive]
 source: https://www.instagram.com/p/DeR6WhVNaI0/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @ya_demidov

@@ -4,6 +4,8 @@ description: "GLYPH Immersive (Kate Ander): a free, open-source browser tool for
 tags: [tool, glyphs, grid, pixel, modular, icons, svg, type-design, open-source]
 source: https://glyph.kateander.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # GLYPH Immersive — Kate Ander

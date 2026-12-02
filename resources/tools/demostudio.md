@@ -4,6 +4,8 @@ description: "DEMOSTUDIO (by Bao To): a browser-based screen recorder and editor
 tags: [tool, screen-recording, video, demo, portfolio]
 source: https://www.demostudio.app/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # DEMOSTUDIO

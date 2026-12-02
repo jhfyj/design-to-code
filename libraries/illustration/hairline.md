@@ -5,6 +5,8 @@ tags: [illustration, svg, isometric, interactive, empty-state, react]
 source: https://hairline.lucasmarkes.com/
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Hairline

@@ -4,6 +4,8 @@ description: A garden-themed product with a simple idea, lovely interaction and 
 category: inspiration
 tags: [instagram, product-design, micro-interaction, delight, garden]
 source: https://www.instagram.com/p/DeJlLf2jVsa/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @nina.skrbic_ (made by @art.akshat)

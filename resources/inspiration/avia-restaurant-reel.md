@@ -4,6 +4,8 @@ description: "Restaurant brand reel ('Meet you at Avia.'): moody close-up food a
 category: inspiration
 tags: [instagram, video, brand, hospitality, social, editing]
 source: https://www.instagram.com/p/DeGk1JMDuN-/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @avia_restaurant_

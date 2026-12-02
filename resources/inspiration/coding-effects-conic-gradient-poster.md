@@ -5,6 +5,8 @@ category: inspiration
 tags: [instagram, creative-coding, canvas, explainer, technical-drawing, interactive-docs, gradient]
 source: https://www.instagram.com/p/DdAJ6iSSWMw/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @coding.effects — createConicGradient() · Function Poster

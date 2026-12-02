@@ -3,6 +3,8 @@ name: land-book
 description: "Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), typography, color and platform (Framer, Webflow…). Use when designing a marketing site, landing page or portfolio and you want full-page references in a specific style or industry."
 tags: [gallery, websites, landing-pages, portfolio, inspiration, inspiration-sites]
 source: https://land-book.com/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Land-book

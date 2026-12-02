@@ -4,6 +4,8 @@ description: "60fps.design: an endless library of 2,000+ motion shots from best-
 tags: [gallery, mobile, ios, motion, micro-interaction, onboarding, gestures, mcp]
 source: https://60fps.design/
 status: trying
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # 60fps

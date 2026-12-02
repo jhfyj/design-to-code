@@ -4,6 +4,8 @@ description: "Charles Zhang (NYU Tisch IMA + CS): designs, codes and makes digit
 tags: [portfolio, ima, nyu, design-engineer, photography]
 source: https://inthecreating.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Charles Zhang, inthecreating.com (InTheCreating)

@@ -3,6 +3,8 @@ name: its-nice-that
 description: "It's Nice That: a long-running creative magazine covering graphic design, illustration, art, animation, digital, film, fashion and architecture, with new-talent showcases, the Visual Research Department, events and a creative jobs board. Use for broad cross-discipline inspiration, discovering emerging designers and illustrators, and staying current on the creative industry."
 tags: [magazine, inspiration, illustration, graphic-design, new-talent, jobs]
 source: https://www.itsnicethat.com/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # It's Nice That

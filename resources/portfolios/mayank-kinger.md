@@ -4,6 +4,8 @@ description: "Mayank Kinger: a product designer and design engineer (Lead Produc
 tags: [portfolio, product-design, design-engineering, b2b, enterprise, design-systems]
 source: https://www.kingermayank.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Mayank Kinger

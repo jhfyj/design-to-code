@@ -4,6 +4,8 @@ description: "Chia Amisola's 'There Are No Gardens on the Internet' (2026 Hyunda
 category: inspiration
 tags: [instagram, web-art, hypertext, digital-garden, interaction, narrative]
 source: https://www.instagram.com/p/DeKHh_HEm9z/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @hyundai.artlab × @hotemogf

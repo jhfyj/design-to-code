@@ -4,6 +4,8 @@ description: "Caleb Wu: \"sweating the visual details.\" Designing at Datacurve,
 tags: [portfolio, craft, minimal, delight, motion]
 source: https://calebwu.ca/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Caleb Wu, calebwu.ca

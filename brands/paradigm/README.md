@@ -5,6 +5,8 @@ category: ai
 tags: [light, editorial, serif, mono, green, single-weight, keyboard, research, ai, crypto]
 source: https://www.paradigm.xyz/
 status: trying
+categories: ["[[Brands]]"]
+created: 2026-12-02
 ---
 
 # Paradigm

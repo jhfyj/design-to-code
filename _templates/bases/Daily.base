@@ -1,0 +1,25 @@
+# Embedded in every daily note: what was added that day, and anything that links to the day.
+filters:
+  and:
+    - file.path != this.file.path
+    - or:
+        - created == date(this.file.basename)
+        - file.hasLink(this.file)
+properties:
+  file.name:
+    displayName: Note
+  note.categories:
+    displayName: Section
+  note.description:
+    displayName: Use when
+views:
+  - type: table
+    name: Added or linked today
+    groupBy:
+      property: note.categories
+      direction: ASC
+    order:
+      - file.name
+      - note.name
+      - note.categories
+      - note.description

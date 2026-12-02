@@ -4,6 +4,8 @@ description: "'What if Audio-Visuals Were Made for Dogs?' (TTXC × MUTEK): an AV
 category: inspiration
 tags: [instagram, audiovisual, concept, accessibility, color-theory, performance]
 source: https://www.instagram.com/p/DeZgV_rGm5b/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @pepepepebrick

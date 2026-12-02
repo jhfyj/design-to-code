@@ -3,6 +3,8 @@ name: mobbin
 description: "Mobbin: a searchable library of 600k+ real mobile and web app screenshots and full user flows (onboarding, paywalls, settings, empty states…). Use when designing a specific screen or flow and you want to see how shipped apps solve it, before designing from scratch."
 tags: [gallery, ui-patterns, flows, mobile, web, screenshots]
 source: https://mobbin.com/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Mobbin

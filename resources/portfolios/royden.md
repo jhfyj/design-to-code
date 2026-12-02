@@ -4,6 +4,8 @@ description: "Royden So's portfolio (roydenso.com): a near-black, softly lit tab
 tags: [portfolio, motion, dark, tactile, analog, presentation]
 source: https://roydenso.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Royden So, roydenso.com

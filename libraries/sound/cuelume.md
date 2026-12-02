@@ -4,6 +4,8 @@ description: "Cuelume (danielwh2): a tiny, dependency-free library of 14 interac
 tags: [sound, audio, interaction, web-audio, micro-interactions, open-source]
 source: https://github.com/danielwh2/cuelume
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Cuelume

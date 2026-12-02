@@ -4,6 +4,8 @@ description: "Recent (recent.design): a curated feed of current design work, fil
 tags: [gallery, inspiration, web, branding, motion, launch-videos]
 source: https://recent.design/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Recent — recent.design

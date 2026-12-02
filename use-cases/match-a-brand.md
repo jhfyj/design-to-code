@@ -1,5 +1,7 @@
 ---
 tags: [use-case, brand, identity, tokens]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Matching or building a visual identity

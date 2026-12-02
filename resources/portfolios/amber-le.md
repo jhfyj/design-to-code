@@ -4,6 +4,8 @@ description: "Amber Le (Product Designer II at Atlassian; prev. Autodesk, Berkel
 tags: [portfolio, product, b2b, enterprise, status-labels, accessibility]
 source: https://www.amberlle.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Amber Le, amberlle.com

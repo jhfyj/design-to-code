@@ -23,6 +23,8 @@ properties:
     displayName: Use when
   note.source:
     displayName: Link
+  note.created:
+    displayName: Added
 views:
   - type: table
     name: Everything
@@ -36,6 +38,18 @@ views:
       - note.tags
       - note.description
       - note.source
+  - type: table
+    name: Recently added
+    order:
+      - file.name
+      - note.name
+      - file.folder
+      - note.created
+      - note.description
+    sort:
+      - property: note.created
+        direction: DESC
+    limit: 50
   - type: table
     name: Favorites
     filters:

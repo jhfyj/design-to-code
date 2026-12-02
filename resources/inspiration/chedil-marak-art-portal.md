@@ -5,6 +5,8 @@ category: inspiration
 tags: [instagram, animation, 2d-animation, procreate, painterly, illustration, color]
 source: https://www.instagram.com/p/DdRY9ucTES_/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @chedilkm — The art portal

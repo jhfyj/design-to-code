@@ -4,6 +4,8 @@ description: "Surya Newa (NYU, Product Management + IDM; Design Engineer at desi
 tags: [portfolio, design-engineer, brand, web, lab, micro-interactions, nyu]
 source: https://www.newa.sh/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Surya Newa, newa.sh

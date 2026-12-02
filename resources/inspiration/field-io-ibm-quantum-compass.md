@@ -4,6 +4,8 @@ description: "FIELD.IO's visual language for IBM Quantum Compass: forms radiate,
 category: inspiration
 tags: [instagram, generative, motion-identity, ibm, data-driven, wayfinding]
 source: https://www.instagram.com/p/DebwEV3CPK1/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @field_io (FIELD.IO)

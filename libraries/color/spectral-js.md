@@ -5,6 +5,8 @@ tags: [color, mixing, pigment, gradients, generative, glsl]
 source: https://github.com/rvanwijnen/spectral.js
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Spectral.js

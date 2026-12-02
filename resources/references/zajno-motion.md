@@ -4,6 +4,8 @@ description: "Motion by Zajno (motion.zajno.com): an interactive website that te
 tags: [reference, motion, animation, principles, education, interaction]
 source: https://motion.zajno.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Motion — Zajno

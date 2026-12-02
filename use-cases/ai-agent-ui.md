@@ -1,5 +1,7 @@
 ---
 tags: [use-case, ai-ui, agent, chat]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # AI and agent interfaces

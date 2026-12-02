@@ -3,6 +3,8 @@ name: design-everywhere
 description: "Design Everywhere (designeverywhere.co): an ever-growing, numbered library of curated work from creative studios worldwide (packaging, identity, festival branding, e.g. Workbyworks, BonTemps, Rabbithole, Aino), browsable by index and category. Use when you want studio-quality branding and packaging references with credits to the studio."
 tags: [gallery, branding, packaging, studios, identity]
 source: https://designeverywhere.co/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Design Everywhere

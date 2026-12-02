@@ -4,6 +4,8 @@ description: "Emily Shen (prev. Adobe; Jen's SVSD / Caravan teammate): product d
 tags: [portfolio, product, emotional-design, ai-tools, hackathons, motion]
 source: https://shenemily.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Emily Shen, shenemily.com

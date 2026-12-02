@@ -4,6 +4,8 @@ description: "Alessandro Alpago: a brand designer and creative director (founder
 tags: [portfolio, brand-design, creative-director, minimal]
 source: https://alessandroalpago.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Alessandro Alpago

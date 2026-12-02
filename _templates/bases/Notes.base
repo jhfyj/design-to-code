@@ -1,0 +1,41 @@
+# Notes: my own writing. Embedded in Categories/Notes.md.
+filters:
+  and:
+    - or:
+        - categories.contains(link("Notes"))
+        - file.inFolder("notes")
+    - '!file.name.contains("Template")'
+properties:
+  file.name:
+    displayName: Note
+  note.created:
+    displayName: Created
+  note.topics:
+    displayName: Topics
+  note.related:
+    displayName: Related
+views:
+  - type: table
+    name: Recent
+    order:
+      - file.name
+      - note.topics
+      - note.related
+      - note.created
+    sort:
+      - property: note.created
+        direction: DESC
+  - type: table
+    name: By topic
+    groupBy:
+      property: note.topics
+      direction: ASC
+    order:
+      - file.name
+      - note.created
+  - type: cards
+    name: Cards
+    order:
+      - file.name
+      - note.topics
+      - note.created

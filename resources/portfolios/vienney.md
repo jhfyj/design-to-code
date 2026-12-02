@@ -4,6 +4,8 @@ description: "Paul Édouard Vienney: a New York product designer (Harmonic, prev
 tags: [portfolio, product-design, b2b, grid, minimal]
 source: https://vienney.design/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Paul Édouard Vienney

@@ -4,6 +4,8 @@ description: "Refero: a large searchable library of real web and iOS product scr
 tags: [gallery, inspiration-sites, ui-patterns, flows, web, ios, mcp, research]
 source: https://refero.design/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Refero

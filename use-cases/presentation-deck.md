@@ -1,5 +1,7 @@
 ---
 tags: [use-case, deck, slides, pitch]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Presentation decks and web slideshows

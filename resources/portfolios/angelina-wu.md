@@ -4,6 +4,8 @@ description: "Angelina Wu (UCLA Design & Applied Math; Sephora intern; Jen's SVS
 tags: [portfolio, designer-builder, playful, hackathons, footer, coded]
 source: https://www.angelinawwu.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Angelina Wu, angelinawwu.com

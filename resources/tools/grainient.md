@@ -4,6 +4,8 @@ description: "Grainient 2.0 (grainient.supply): 1000+ grainy, noisy and smooth g
 tags: [tool, gradients, backgrounds, textures, shaders, assets]
 source: https://grainient.supply/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Grainient

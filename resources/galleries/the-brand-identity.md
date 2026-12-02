@@ -4,6 +4,8 @@ description: "The Brand Identity: a large curated platform for brand and graphic
 tags: [gallery, branding, identity, case-studies, interviews, jobs]
 source: https://the-brandidentity.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # The Brand Identity

@@ -4,6 +4,8 @@ description: "on.design: an invite-only community where designers share work, bu
 tags: [gallery, community, portfolio, designers, studios]
 source: https://on.design/?view=gallery
 status: inbox
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # on.design

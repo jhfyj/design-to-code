@@ -6,6 +6,8 @@ tags: [script, playful, decorative]
 license: subscription
 source: https://www.creativefabrica.com/product/rancoons
 status: inbox
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Rancoons (saved as "Rancoon")

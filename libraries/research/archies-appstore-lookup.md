@@ -4,6 +4,8 @@ description: "10K / App Store Indexor: a self-hosted Next.js app that lets you s
 tags: [market-research, app-store, ios, embeddings, competitor-research, nextjs]
 source: https://github.com/soloiaros/archies-appstore-lookup
 license: MIT
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # archies-appstore-lookup (10K / App Store Indexor)

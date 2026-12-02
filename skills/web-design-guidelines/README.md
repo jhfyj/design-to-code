@@ -6,6 +6,8 @@ tags: [audit, accessibility, ux, design-review, vercel, external]
 source: https://skills.sh/vercel-labs/agent-skills/web-design-guidelines
 repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines
 status: favorite
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # web-design-guidelines (Vercel Labs)

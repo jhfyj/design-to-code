@@ -4,6 +4,8 @@ description: "Effect.app: a browser and desktop tool with 40+ real-time image an
 tags: [tool, effects, image, video, film, glitch, retro, figma-plugin, mcp, batch]
 source: https://effect.app/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Effect.app

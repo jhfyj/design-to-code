@@ -5,6 +5,8 @@ tags: [ui, components, react, tailwind, motion, shadcn, mcp, open-source]
 source: https://github.com/harshjdhv/componentry
 license: open source
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Componentry

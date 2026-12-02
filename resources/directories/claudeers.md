@@ -3,6 +3,8 @@ name: claudeers
 description: "Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands. Use when looking for an existing skill before writing one."
 tags: [directory, skills, claude, discovery]
 source: https://claudeers.com/category/skills
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Claudeers

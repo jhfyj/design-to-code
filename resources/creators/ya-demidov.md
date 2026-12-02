@@ -4,6 +4,8 @@ description: "Yarik Demidov (@ya_demidov): a designer with 13 years' experience 
 tags: [creator, creative-coding, dithering, 1-bit, interactive, poster, 3d]
 source: https://www.instagram.com/ya_demidov/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Yarik — @ya_demidov
