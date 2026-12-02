@@ -24,6 +24,7 @@ Coded phone prototypes: the shared group card app, the SPOT vendor app, the Open
 
 ## Also good
 
+- [allo](../fonts/sans/allo/README.md): warm, friendly UI sans with adjustable roundness, free
 - [geist](../fonts/sans/geist/README.md): free UI sans with a matching mono
 - [refero](../resources/galleries/refero.md)
 - [ramp](../brands/ramp/README.md): calm fintech look

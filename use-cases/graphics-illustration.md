@@ -22,6 +22,7 @@ Icons, spot illustrations, posters, generative visuals and picking type.
 
 ## Also good
 
+- [allo](../fonts/sans/allo/README.md): rounded, playful sans for posters and friendly graphics
 - [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): generative fields and thin lines that hold up at small sizes
 - [geist](../fonts/sans/geist/README.md): clean Swiss sans + mono, free
 - [hairline-create](../skills/hairline-create/README.md)

@@ -75,7 +75,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [linear](brands/linear) | software | Linear brand kit — near-black product canvas, light-gray text, one desaturated lavender-blue accent (#5E6AD2), Inter Variable at odd weig… | `dark` `inter` `lavender` `product-ui` `hairline` |
 | [ramp](brands/ramp) | fintech | Ramp's brand kit — warm off-white and near-black with one acid-lime accent (#E4F222), set entirely in Lausanne at weight 400. Use when yo… | `light` `lime` `lausanne` `single-weight` `fintech` |
 
-### Fonts (11)
+### Fonts (12)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -85,6 +85,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [itsy-bitsy](fonts/display/itsy-bitsy) | display | Itsy Bitsy: a quirky, bubbly handwritten display font (by Jonathan S. Harris). Use for playful headlines, posters, stickers and logos tha… | `handwritten` `quirky` `playful` `display` `bubbly` |
 | [typetype](fonts/foundries/typetype) | foundry | TypeType (TT Fonts): a type foundry with a large professional catalog (TT Norms Pro, TT Commons Pro, TT Hoves Pro, TT Neoris, TT Livret,… | `foundry` `commercial` `sans` `serif` `display` `cyrillic` `variable` `trial` |
 | [ffflauta](fonts/pixel/ffflauta) | pixel | FFFLAUTA (Basement Foundry, basement.studio): a pixel-perfect bitmap-style font that's a 'nostalgic and unnecessary tribute' to point-and… | `pixel` `bitmap` `retro` `display` `game` `y2k` |
+| [allo](fonts/sans/allo) | sans | Allo (Josh Puckett): a warm, friendly UI sans built from Inter, with variable weight, roundness and automatic optical size, true obliques… | `sans` `friendly` `rounded` `variable` `ui` `screen` `free` |
 | [geist](fonts/sans/geist) | sans | Geist (Vercel): a clean Swiss-style geometric sans with a matching mono, pixel and serif. Free (OFL) and on Google Fonts. Use for product… | `sans` `geometric` `swiss` `variable` `ui` `mono` `free` |
 | [qasiru](fonts/script/qasiru) | script | Qasiru (Phoenix Group, by Alif Naufal Muzakki): a casual hand-drawn script with uneven strokes and a playful, romantic mood. Saved as 'Qa… | `handwritten` `script` `casual` `playful` |
 | [rancoons](fonts/script/rancoons) | script | Rancoons: a playful, decorative script font, available through Creative Fabrica's subscription. Saved as 'Rancoon', so the match is uncon… | `script` `playful` `decorative` |

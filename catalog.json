@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 120,
+  "count": 121,
   "entries": [
     {
       "name": "animos-showreel",
@@ -393,6 +393,26 @@
       "source": "https://foundry.basement.studio/fonts/ffflauta",
       "license": "commercial",
       "status": "favorite"
+    },
+    {
+      "name": "allo",
+      "type": "font",
+      "category": "sans",
+      "tags": [
+        "sans",
+        "friendly",
+        "rounded",
+        "variable",
+        "ui",
+        "screen",
+        "free"
+      ],
+      "description": "Allo (Josh Puckett): a warm, friendly UI sans built from Inter, with variable weight, roundness and automatic optical size, true obliques, built-in interface symbols and typed arrows. Free (OFL). Use for friendly product UI, consumer and mobile app prototypes, onboarding, and any interface that should feel warm instead of cold or technical.",
+      "path": "fonts/sans/allo",
+      "entry": "fonts/sans/allo/README.md",
+      "source": "https://allo.joshpuckett.me/",
+      "license": "OFL",
+      "status": "trying"
     },
     {
       "name": "geist",
