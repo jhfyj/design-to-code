@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 97,
+  "count": 98,
   "entries": [
     {
       "name": "animos-showreel",
@@ -419,6 +419,25 @@
       "source": "https://www.myfonts.com/fonts/fontfont/nexus-sans/",
       "license": "commercial",
       "status": "inbox"
+    },
+    {
+      "name": "agentation",
+      "type": "library",
+      "category": "agent-tools",
+      "tags": [
+        "feedback",
+        "annotation",
+        "react",
+        "mcp",
+        "claude-code",
+        "localhost"
+      ],
+      "description": "Agentation: a click-to-annotate toolbar you drop into a React app. Click any element (or select text, or drag an area), write a note, and it copies structured markdown with the CSS selector, source file path, component tree and styles, or syncs straight to Claude Code / Codex over MCP. Use when giving a coding agent UI feedback on a running localhost build, so it finds the exact element instead of guessing from 'the blue button in the sidebar'.",
+      "path": "libraries/agent-tools/agentation.md",
+      "entry": "libraries/agent-tools/agentation.md",
+      "source": "https://www.agentation.com/",
+      "license": "PolyForm-Shield-1.0.0",
+      "status": "trying"
     },
     {
       "name": "awesome-design-md",

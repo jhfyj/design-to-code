@@ -85,10 +85,11 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [black-aroug](fonts/serif/black-aroug) | serif | Black Aroug (Nirmana Visual): a contemporary serif with delicate curves and subtle elegance. Use for luxury, fashion, beauty and editoria… | `serif` `elegant` `luxury` `editorial` `packaging` |
 | [nexus](fonts/superfamily/nexus) | superfamily | Nexus (Martin Majoor, FontFont): an award-winning type system of connected Serif, Sans and slab-like Mix, plus Nexus Typewriter. It has s… | `superfamily` `serif` `sans` `slab` `editorial` `book` |
 
-### Libraries (18)
+### Libraries (19)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
+| [agentation](libraries/agent-tools/agentation.md) | agent-tools | Agentation: a click-to-annotate toolbar you drop into a React app. Click any element (or select text, or drag an area), write a note, and… | `feedback` `annotation` `react` `mcp` `claude-code` `localhost` |
 | [awesome-design-md](libraries/agent-tools/awesome-design-md.md) | agent-tools | VoltAgent's collection of DESIGN.md files (about 80 brands: Linear, Stripe, Vercel, Notion, Apple, Figma, ElevenLabs…) that describe each… | `design-md` `brand` `tokens` `agents` |
 | [graphical](libraries/agent-tools/graphical.md) | agent-tools | Graphical (graphicalui.com): a tool to create visual themes (style, character such as airy, quiet, bold or compact, motion, neutrals, pri… | `agent-tools` `theme` `design-system` `shadcn` `tokens` `components` |
 | [lunagraph](libraries/agent-tools/lunagraph.md) | agent-tools | Lunagraph: a design canvas that works in real HTML/CSS/React. You draw screens, set styles and props, lay out every state side by side, a… | `canvas` `design-to-code` `react` `mcp` `claude-code` |
