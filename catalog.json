@@ -1742,20 +1742,22 @@
       "status": "favorite"
     },
     {
-      "name": "surya-narreddi",
+      "name": "surya-newa",
       "type": "resource",
       "category": "portfolios",
       "tags": [
         "portfolio",
         "design-engineer",
-        "ai",
-        "creative-tools",
-        "point-of-view"
+        "brand",
+        "web",
+        "lab",
+        "micro-interactions",
+        "nyu"
       ],
-      "description": "Surya Narreddi (NYU ITP grad, design engineer at WebSim): designer and technologist exploring how AI reshapes creating software. Frames his work as three relationships: humans designing for humans, humans for agents, agents for humans and agents. Use when positioning AI or creative-tool work with a clear point of view.",
-      "path": "resources/portfolios/surya-narreddi.md",
-      "entry": "resources/portfolios/surya-narreddi.md",
-      "source": "https://surya.website/",
+      "description": "Surya Newa (NYU, Product Management + IDM; Design Engineer at design.inc, Design Lead for New York Startup Week): design engineer who designs and ships the site himself. Portfolio is one long, dense page: work list filtered by Brand / Mobile / Product / Web, a Lab of CodePen micro-interactions, Thoughts essays and a Library of books, films and art that shaped his taste. Use when building a design-engineer portfolio, a work index with filters, or a lab of small interaction experiments.",
+      "path": "resources/portfolios/surya-newa.md",
+      "entry": "resources/portfolios/surya-newa.md",
+      "source": "https://www.newa.sh/",
       "status": "favorite"
     },
     {

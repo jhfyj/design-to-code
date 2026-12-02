@@ -37,7 +37,7 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 - [lydia-shan](../resources/portfolios/lydia-shan.md): ambient motion, bento grid, activity log
 - [david-stirling](../resources/portfolios/david-stirling.md): type-led, engineering voice
 - [charles-zhang](../resources/portfolios/charles-zhang.md): IMA, code as a creative medium
-- [surya-narreddi](../resources/portfolios/surya-narreddi.md): a point of view before the work
+- [surya-newa](../resources/portfolios/surya-newa.md): design engineer, live shipped sites, a lab of tiny interactions, a library of taste
 - [jean-chen](../resources/portfolios/jean-chen.md): work as a filterable directory, draggable desk about page
 - [emily-shen](../resources/portfolios/emily-shen.md): tools used as the subtitle, emotional-first voice
 - [angelina-wu](../resources/portfolios/angelina-wu.md): typed project labels, a footer you can draw in
