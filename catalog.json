@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 110,
+  "count": 111,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1509,6 +1509,25 @@
       "path": "resources/portfolios/fiona-fang.md",
       "entry": "resources/portfolios/fiona-fang.md",
       "source": "https://fionafang.ca/",
+      "status": "favorite"
+    },
+    {
+      "name": "jean-chen",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "brand",
+        "product",
+        "directory",
+        "filters",
+        "playful-about",
+        "student"
+      ],
+      "description": "Jean Chen (CMU, Communication Design + HCI; ex-Robinhood, Rivet, Figma Campus Leader): brand + product designer whose portfolio is a directory of work filtered by Brand / Product / Build, plus a playful draggable 'state of my desk' about page. Use when building a work index with filters, mixing brand and product work, or giving an about page personality through objects.",
+      "path": "resources/portfolios/jean-chen.md",
+      "entry": "resources/portfolios/jean-chen.md",
+      "source": "https://jeanxcrj.com/",
       "status": "favorite"
     },
     {

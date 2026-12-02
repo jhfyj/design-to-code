@@ -36,6 +36,7 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 - [david-stirling](../resources/portfolios/david-stirling.md): type-led, engineering voice
 - [charles-zhang](../resources/portfolios/charles-zhang.md): IMA, code as a creative medium
 - [surya-narreddi](../resources/portfolios/surya-narreddi.md): a point of view before the work
+- [jean-chen](../resources/portfolios/jean-chen.md): work as a filterable directory, draggable desk about page
 - [alessandro-alpago](../resources/portfolios/alessandro-alpago.md)
 - [the-kumquatery](../resources/portfolios/the-kumquatery.md)
 - [minimal-gallery](../resources/galleries/minimal-gallery.md): portfolio filter

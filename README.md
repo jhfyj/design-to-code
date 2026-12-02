@@ -114,7 +114,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [drawably](libraries/ui/drawably.md) | ui | drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underline… | `ui` `hand-drawn` `sketch` `playful` `react` `zero-deps` `annotation` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (65)
+### Resources (66)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -158,6 +158,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [david-stirling](resources/portfolios/david-stirling.md) | portfolios | David Stirling (Waterloo Systems Design Engineering): designer combining exciting design with pragmatic execution. Designing AI for finan… | `portfolio` `typographic` `engineering` `b2b` `voice` |
 | [elaine-yu](resources/portfolios/elaine-yu.md) | portfolios | Elaine Yu's portfolio: playful, transit-ticket themed (FROM home TO play, stops, boarding pass with a live clock) on a saturated cobalt (… | `portfolio` `playful` `metaphor` `blue` `illustration` |
 | [fiona-fang](resources/portfolios/fiona-fang.md) | portfolios | Fiona Fang (Waterloo): "designing for a more whimsical world." A mixed grid of internships, projects and quick concepts (rideshare for Lu… | `portfolio` `whimsical` `illustration` `concepts` `playful` |
+| [jean-chen](resources/portfolios/jean-chen.md) | portfolios | Jean Chen (CMU, Communication Design + HCI; ex-Robinhood, Rivet, Figma Campus Leader): brand + product designer whose portfolio is a dire… | `portfolio` `brand` `product` `directory` `filters` `playful-about` `student` |
 | [lydia-shan](resources/portfolios/lydia-shan.md) | portfolios | Lydia Shan (Toronto, prev. Shopify): product designer "designing, building, and making things that feel right." Her 2026 site has water r… | `portfolio` `ambient-motion` `bento` `custom-cursor` `product-design` |
 | [mandy-chen](resources/portfolios/mandy-chen.md) | portfolios | Mandy Chen (Yale CS + Art): product designer who designs and builds products and the communities around them. Each case study leads with… | `portfolio` `impact-first` `case-study` `experiments` `community` |
 | [michelle-liu](resources/portfolios/michelle-liu.md) | portfolios | Michelle Liu: designing tools for human connection and creativity. Currently at Instagram, prev. Apple, Roblox, Adobe and NASA JPL. Big-n… | `portfolio` `side-projects` `playful` `product-design` `community` |
