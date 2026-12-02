@@ -22,6 +22,7 @@ Icons, spot illustrations, posters, generative visuals and picking type.
 
 ## Also good
 
+- Designy retro display type (paid): [microgramma](../fonts/display/microgramma/README.md) for 60s-70s retro-future, [itc-serif-gothic](../fonts/display/itc-serif-gothic/README.md) for 70s sci-fi posters, [itc-benguiat](../fonts/display/itc-benguiat/README.md) for Art Nouveau / Stranger Things moods, [bookmania](../fonts/serif/bookmania/README.md) for swashy warm 70s editorial
 - [allo](../fonts/sans/allo/README.md): rounded, playful sans for posters and friendly graphics
 - [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): generative fields and thin lines that hold up at small sizes
 - [geist](../fonts/sans/geist/README.md): clean Swiss sans + mono, free

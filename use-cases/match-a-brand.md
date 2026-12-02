@@ -23,6 +23,7 @@ Styling a project to an existing brand (a client's guidelines, a reference site)
 
 ## Also good
 
+- Retro brand type (paid): [microgramma](../fonts/display/microgramma/README.md), [itc-serif-gothic](../fonts/display/itc-serif-gothic/README.md), [itc-benguiat](../fonts/display/itc-benguiat/README.md), [bookmania](../fonts/serif/bookmania/README.md)
 - [ramp](../brands/ramp/README.md)
 - [linear](../brands/linear/README.md)
 - [elevenlabs](../brands/elevenlabs/README.md)

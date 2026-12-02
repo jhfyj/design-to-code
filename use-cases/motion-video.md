@@ -22,6 +22,7 @@ Rendered video: product motion tests, showreels, LinkedIn and Instagram clips an
 
 ## Also good
 
+- Title-card type with a strong era feel (paid): [microgramma](../fonts/display/microgramma/README.md), [itc-serif-gothic](../fonts/display/itc-serif-gothic/README.md), [itc-benguiat](../fonts/display/itc-benguiat/README.md)
 - [distance-aware-rendering](../skills/distance-aware-rendering/SKILL.md): before/after panels for explaining a technical trick, plus 3D field performance
 - [effect-app](../resources/tools/effect-app.md): film, VHS, duotone looks
 - [avia-restaurant-reel](../resources/inspiration/avia-restaurant-reel.md): moody close-up pacing

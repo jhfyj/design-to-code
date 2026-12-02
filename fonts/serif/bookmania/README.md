@@ -18,7 +18,7 @@ status: trying
 
 ## Use it
 
-Adobe Fonts (add it to a web project in Adobe Fonts, then use the kit's embed code):
+Adobe Fonts: add it to a web project, paste the kit's embed code, and use the family name the kit shows (usually lowercase):
 
 ```css
 h1 { font-family: "bookmania", Georgia, serif; font-weight: 400; }
