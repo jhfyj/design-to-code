@@ -24,6 +24,7 @@ Coded phone prototypes: the shared group card app, the SPOT vendor app, the Open
 
 ## Also good
 
+- [60fps](../resources/galleries/60fps.md): real motion for onboarding, splash, success states, sheets
 - [allo](../fonts/sans/allo/README.md): warm, friendly UI sans with adjustable roundness, free
 - [geist](../fonts/sans/geist/README.md): free UI sans with a matching mono
 - [refero](../resources/galleries/refero.md)

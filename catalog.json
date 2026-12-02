@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 126,
+  "count": 127,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1053,6 +1053,26 @@
       "entry": "resources/directories/designeer.md",
       "source": "https://www.designeer.xyz/",
       "status": "favorite"
+    },
+    {
+      "name": "60fps",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "mobile",
+        "ios",
+        "motion",
+        "micro-interaction",
+        "onboarding",
+        "gestures",
+        "mcp"
+      ],
+      "description": "60fps.design: an endless library of 2,000+ motion shots from best-in-class mobile apps (Airbnb, Revolut, Duolingo, Apple, CRED...), filterable by gesture, pattern, effect and UI element. It also has app-site, motion and snippet sections, and a paid MCP that gives agents the real timing and SwiftUI code for a shot. Use when designing or prototyping mobile motion and micro-interactions: onboarding, splash, success states, bottom sheets, card morphs, streaks, loaders.",
+      "path": "resources/galleries/60fps.md",
+      "entry": "resources/galleries/60fps.md",
+      "source": "https://60fps.design/",
+      "status": "trying"
     },
     {
       "name": "aiux-playground",

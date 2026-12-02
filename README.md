@@ -121,7 +121,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [drawably](libraries/ui/drawably.md) | ui | drawably: hand-drawn UI controls (buttons, checkboxes, radios, toggles, inputs, selects, cards, badges, tabs, tooltips, arrows, underline… | `ui` `hand-drawn` `sketch` `playful` `react` `zero-deps` `annotation` |
 | [thinking-orbs](libraries/ui/thinking-orbs.md) | ui | thinking-orbs (Jakub Antalik, MIT, ~3.7k★): animated dotted-orb loading indicators for AI and agent UIs, as a React component. It has 9 s… | `loading` `ai-ui` `agent-ui` `animation` `react` `canvas` `status` |
 
-### Resources (74)
+### Resources (75)
 
 | Name | Category | What it's for | Tags |
 |---|---|---|---|
@@ -130,6 +130,7 @@ Read its AGENTS.md, then pull only the skills/fonts/libraries this project needs
 | [ya-demidov](resources/creators/ya-demidov.md) | creators | Yarik Demidov (@ya_demidov): a designer with 13 years' experience who posts interactive creative-coding pieces. Recurring themes are 1-bi… | `creator` `creative-coding` `dithering` `1-bit` `interactive` `poster` `3d` |
 | [claudeers](resources/directories/claudeers.md) | directories | Claudeers: a searchable directory of about 865 Claude skills, plugins and tools, with health status, stars, license and install commands.… | `directory` `skills` `claude` `discovery` |
 | [designeer](resources/directories/designeer.md) | directories | Designeer (designeer.xyz): a big curated directory for design engineers, with about 550 links across Inspiration (122), Components (120),… | `directory` `design-engineering` `galleries` `components` `tools` `inspiration` `people` |
+| [60fps](resources/galleries/60fps.md) | galleries | 60fps.design: an endless library of 2,000+ motion shots from best-in-class mobile apps (Airbnb, Revolut, Duolingo, Apple, CRED...), filte… | `gallery` `mobile` `ios` `motion` `micro-interaction` `onboarding` `gestures` `mcp` |
 | [aiux-playground](resources/galleries/aiux-playground.md) | galleries | AI UX Playground: 65+ AI UX references (live demos, forkable tools, shaders, motion and component experiments), plus teardowns, patterns,… | `gallery` `ai-ui` `agent-ui` `shaders` `motion` `patterns` `prompts` |
 | [dark-design](resources/galleries/dark-design.md) | galleries | Dark Design (dark.design): a hand-picked gallery of dark-themed websites, plus free and paid templates. Use when designing a dark-mode ma… | `gallery` `web` `dark-mode` `inspiration` `templates` |
 | [design-everywhere](resources/galleries/design-everywhere.md) | galleries | Design Everywhere (designeverywhere.co): an ever-growing, numbered library of curated work from creative studios worldwide (packaging, id… | `gallery` `branding` `packaging` `studios` `identity` |

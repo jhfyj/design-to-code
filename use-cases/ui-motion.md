@@ -23,6 +23,7 @@ Motion inside a product: transitions, hover, press states, loaders, carousels, s
 
 ## Also good
 
+- [60fps](../resources/galleries/60fps.md): 2,000+ real mobile app motion shots, filter by gesture, pattern, effect
 - [zajno-motion](../resources/references/zajno-motion.md): principles
 - [design-spells](../resources/galleries/design-spells.md)
 - [surface-motion](../resources/tools/surface-motion.md)
