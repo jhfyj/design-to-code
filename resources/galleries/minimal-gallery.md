@@ -4,6 +4,8 @@ description: "Minimal Gallery: hand-picked modern, minimal websites, filterable 
 tags: [gallery, web, minimal, inspiration, inspiration-sites, templates]
 source: https://minimal.gallery/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Minimal Gallery

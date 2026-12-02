@@ -5,6 +5,8 @@ category: foundry
 tags: [foundry, commercial, sans, serif, display, cyrillic, variable, trial]
 license: commercial
 source: https://typetype.org/fonts/
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # TypeType — TT Fonts

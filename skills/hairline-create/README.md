@@ -5,6 +5,8 @@ category: illustration
 tags: [illustration, svg, isometric, interactive, empty-state, external]
 source: https://hairline.lucasmarkes.com/skill
 license: MIT
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # hairline-create

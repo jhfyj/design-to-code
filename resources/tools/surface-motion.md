@@ -4,6 +4,8 @@ description: "Surface Component Studio (surface-motion.com): a parametric motion
 tags: [tool, motion, animation, no-code, parametric]
 source: https://surface-motion.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Surface — Component Studio

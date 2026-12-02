@@ -4,6 +4,8 @@ description: "Brian Lovin's essay 'How to give a great product design portfolio 
 tags: [reference, portfolio, career, case-study, interview, writing]
 source: https://brianlovin.com/writing/how-to-give-a-great-product-design-portfolio-presentation-G24VB2c
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # How to give a great product design portfolio presentation — Brian Lovin

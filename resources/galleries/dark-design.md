@@ -4,6 +4,8 @@ description: "Dark Design (dark.design): a hand-picked gallery of dark-themed we
 tags: [gallery, web, dark-mode, inspiration, templates]
 source: https://www.dark.design/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Dark Design

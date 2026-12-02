@@ -1,0 +1,66 @@
+# Resources: everything in resources/. Embedded in Categories/Resources.md.
+filters:
+  and:
+    - file.hasProperty("description")
+    - '!file.name.contains("Template")'
+    - or:
+        - categories.contains(link("Resources"))
+        - file.inFolder("resources")
+properties:
+  note.name:
+    displayName: Entry
+  note.category:
+    displayName: Category
+  note.status:
+    displayName: Status
+  note.description:
+    displayName: Use when
+  note.source:
+    displayName: Link
+  note.created:
+    displayName: Added
+views:
+  - type: table
+    name: All
+    groupBy:
+      property: note.category
+      direction: ASC
+    order:
+      - file.name
+      - note.name
+      - note.status
+      - note.tags
+      - note.description
+      - note.source
+  - type: table
+    name: Recently added
+    order:
+      - file.name
+      - note.name
+      - note.category
+      - note.created
+      - note.description
+    sort:
+      - property: note.created
+        direction: DESC
+    limit: 50
+  - type: table
+    name: Favorites
+    filters:
+      and:
+        - status == "favorite"
+    order:
+      - file.name
+      - note.name
+      - note.category
+      - note.description
+  - type: table
+    name: Inbox
+    filters:
+      and:
+        - status == "inbox"
+    order:
+      - file.name
+      - note.name
+      - note.source
+      - note.description

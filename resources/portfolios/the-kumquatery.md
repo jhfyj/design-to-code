@@ -4,6 +4,8 @@ description: "The Kumquatery (Aileen's design studio): a juicy, whimsical studio
 tags: [portfolio, studio, playful, orange, serif-sans, figma-motif]
 source: https://www.thekumquatery.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # The Kumquatery — thekumquatery.com

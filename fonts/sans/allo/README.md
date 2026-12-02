@@ -6,6 +6,8 @@ tags: [sans, friendly, rounded, variable, ui, screen, free]
 license: OFL
 source: https://allo.joshpuckett.me/
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # Allo (Josh Puckett)

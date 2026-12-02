@@ -4,6 +4,8 @@ description: Cognition (Devin) brand kit — research-paper editorial with a ser
 category: ai
 tags: [light, editorial, serif, square, blue, research]
 source: https://cognition.com
+categories: ["[[Brands]]"]
+created: 2026-10-14
 ---
 
 # Cognition

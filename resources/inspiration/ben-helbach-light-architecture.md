@@ -4,6 +4,8 @@ description: "Beat-matched light and architecture video ('This good?', #dopamine
 category: inspiration
 tags: [instagram, video, motion, light, architecture, beat-sync]
 source: https://www.instagram.com/p/Dd8pA0Rom1y/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @ben_helbach

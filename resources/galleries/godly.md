@@ -4,6 +4,8 @@ description: "Godly (godly.design): a curated gallery of web, app, UI and visual
 tags: [gallery, inspiration, inspiration-sites, web, ui, logos, og-images, hero, footer, templates]
 source: https://godly.design/
 status: trying
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Godly

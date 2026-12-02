@@ -6,6 +6,8 @@ tags: [display, hybrid, serif, sans, 70s, sci-fi, lubalin, poster, designy, paid
 license: commercial
 source: https://www.myfonts.com/collections/serif-gothic-font-itc/
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # ITC Serif Gothic

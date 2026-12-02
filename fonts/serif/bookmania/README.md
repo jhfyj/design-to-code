@@ -6,6 +6,8 @@ tags: [serif, bookman, retro, 70s, swash, editorial, warm, designy, paid]
 license: commercial
 source: https://www.marksimonson.com/fonts/view/bookmania/
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # Bookmania

@@ -6,6 +6,8 @@ tags: [display, serif, decorative, art-nouveau, 70s, 80s, stranger-things, poste
 license: commercial
 source: https://www.myfonts.com/collections/benguiat-font-itc
 status: trying
+categories: ["[[Fonts]]"]
+created: 2026-12-02
 ---
 
 # ITC Benguiat (Benguiat Pro)

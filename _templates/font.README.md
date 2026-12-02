@@ -5,6 +5,8 @@ category: display
 tags: [sans, condensed, variable]
 license: OFL
 source: https://where-i-got-it
+categories: ["[[Fonts]]"]
+created: {{date}}
 ---
 
 # Font Name

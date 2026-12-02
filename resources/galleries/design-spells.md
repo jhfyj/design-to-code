@@ -4,6 +4,8 @@ description: "Design Spells: 340+ design details that feel like magic, covering 
 tags: [gallery, micro-interaction, easter-egg, delight, motion, details]
 source: https://designspells.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Design Spells

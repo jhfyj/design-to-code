@@ -4,6 +4,8 @@ description: ElevenLabs brand kit — editorial, print-magazine feel with Walden
 category: ai
 tags: [light, editorial, pastel-gradient, waldenburg, inter, voice-ai]
 source: https://elevenlabs.io
+categories: ["[[Brands]]"]
+created: 2026-10-14
 ---
 
 # ElevenLabs

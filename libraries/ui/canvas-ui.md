@@ -5,6 +5,8 @@ tags: [ui, components, webgl, webgpu, shaders, canvas, effects, open-source, sha
 source: https://github.com/DavidHDev/canvas-ui
 license: open source
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Canvas UI

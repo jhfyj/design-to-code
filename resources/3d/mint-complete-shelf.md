@@ -4,6 +4,8 @@ description: "Open-source Three.js experience: a warm editorial 3D bookshelf wit
 tags: [threejs, 3d, interactive, bookshelf, mint]
 source: https://github.com/mintdotgg/mint-playground/blob/main/experiences/complete-shelf/README.md
 license: MIT
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # The Complete Shelf (Mint playground)

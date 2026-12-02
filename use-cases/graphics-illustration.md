@@ -1,5 +1,7 @@
 ---
 tags: [use-case, graphics, illustration, poster, type]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Graphics, illustration and posters

@@ -4,6 +4,8 @@ description: "Sophie Manalo (NYU HCI + Design): technical product designer with 
 tags: [portfolio, technical-designer, nyu, tags, product-design]
 source: https://www.sophiamanalo.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Sophie Manalo, sophiamanalo.com

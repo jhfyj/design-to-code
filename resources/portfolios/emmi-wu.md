@@ -4,6 +4,8 @@ description: "Emmi Wu (Penn design; Perplexity, Google, T-Mobile): interdiscipli
 tags: [portfolio, product, brand, editorial, view-toggle, playful, ascii]
 source: https://www.emmiwu.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Emmi Wu, emmiwu.com

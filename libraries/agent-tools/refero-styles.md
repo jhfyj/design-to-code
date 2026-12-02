@@ -4,6 +4,8 @@ description: "Refero Styles (beta): 2,000+ real product websites broken down int
 tags: [agent-tools, design-md, design-system, tokens, inspiration]
 source: https://styles.refero.design/
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Refero Styles

@@ -5,6 +5,8 @@ tags: [motion, animation, react, javascript, vue, snippets, framer-motion]
 source: https://motion.dev/examples
 license: MIT (library); some examples Motion+
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Motion — examples

@@ -7,6 +7,8 @@ source: https://claudemarketplaces.com/skills/coreyhaines31/marketingskills/copy
 repo: https://github.com/coreyhaines31/marketingskills
 license: MIT
 status: trying
+categories: ["[[Skills]]"]
+created: 2026-12-02
 ---
 
 # copywriting (Corey Haines)

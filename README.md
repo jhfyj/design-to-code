@@ -19,9 +19,23 @@ My library for turning design and concepts into code: agent skills, fonts, libra
 | [`resources/`](resources/) | Articles, tools, inspiration, references | one `.md` file, grouped in category subfolders |
 | [`snippets/`](snippets/) | Reusable code I've written (effects, components, CSS) | a folder with `README.md` + the code |
 | [`use-cases/`](use-cases/README.md) | What to pull for each kind of request, plus my taste rules | one `.md` note per use case |
+| [`notes/`](notes/) | My own writing: thoughts, takeaways, critiques, things I learned | one `.md` note, named by its title |
+| [`Daily/`](Daily/) | Daily notes, one per day | `YYYY-MM-DD.md` |
+| [`Categories/`](Categories/) | Obsidian overview notes, one per section, each showing a Base | — |
 | [`_templates/`](_templates/) | Copy-paste starters for each entry type | — |
 
-Every entry starts with a small frontmatter block (`name`, `description`, `category`, `tags`). That is what the index reads, and what agents search.
+Every entry starts with a small frontmatter block (`name`, `description`, `category`, `tags`). That is what the index reads, and what agents search. Entries also carry `categories` (a wikilink like `"[[Libraries]]"`) and `created` (`YYYY-MM-DD`) for Obsidian.
+
+## In Obsidian
+
+The repo opens as a vault (Open folder as vault → pick the repo folder). It's organized the way [kepano's vault](https://github.com/kepano/kepano-obsidian) is: by properties and Bases, not by digging through folders. More in [How this vault works](notes/How%20this%20vault%20works.md).
+
+- **Browse** from the notes in [`Categories/`](Categories/). Each one embeds a Base (stored in `_templates/bases/`) with All, Recently added, Favorites and Inbox views. [`Library.base`](Library.base) still shows everything in one table.
+- **Write** in `notes/` with the `note` template. Wikilinks go in properties (`categories`, `topics`, `related`). Body links stay Markdown so they work on GitHub too.
+- **Daily notes:** Settings → Daily notes → New file location `Daily`, Template file location `_templates/daily`, Date format `YYYY-MM-DD`. Each day's note lists what got added that day.
+- **Templates:** Settings → Templates → Template folder location `_templates`.
+
+`.obsidian/` stays local, so set those three options once on each device. This repo is public, and that includes notes and daily notes.
 
 ## Adding something
 

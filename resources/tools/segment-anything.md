@@ -4,6 +4,8 @@ description: "Meta Segment Anything playground (SAM 3): type a phrase to isolate
 tags: [tool, ai, segmentation, masking, video, image-editing]
 source: https://aidemos.meta.com/segment-anything
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Segment Anything — Meta AI Demos

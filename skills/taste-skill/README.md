@@ -6,6 +6,8 @@ tags: [frontend, taste, art-direction, external]
 source: https://github.com/Leonxlnx/taste-skill
 license: MIT
 status: favorite
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # taste-skill

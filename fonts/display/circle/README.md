@@ -6,6 +6,8 @@ tags: [display, geometric, rounded]
 license: personal-use
 source: https://www.fontspace.com/circle-thin-font-f57622
 status: inbox
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Circle (saved as "cirlce")

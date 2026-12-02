@@ -4,6 +4,8 @@ description: "CARI (Consumer Aesthetics Research Institute): a community archive
 tags: [reference, design-history, aesthetics, nostalgia, y2k, archive, vocabulary]
 source: https://cari.institute/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # CARI — Consumer Aesthetics Research Institute

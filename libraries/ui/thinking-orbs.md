@@ -5,6 +5,8 @@ tags: [loading, ai-ui, agent-ui, animation, react, canvas, status]
 source: https://github.com/Jakubantalik/thinking-orbs
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # thinking-orbs

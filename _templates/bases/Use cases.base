@@ -1,0 +1,21 @@
+# Use cases: one row per use-case note. Embedded in Categories/Use cases.md.
+filters:
+  and:
+    - categories.contains(link("Use cases"))
+properties:
+  file.name:
+    displayName: Use case
+  formula.Entries:
+    displayName: Entries linked
+formulas:
+  Entries: file.links.length
+views:
+  - type: table
+    name: Use cases
+    order:
+      - file.name
+      - note.tags
+      - formula.Entries
+    sort:
+      - property: file.name
+        direction: ASC

@@ -5,6 +5,8 @@ category: display
 tags: [handwritten, quirky, playful, display, bubbly]
 license: personal-use
 source: https://www.fontspace.com/itsy-bitsy-font-f162973
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Itsy Bitsy

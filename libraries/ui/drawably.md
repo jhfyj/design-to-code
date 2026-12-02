@@ -5,6 +5,8 @@ tags: [ui, hand-drawn, sketch, playful, react, zero-deps, annotation]
 source: https://www.drawably.dev/
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # drawably

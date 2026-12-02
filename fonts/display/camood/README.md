@@ -6,6 +6,8 @@ tags: [decorative, display, logo, elegant, ligatures]
 license: personal-use
 source: https://fontcade.gumroad.com/l/camood
 status: favorite
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Camood

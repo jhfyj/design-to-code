@@ -5,6 +5,8 @@ category: motion
 tags: [motion, transitions, animation, audit, react, css, external, skill]
 source: https://transitions.dev/
 status: favorite
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # Transitions.dev

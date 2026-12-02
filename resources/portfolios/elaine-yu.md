@@ -4,6 +4,8 @@ description: "Elaine Yu's portfolio: playful, transit-ticket themed (FROM home T
 tags: [portfolio, playful, metaphor, blue, illustration]
 source: https://www.elaineyu.design/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Elaine Yu — elaineyu.design

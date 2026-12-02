@@ -1,5 +1,7 @@
 ---
 tags: [use-case, taste, rules]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Taste rules

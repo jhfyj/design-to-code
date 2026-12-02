@@ -4,6 +4,8 @@ description: "fi on Are.na (are.na/fi): a personal Are.na profile (\"art life by
 tags: [gallery, inspiration, inspiration-sites, are-na, moodboard, art-direction, art]
 source: https://www.are.na/fi
 status: trying
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # fi on Are.na

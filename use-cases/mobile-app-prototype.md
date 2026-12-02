@@ -1,5 +1,7 @@
 ---
 tags: [use-case, mobile, prototype, app]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Mobile app prototypes

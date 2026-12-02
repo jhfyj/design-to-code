@@ -4,6 +4,8 @@ description: "Dscout: an AI-powered user research and feedback platform for diar
 tags: [tool, user-research, usability-testing, feedback, ai]
 source: https://www.dscout.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Dscout

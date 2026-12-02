@@ -4,6 +4,8 @@ description: "David Stirling (Waterloo Systems Design Engineering): designer com
 tags: [portfolio, typographic, engineering, b2b, voice]
 source: https://www.davidbstirling.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # David Stirling, davidbstirling.com

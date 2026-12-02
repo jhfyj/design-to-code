@@ -4,6 +4,8 @@ description: "Same Energy: a visual search engine (beta) that finds images with 
 tags: [tool, visual-search, moodboard, inspiration, art-direction]
 source: https://same.energy/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Same Energy

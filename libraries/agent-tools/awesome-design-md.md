@@ -5,6 +5,8 @@ tags: [design-md, brand, tokens, agents]
 source: https://github.com/VoltAgent/awesome-design-md
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # awesome-design-md

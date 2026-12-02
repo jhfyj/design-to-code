@@ -5,6 +5,8 @@ tags: [feedback, annotation, react, mcp, claude-code, localhost]
 source: https://www.agentation.com/
 license: PolyForm-Shield-1.0.0
 status: trying
+categories: ["[[Libraries]]"]
+created: 2026-12-01
 ---
 
 # Agentation

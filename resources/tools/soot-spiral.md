@@ -4,6 +4,8 @@ description: "SOOT Spiral: an infinite, zoomable visual-search canvas where imag
 tags: [tool, visual-search, moodboard, infinite-canvas, spatial-ui, inspiration]
 source: https://spiral.soot.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # SOOT Spiral

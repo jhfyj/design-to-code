@@ -4,6 +4,8 @@ description: "Designeer (designeer.xyz): a big curated directory for design engi
 tags: [directory, design-engineering, galleries, components, tools, inspiration, people]
 source: https://www.designeer.xyz/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Designeer

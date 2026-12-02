@@ -5,6 +5,8 @@ category: inspiration
 tags: [instagram, poster, typography, film-poster, collage, type-specimen]
 source: https://www.instagram.com/p/Dd1_E7xiIjj/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @oliverhamrin — Recent throwaways/drafts

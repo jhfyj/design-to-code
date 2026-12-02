@@ -18,6 +18,9 @@ export const TYPES = {
   portfolio: { dir: "resources/portfolios", folder: false, label: "Portfolio" },
 };
 
+// Obsidian category note for each top-level folder (see Categories/).
+const SECTION_NAMES = { skills: "Skills", brands: "Brands", fonts: "Fonts", libraries: "Libraries", resources: "Resources", snippets: "Snippets" };
+
 export function guessType(url) {
   const h = new URL(url).hostname.replace(/^www\./, "");
   if (/instagram|pinterest|dribbble|behance|are\.na|cosmos\.so|savee|x\.com|twitter|tiktok|threads/.test(h)) return "inspiration";
@@ -68,7 +71,8 @@ export function buildEntry(f) {
     `tags: [${f.tags.join(", ")}]`,
     `source: ${f.url}`,
     f.favorite ? "status: favorite" : "status: inbox",
-    `saved: ${today}`,
+    f.type && TYPES[f.type] ? `categories: ["[[${SECTION_NAMES[TYPES[f.type].dir.split("/")[0]]}]]"]` : null,
+    `created: ${today}`,
     "---",
   ].filter(Boolean).join("\n");
   const body = [

@@ -4,6 +4,8 @@ description: "Letterform Archive (San Francisco): a nonprofit museum and archive
 tags: [reference, typography, lettering, design-history, archive, museum, education]
 source: https://letterformarchive.org/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Letterform Archive

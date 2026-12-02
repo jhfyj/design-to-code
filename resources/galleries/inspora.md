@@ -4,6 +4,8 @@ description: "Inspora (inspora.design): a curated archive of recent visual desig
 tags: [gallery, inspiration, inspiration-sites, web, branding, product, motion, 3d, logos]
 source: https://inspora.design/
 status: trying
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Inspora

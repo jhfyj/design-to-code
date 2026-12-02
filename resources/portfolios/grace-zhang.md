@@ -4,6 +4,8 @@ description: "Grace Zhang (Adobe experience designer, Gen AI for Document Cloud;
 tags: [portfolio, product, case-study, nda, classic]
 source: https://www.gracezhang.io/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Grace Zhang, gracezhang.io

@@ -4,6 +4,8 @@ description: "Fiona Fang (Waterloo): \"designing for a more whimsical world.\" A
 tags: [portfolio, whimsical, illustration, concepts, playful]
 source: https://fionafang.ca/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Fiona Fang, fionafang.ca

@@ -1,5 +1,7 @@
 ---
 tags: [use-case, copy, writing]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Writing for design work

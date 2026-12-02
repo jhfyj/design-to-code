@@ -5,6 +5,8 @@ tags: [generative, procedural, svg, plotter, illustration, creative-coding]
 source: https://github.com/LingDong-/fishdraw/tree/a514372de1d05b4aa32a9e35aadec9a5299689a2
 license: MIT
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # fishdraw

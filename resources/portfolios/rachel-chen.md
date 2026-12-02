@@ -4,6 +4,8 @@ description: "Rachel Chen (designing at Ramp; ex-Notion design engineering, Bloo
 tags: [portfolio, design-engineer, status-labels, product, minimal]
 source: https://www.rachelchen.tech/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Rachel Chen, rachelchen.tech

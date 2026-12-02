@@ -1,5 +1,7 @@
 ---
 tags: [use-case, review, qa, polish]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Reviewing and polishing before it ships

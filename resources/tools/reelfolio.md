@@ -4,6 +4,8 @@ description: "Reelfolio: turns screenshots, mockups and screen recordings into a
 tags: [tool, showreel, video, portfolio, motion, mockup]
 source: https://reelfolio.io/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Reelfolio

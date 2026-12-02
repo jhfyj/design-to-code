@@ -6,6 +6,8 @@ tags: [serif, elegant, luxury, editorial, packaging]
 license: personal-use
 source: https://www.dafont.com/black-aroug.font
 status: favorite
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # Black Aroug

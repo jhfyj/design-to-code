@@ -4,6 +4,8 @@ description: "Jean Chen (CMU, Communication Design + HCI; ex-Robinhood, Rivet, F
 tags: [portfolio, brand, product, directory, filters, playful-about, student]
 source: https://jeanxcrj.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Jean Chen, jeanxcrj.com

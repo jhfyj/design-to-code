@@ -3,6 +3,8 @@ name: snippet-name
 description: What the effect/component does. Use when … .
 category: effects
 tags: [css, hover, canvas]
+categories: ["[[Snippets]]"]
+created: {{date}}
 ---
 
 # Snippet name

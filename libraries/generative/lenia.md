@@ -4,6 +4,8 @@ description: "Lenia (Bert Chan): a continuous cellular automaton, like Game of L
 tags: [generative, cellular-automata, artificial-life, simulation, organic, creative-coding]
 source: https://github.com/Chakazul/Lenia/tree/adfc542939266de7f4bb7ebb552e8499701ee107
 license: MIT
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Lenia — Mathematical Life Forms

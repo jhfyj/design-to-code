@@ -4,6 +4,8 @@ description: "Rivet: a local visual editor for web apps. Click elements in your 
 tags: [visual-editor, ai, local, cli]
 source: https://github.com/rivet-design/rivet
 license: GPL-3.0-or-later
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Rivet

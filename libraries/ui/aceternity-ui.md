@@ -5,6 +5,8 @@ tags: [ui, components, react, tailwind, motion, landing-page, shadcn]
 source: https://ui.aceternity.com/
 license: free + paid
 status: favorite
+categories: ["[[Libraries]]"]
+created: 2026-10-14
 ---
 
 # Aceternity UI

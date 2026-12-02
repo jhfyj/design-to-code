@@ -4,6 +4,8 @@ description: "Naheel Jawaid (designer, prototyper and founder; Google AR/VR, You
 tags: [portfolio, prototyping, ar-vr, ai, index, founder]
 source: https://www.naheeljawaid.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Naheel Jawaid, naheeljawaid.com

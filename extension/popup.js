@@ -85,7 +85,7 @@ async function save(e) {
 
     setStatus("Saving…");
     const md = buildEntry({
-      slug, category: TYPES[type].dir.includes("{category}") ? category : type === "inspiration" ? "inspiration" : null,
+      slug, type, category: TYPES[type].dir.includes("{category}") ? category : type === "inspiration" ? "inspiration" : null,
       title: $("title").value.trim() || slug,
       description: $("description").value.trim(),
       tags: $("tags").value.split(",").map((t) => slugify(t)).filter(Boolean),

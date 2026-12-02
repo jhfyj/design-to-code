@@ -4,6 +4,8 @@ description: "Reevo (reevo.ai): an AI-native sales platform whose site is a stro
 tags: [inspiration, web, saas, b2b, ai, typography, landing-page]
 source: https://reevo.ai/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Reevo — reevo.ai

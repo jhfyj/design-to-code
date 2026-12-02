@@ -4,6 +4,8 @@ description: "Audacity: a free, open-source, cross-platform audio editor and rec
 tags: [tool, audio, open-source, editing, recording]
 source: https://www.audacityteam.org/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Audacity

@@ -4,6 +4,8 @@ description: Daniil Filatov's 12 art-directed Recraft prompts for experimental p
 category: inspiration
 tags: [instagram, prompting, image-generation, poster, recraft]
 source: https://www.instagram.com/p/Dd9NKvQDe5B/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # @filatov.design

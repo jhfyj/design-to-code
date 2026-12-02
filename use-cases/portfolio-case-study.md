@@ -1,5 +1,7 @@
 ---
 tags: [use-case, portfolio, case-study, web]
+categories: ["[[Use cases]]"]
+created: 2026-12-02
 ---
 
 # Portfolio site and case study pages

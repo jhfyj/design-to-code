@@ -6,6 +6,8 @@ tags: [ai-ui, react, effects, loading, voice, avatars, external, skill]
 source: https://libraries.dev/
 license: MIT
 status: favorite
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # Libraries.dev

@@ -4,6 +4,8 @@ description: "Michelle Liu: designing tools for human connection and creativity.
 tags: [portfolio, side-projects, playful, product-design, community]
 source: https://www.liumichelle.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Michelle Liu, liumichelle.com

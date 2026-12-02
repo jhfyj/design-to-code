@@ -4,6 +4,8 @@ description: "Siteinspire: a long-running showcase of the web's finest design an
 tags: [gallery, inspiration, inspiration-sites, websites, portfolio, typographic, editorial, studios]
 source: https://www.siteinspire.com/
 status: trying
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Siteinspire

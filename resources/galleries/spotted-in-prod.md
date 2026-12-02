@@ -4,6 +4,8 @@ description: "Spotted in Prod: a curated collection of standout iOS apps and int
 tags: [gallery, ios, mobile, interaction, motion, gestures]
 source: https://www.spottedinprod.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Spotted in Prod — "The very best of iOS"

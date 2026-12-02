@@ -6,6 +6,8 @@ tags: [pixel, bitmap, retro, display, game, y2k]
 license: commercial
 source: https://foundry.basement.studio/fonts/ffflauta
 status: favorite
+categories: ["[[Fonts]]"]
+created: 2026-10-14
 ---
 
 # FFFLAUTA — Basement Foundry

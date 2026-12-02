@@ -3,6 +3,8 @@ name: rondesignlab
 description: "Ron Design Lab (@rondesignlab, ~100k followers, 1,900+ posts): a UI/UX and branding studio posting polished app and dashboard concepts almost daily, for example a phone/thermostat/timer smart-device UI. Use as a high-volume feed of contemporary app UI, dashboard and product-concept visuals when you need many layout and component references quickly."
 tags: [creator, studio, ui-design, app-concepts, dashboards, instagram]
 source: https://www.instagram.com/rondesignlab/
+categories: ["[[Resources]]"]
+created: 2026-10-14
 ---
 
 # Ron Design Lab — @rondesignlab

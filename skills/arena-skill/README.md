@@ -5,6 +5,8 @@ category: workflow
 tags: [multi-agent, subagents, tournament, prompting, external]
 source: https://github.com/Jakeschincariol/arena-skill
 license: MIT
+categories: ["[[Skills]]"]
+created: 2026-10-14
 ---
 
 # arena-skill

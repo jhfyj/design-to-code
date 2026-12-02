@@ -4,6 +4,8 @@ description: "Bao To (Columbia CS + Visual Art): design engineer and studio arti
 tags: [portfolio, design-engineer, interactive, canvas, art]
 source: https://www.baothiento.com/
 status: favorite
+categories: ["[[Resources]]"]
+created: 2026-12-02
 ---
 
 # Bao To, baothiento.com
