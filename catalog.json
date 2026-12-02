@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 111,
+  "count": 118,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1410,6 +1410,42 @@
       "status": "favorite"
     },
     {
+      "name": "amber-le",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "product",
+        "b2b",
+        "enterprise",
+        "status-labels",
+        "accessibility"
+      ],
+      "description": "Amber Le (Product Designer II at Atlassian; prev. Autodesk, Berkeleytime): product designer for productivity and collaboration tools. Every project card has a status (Launched, Hackathon Winner), year and one-line outcome; plus a 'visitor card', live clock and favorite song. Use when presenting B2B / enterprise work clearly or adding small personal touches.",
+      "path": "resources/portfolios/amber-le.md",
+      "entry": "resources/portfolios/amber-le.md",
+      "source": "https://www.amberlle.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "angelina-wu",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "designer-builder",
+        "playful",
+        "hackathons",
+        "footer",
+        "coded"
+      ],
+      "description": "Angelina Wu (UCLA Design & Applied Math; Sephora intern; Jen's SVSD / Caravan teammate): designer and builder of 'cute websites'. Project cards lead with a type label (Hackathon, Internship, Personal project), a date and a one-line tagline; the footer is a drawing canvas. Use when you want a playful footer, typed project labels, or hackathon-heavy work presented well.",
+      "path": "resources/portfolios/angelina-wu.md",
+      "entry": "resources/portfolios/angelina-wu.md",
+      "source": "https://www.angelinawwu.com/",
+      "status": "favorite"
+    },
+    {
       "name": "bao-to",
       "type": "resource",
       "category": "portfolios",
@@ -1495,6 +1531,43 @@
       "status": "favorite"
     },
     {
+      "name": "emily-shen",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "product",
+        "emotional-design",
+        "ai-tools",
+        "hackathons",
+        "motion"
+      ],
+      "description": "Emily Shen (prev. Adobe; Jen's SVSD / Caravan teammate): product designer 'designing for emotional impact, in every detail'. Each project is one plain line of what it is plus the tools used (Figma, Claude Code, Cursor, Paper). Use when showing AI-built side projects, hackathon wins, or a warm, emotional-first voice.",
+      "path": "resources/portfolios/emily-shen.md",
+      "entry": "resources/portfolios/emily-shen.md",
+      "source": "https://shenemily.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "emmi-wu",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "product",
+        "brand",
+        "editorial",
+        "view-toggle",
+        "playful",
+        "ascii"
+      ],
+      "description": "Emmi Wu (Penn design; Perplexity, Google, T-Mobile): interdisciplinary designer whose work page switches between grid, index and 'drag for fun', with brand work shown as small [1/4] image carousels and shipped work linking straight to the live product. Use when you want view toggles, a mix of product + brand + editorial, or bracket-style UI details.",
+      "path": "resources/portfolios/emmi-wu.md",
+      "entry": "resources/portfolios/emmi-wu.md",
+      "source": "https://www.emmiwu.com/",
+      "status": "favorite"
+    },
+    {
       "name": "fiona-fang",
       "type": "resource",
       "category": "portfolios",
@@ -1509,6 +1582,23 @@
       "path": "resources/portfolios/fiona-fang.md",
       "entry": "resources/portfolios/fiona-fang.md",
       "source": "https://fionafang.ca/",
+      "status": "favorite"
+    },
+    {
+      "name": "grace-zhang",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "product",
+        "case-study",
+        "nda",
+        "classic"
+      ],
+      "description": "Grace Zhang (Adobe experience designer, Gen AI for Document Cloud; ex-CNN, Intuit; Stanford d.school): NYC product designer with a classic, clean case-study list. Each project shows role and year above the title, then one sentence on who it helps and how. Use when writing clear case-study cards for big-company internships or locked (NDA) projects.",
+      "path": "resources/portfolios/grace-zhang.md",
+      "entry": "resources/portfolios/grace-zhang.md",
+      "source": "https://www.gracezhang.io/",
       "status": "favorite"
     },
     {
@@ -1579,6 +1669,41 @@
       "path": "resources/portfolios/michelle-liu.md",
       "entry": "resources/portfolios/michelle-liu.md",
       "source": "https://www.liumichelle.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "naheel-jawaid",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "prototyping",
+        "ar-vr",
+        "ai",
+        "index",
+        "founder"
+      ],
+      "description": "Naheel Jawaid (designer, prototyper and founder; Google AR/VR, YouTube AI agents; DoorDash; building the SVSD design school): portfolio is a single list of project names grouped into Product Design and Business, select one to open it. Use when you have a lot of big-company prototyping work, AR/VR/AI work, or want an index-only homepage.",
+      "path": "resources/portfolios/naheel-jawaid.md",
+      "entry": "resources/portfolios/naheel-jawaid.md",
+      "source": "https://www.naheeljawaid.com/",
+      "status": "favorite"
+    },
+    {
+      "name": "rachel-chen",
+      "type": "resource",
+      "category": "portfolios",
+      "tags": [
+        "portfolio",
+        "design-engineer",
+        "status-labels",
+        "product",
+        "minimal"
+      ],
+      "description": "Rachel Chen (designing at Ramp; ex-Notion design engineering, Bloomberg, 1Password): product designer who builds. Homepage is one line of intro plus a project list where every item carries an honest status (Shipped, Concept, Contract, Shipping). Use when labeling project status, mixing shipped and concept work, or showing a designer-who-codes identity.",
+      "path": "resources/portfolios/rachel-chen.md",
+      "entry": "resources/portfolios/rachel-chen.md",
+      "source": "https://www.rachelchen.tech/",
       "status": "favorite"
     },
     {

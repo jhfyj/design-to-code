@@ -23,6 +23,8 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 - [caleb-wu](../resources/portfolios/caleb-wu.md): craft-first, few projects, small delight
 - [michelle-liu](../resources/portfolios/michelle-liu.md): big-name work plus small personal tools
 - [mandy-chen](../resources/portfolios/mandy-chen.md): result-first project cards
+- [rachel-chen](../resources/portfolios/rachel-chen.md): honest status on every project, one-line hero
+- [emmi-wu](../resources/portfolios/emmi-wu.md): grid / index / drag views, live links for shipped work
 - [brian-lovin-portfolio-presentation](../resources/references/brian-lovin-portfolio-presentation.md): how to structure the story
 - [design-spells](../resources/galleries/design-spells.md): small details that make a page feel alive
 
@@ -37,6 +39,11 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 - [charles-zhang](../resources/portfolios/charles-zhang.md): IMA, code as a creative medium
 - [surya-narreddi](../resources/portfolios/surya-narreddi.md): a point of view before the work
 - [jean-chen](../resources/portfolios/jean-chen.md): work as a filterable directory, draggable desk about page
+- [emily-shen](../resources/portfolios/emily-shen.md): tools used as the subtitle, emotional-first voice
+- [angelina-wu](../resources/portfolios/angelina-wu.md): typed project labels, a footer you can draw in
+- [amber-le](../resources/portfolios/amber-le.md): enterprise work made human, status + year on cards
+- [grace-zhang](../resources/portfolios/grace-zhang.md): role / year above titles, lock icon for NDA work
+- [naheel-jawaid](../resources/portfolios/naheel-jawaid.md): index-only homepage, AR/VR and AI prototyping
 - [alessandro-alpago](../resources/portfolios/alessandro-alpago.md)
 - [the-kumquatery](../resources/portfolios/the-kumquatery.md)
 - [minimal-gallery](../resources/galleries/minimal-gallery.md): portfolio filter
