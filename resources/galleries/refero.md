@@ -1,7 +1,7 @@
 ---
 name: refero
 description: "Refero: a large searchable library of real web and iOS product screens, flows and patterns (dashboards, paywalls, onboarding, data tables…), with a research mode that returns analysis and references for a described task, plus an MCP server so agents can pull references directly. Use when an agent or designer needs real-world UI references for a specific screen type."
-tags: [gallery, ui-patterns, flows, web, ios, mcp, research]
+tags: [gallery, inspiration-sites, ui-patterns, flows, web, ios, mcp, research]
 source: https://refero.design/
 status: favorite
 ---

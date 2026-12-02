@@ -1,6 +1,6 @@
 {
   "generated": "run `node scripts/build-index.mjs` to refresh",
-  "count": 127,
+  "count": 131,
   "entries": [
     {
       "name": "animos-showreel",
@@ -1094,6 +1094,25 @@
       "status": "favorite"
     },
     {
+      "name": "arena-fi",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "inspiration",
+        "inspiration-sites",
+        "are-na",
+        "moodboard",
+        "art-direction",
+        "art"
+      ],
+      "description": "fi on Are.na (are.na/fi): a personal Are.na profile (\"art life by night, design by day\") with large, mood-driven channels like clippings (6.8k blocks), midnight garden and after it ends. Use for moodboards, art direction and poetic, atmospheric references rather than UI.",
+      "path": "resources/galleries/arena-fi.md",
+      "entry": "resources/galleries/arena-fi.md",
+      "source": "https://www.are.na/fi",
+      "status": "trying"
+    },
+    {
       "name": "dark-design",
       "type": "resource",
       "category": "galleries",
@@ -1145,6 +1164,49 @@
       "status": "favorite"
     },
     {
+      "name": "godly",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "inspiration",
+        "inspiration-sites",
+        "web",
+        "ui",
+        "logos",
+        "og-images",
+        "hero",
+        "footer",
+        "templates"
+      ],
+      "description": "Godly (godly.design): a curated gallery of web, app, UI and visual design, with boards for websites, posts, apps, app icons, logos, OG images and page sections (hero, CTA, footer), plus templates, tools and resources. Use when you need references for a specific part of a page (a hero, a footer, a CTA) or small formats like OG images and logos.",
+      "path": "resources/galleries/godly.md",
+      "entry": "resources/galleries/godly.md",
+      "source": "https://godly.design/",
+      "status": "trying"
+    },
+    {
+      "name": "inspora",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "inspiration",
+        "inspiration-sites",
+        "web",
+        "branding",
+        "product",
+        "motion",
+        "3d",
+        "logos"
+      ],
+      "description": "Inspora (inspora.design): a curated archive of recent visual design work, filterable by Web, Branding, Product, Motion, Illustration, 3D and Print, with separate Websites and Logos boards and creator profiles. Use when you want fresh cross-discipline references, especially branding, 3D and logos alongside web.",
+      "path": "resources/galleries/inspora.md",
+      "entry": "resources/galleries/inspora.md",
+      "source": "https://inspora.design/",
+      "status": "trying"
+    },
+    {
       "name": "its-nice-that",
       "type": "resource",
       "category": "galleries",
@@ -1170,7 +1232,8 @@
         "websites",
         "landing-pages",
         "portfolio",
-        "inspiration"
+        "inspiration",
+        "inspiration-sites"
       ],
       "description": "Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), typography, color and platform (Framer, Webflow…). Use when designing a marketing site, landing page or portfolio and you want full-page references in a specific style or industry.",
       "path": "resources/galleries/land-book.md",
@@ -1186,6 +1249,7 @@
         "web",
         "minimal",
         "inspiration",
+        "inspiration-sites",
         "templates"
       ],
       "description": "Minimal Gallery: hand-picked modern, minimal websites, filterable by about 40 site types (portfolio, SaaS, agency, type foundry, AI, e-commerce, museum…), plus Framer and Webflow templates, tools and a weekly email. Use when you want clean, restrained web layouts for a specific kind of site.",
@@ -1252,6 +1316,7 @@
       "category": "galleries",
       "tags": [
         "gallery",
+        "inspiration-sites",
         "ui-patterns",
         "flows",
         "web",
@@ -1264,6 +1329,26 @@
       "entry": "resources/galleries/refero.md",
       "source": "https://refero.design/",
       "status": "favorite"
+    },
+    {
+      "name": "siteinspire",
+      "type": "resource",
+      "category": "galleries",
+      "tags": [
+        "gallery",
+        "inspiration",
+        "inspiration-sites",
+        "websites",
+        "portfolio",
+        "typographic",
+        "editorial",
+        "studios"
+      ],
+      "description": "Siteinspire: a long-running showcase of the web's finest design and talent, filterable by style (typographic, minimal, grid, unusual layout), type (portfolio, e-commerce), subject and platform, with designer and agency profiles, a fonts section and a weekly email. Use for editorial, typographic and studio-quality website references, especially portfolios and art and design organizations.",
+      "path": "resources/galleries/siteinspire.md",
+      "entry": "resources/galleries/siteinspire.md",
+      "source": "https://www.siteinspire.com/",
+      "status": "trying"
     },
     {
       "name": "spotted-in-prod",

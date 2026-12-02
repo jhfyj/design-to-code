@@ -19,4 +19,4 @@ The tagline is "The best design inspiration on the Internet."
 
 ## Godly
 
-**godly.website now redirects here** (`recent.design/?ref=godly`). Godly ("astronomically good web design inspiration") appears to have merged into Recent, so old Godly bookmarks land on this site.
+**godly.website now redirects here** (`recent.design/?ref=godly`). Godly ("astronomically good web design inspiration") appears to have merged into Recent, so old Godly bookmarks land on this site. A separate Godly gallery now runs at godly.design; see [godly](godly.md).

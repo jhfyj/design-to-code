@@ -1,7 +1,7 @@
 ---
 name: land-book
 description: "Land-book: a hand-picked website design gallery, updated daily, filterable by industry, style, type (landing, portfolio, e-commerce…), typography, color and platform (Framer, Webflow…). Use when designing a marketing site, landing page or portfolio and you want full-page references in a specific style or industry."
-tags: [gallery, websites, landing-pages, portfolio, inspiration]
+tags: [gallery, websites, landing-pages, portfolio, inspiration, inspiration-sites]
 source: https://land-book.com/
 ---
 
@@ -20,6 +20,10 @@ Full-page website screenshots, curated daily.
 | Gallery | Strength |
 |---|---|
 | Land-book | Whole marketing sites, filterable by type and style |
+| [Godly](godly.md) | Page sections (hero, CTA, footer), logos, OG images |
+| [Siteinspire](siteinspire.md) | Editorial, typographic and studio sites, credited to designers |
+| [Inspora](inspora.md) | Fresh work across web, branding, 3D, motion and print |
+| [fi on Are.na](arena-fi.md) | Moodboard channels for atmosphere and art direction |
 | [Recent](recent-design.md) | Fresh cross-discipline work (branding, motion, posters, launch videos) |
 | [Mobbin](mobbin.md) | Product UI screens and flows from shipped apps |
 | [Spotted in Prod](spotted-in-prod.md) | iOS interactions and motion as video |

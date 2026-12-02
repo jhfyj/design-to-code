@@ -1,7 +1,7 @@
 ---
 name: minimal-gallery
 description: "Minimal Gallery: hand-picked modern, minimal websites, filterable by about 40 site types (portfolio, SaaS, agency, type foundry, AI, e-commerce, museum…), plus Framer and Webflow templates, tools and a weekly email. Use when you want clean, restrained web layouts for a specific kind of site."
-tags: [gallery, web, minimal, inspiration, templates]
+tags: [gallery, web, minimal, inspiration, inspiration-sites, templates]
 source: https://minimal.gallery/
 status: favorite
 ---

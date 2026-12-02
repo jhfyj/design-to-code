@@ -22,6 +22,7 @@ User research, app teardowns, and finding a skill or tool that doesn't exist her
 
 ## Also good
 
+- Inspiration sites: [inspora](../resources/galleries/inspora.md), [godly](../resources/galleries/godly.md), [siteinspire](../resources/galleries/siteinspire.md), [land-book](../resources/galleries/land-book.md), [minimal-gallery](../resources/galleries/minimal-gallery.md), [arena-fi](../resources/galleries/arena-fi.md)
 - [refero](../resources/galleries/refero.md)
 - [recent-design](../resources/galleries/recent-design.md)
 - [on-design](../resources/galleries/on-design.md)

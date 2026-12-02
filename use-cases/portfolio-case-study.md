@@ -30,6 +30,8 @@ A lot of these portfolios are by friends, and I really admire them. Borrow ideas
 
 ## Also good
 
+- [godly](../resources/galleries/godly.md): hero and footer boards when one section needs work
+- [siteinspire](../resources/galleries/siteinspire.md): Portfolio and Typographic filters, studio-quality sites
 - [vienney](../resources/portfolios/vienney.md): dense grid of named product surfaces
 - [elaine-yu](../resources/portfolios/elaine-yu.md): one strong metaphor
 - [sophie-manalo](../resources/portfolios/sophie-manalo.md): tags that show range
